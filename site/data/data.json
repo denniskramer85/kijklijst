@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T07:19:42.360Z",
+ "generatedAt": "2026-11-29T20:28:15.485Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -94,10 +94,6 @@
   "2": {
    "name": "Apple TV Store",
    "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-  },
-  "3": {
-   "name": "Google Play Movies",
-   "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
   },
   "8": {
    "name": "Netflix",
@@ -524,13 +520,11 @@
     "free": [],
     "ads": [],
     "rent": [
-     71,
      2,
      35,
      10
     ],
     "buy": [
-     71,
      2,
      35,
      10
@@ -1976,14 +1970,12 @@
     "ads": [],
     "rent": [
      2,
-     3,
      35,
      10,
      697
     ],
     "buy": [
      2,
-     3,
      35,
      10,
      697
@@ -2170,11 +2162,13 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
@@ -2639,13 +2633,11 @@
     "free": [],
     "ads": [],
     "rent": [
-     71,
      2,
      35,
      10
     ],
     "buy": [
-     71,
      2,
      35,
      10
@@ -2862,16 +2854,12 @@
     "David Gelb"
    ],
    "offers": {
-    "link": "https://www.themoviedb.org/movie/80767-jiro-dreams-of-sushi/watch?locale=NL",
+    "link": null,
     "flatrate": [],
     "free": [],
     "ads": [],
-    "rent": [
-     71
-    ],
-    "buy": [
-     71
-    ]
+    "rent": [],
+    "buy": []
    },
    "ir": 7.8,
    "iv": 40258
@@ -4165,12 +4153,14 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      35,
      10,
