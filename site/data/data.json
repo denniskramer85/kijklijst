@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T08:10:39.119Z",
+ "generatedAt": "2026-12-01T01:55:45.135Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
-  "watchlist": 113,
+  "watchlist": 114,
   "ratings": 845,
   "skipped": 0
  },
@@ -455,7 +455,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1037973
+   "iv": 1038078
   },
   {
    "imdb": "tt1191111",
@@ -488,7 +488,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96226
+   "iv": 96229
   },
   {
    "imdb": "tt11214590",
@@ -531,7 +531,7 @@
     ]
    },
    "ir": 6.6,
-   "iv": 178374
+   "iv": 178405
   },
   {
    "imdb": "tt2948372",
@@ -573,7 +573,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462015
+   "iv": 462082
   },
   {
    "imdb": "tt0066206",
@@ -615,7 +615,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 114735
+   "iv": 114741
   },
   {
    "imdb": "tt1832382",
@@ -656,7 +656,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 281989
+   "iv": 282006
   },
   {
    "imdb": "tt14208870",
@@ -698,7 +698,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 138200
+   "iv": 138224
   },
   {
    "imdb": "tt5461944",
@@ -737,7 +737,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81112
+   "iv": 81123
   },
   {
    "imdb": "tt9620292",
@@ -779,7 +779,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262274
+   "iv": 262309
   },
   {
    "imdb": "tt13845660",
@@ -849,7 +849,6 @@
      639,
      1986,
      1899,
-     11,
      201,
      1825
     ],
@@ -867,7 +866,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 240814
+   "iv": 240874
   },
   {
    "imdb": "tt7160372",
@@ -918,7 +917,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195039
+   "iv": 195075
   },
   {
    "imdb": "tt3612616",
@@ -960,7 +959,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66510
+   "iv": 66513
   },
   {
    "imdb": "tt0208629",
@@ -991,7 +990,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7925
+   "iv": 7927
   },
   {
    "imdb": "tt16277242",
@@ -1026,7 +1025,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180235
+   "iv": 180273
   },
   {
    "imdb": "tt10370644",
@@ -1106,7 +1105,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 264077
+   "iv": 264148
   },
   {
    "imdb": "tt20561198",
@@ -1155,7 +1154,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 43908
+   "iv": 43923
   },
   {
    "imdb": "tt24082438",
@@ -1192,7 +1191,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66235
+   "iv": 66245
   },
   {
    "imdb": "tt1305619",
@@ -1226,7 +1225,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1817
+   "iv": 1818
   },
   {
    "imdb": "tt20426466",
@@ -1372,7 +1371,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 77349
+   "iv": 77364
   },
   {
    "imdb": "tt22022452",
@@ -1406,12 +1405,14 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      35,
      10,
@@ -1419,7 +1420,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 264341
+   "iv": 264406
   },
   {
    "imdb": "tt31392609",
@@ -1460,7 +1461,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 23984
+   "iv": 23990
   },
   {
    "imdb": "tt11563598",
@@ -1505,7 +1506,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124468
+   "iv": 124506
   },
   {
    "imdb": "tt13097932",
@@ -1549,7 +1550,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42290
+   "iv": 42301
   },
   {
    "imdb": "tt15783698",
@@ -1583,7 +1584,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 7029
+   "iv": 7032
   },
   {
    "imdb": "tt21198156",
@@ -1617,7 +1618,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 4782
+   "iv": 4784
   },
   {
    "imdb": "tt5040012",
@@ -1660,7 +1661,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 284599
+   "iv": 284683
   },
   {
    "imdb": "tt26743414",
@@ -1710,7 +1711,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 4975
+   "iv": 4980
   },
   {
    "imdb": "tt30953834",
@@ -1782,7 +1783,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1924
+   "iv": 1925
   },
   {
    "imdb": "tt0088847",
@@ -1825,7 +1826,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 479834
+   "iv": 479851
   },
   {
    "imdb": "tt23782584",
@@ -1861,7 +1862,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21411
+   "iv": 21416
   },
   {
    "imdb": "tt6787076",
@@ -1938,7 +1939,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499152
+   "iv": 499198
   },
   {
    "imdb": "tt11790780",
@@ -1982,7 +1983,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17694
+   "iv": 17698
   },
   {
    "imdb": "tt14452174",
@@ -2023,7 +2024,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 4308
+   "iv": 4311
   },
   {
    "imdb": "tt12789212",
@@ -2088,7 +2089,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77361
+   "iv": 77367
   },
   {
    "imdb": "tt26629652",
@@ -2129,7 +2130,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5448
+   "iv": 5453
   },
   {
    "imdb": "tt31193180",
@@ -2175,7 +2176,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 546255
+   "iv": 546556
   },
   {
    "imdb": "tt36704220",
@@ -2243,7 +2244,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 2937
+   "iv": 3878
   },
   {
    "imdb": "tt0083987",
@@ -2286,7 +2287,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247786
+   "iv": 247798
   },
   {
    "imdb": "tt0072684",
@@ -2327,7 +2328,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 210715
+   "iv": 210757
   },
   {
    "imdb": "tt28613536",
@@ -2372,7 +2373,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8911
+   "iv": 8918
   },
   {
    "imdb": "tt31688586",
@@ -2412,7 +2413,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12864
+   "iv": 12876
   },
   {
    "imdb": "tt27847051",
@@ -2456,7 +2457,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 66006
+   "iv": 66046
   },
   {
    "imdb": "tt0113540",
@@ -2489,7 +2490,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93215
+   "iv": 93219
   },
   {
    "imdb": "tt0074084",
@@ -2522,7 +2523,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28228
+   "iv": 28230
   },
   {
    "imdb": "tt0203119",
@@ -2556,7 +2557,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77775
+   "iv": 77790
   },
   {
    "imdb": "tt0375063",
@@ -2600,7 +2601,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219727
+   "iv": 219740
   },
   {
    "imdb": "tt0181875",
@@ -2644,7 +2645,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319567
+   "iv": 319600
   },
   {
    "imdb": "tt0112697",
@@ -2687,7 +2688,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 284731
+   "iv": 284756
   },
   {
    "imdb": "tt0044741",
@@ -2721,7 +2722,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 104910
+   "iv": 104929
   },
   {
    "imdb": "tt0042876",
@@ -2757,7 +2758,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 199968
+   "iv": 199983
   },
   {
    "imdb": "tt0300140",
@@ -2792,7 +2793,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57055
+   "iv": 57063
   },
   {
    "imdb": "tt0047478",
@@ -2830,7 +2831,7 @@
     ]
    },
    "ir": 8.6,
-   "iv": 408365
+   "iv": 408403
   },
   {
    "imdb": "tt1772925",
@@ -2862,7 +2863,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40258
+   "iv": 40262
   },
   {
    "imdb": "tt0120669",
@@ -2896,7 +2897,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323155
+   "iv": 323178
   },
   {
    "imdb": "tt29567915",
@@ -2943,7 +2944,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 126266
+   "iv": 126391
   },
   {
    "imdb": "tt4484722",
@@ -3010,7 +3011,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323364
+   "iv": 323404
   },
   {
    "imdb": "tt27817389",
@@ -3045,19 +3046,21 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      451,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      10,
      697
     ]
    },
    "ir": 7.1,
-   "iv": 18820
+   "iv": 18847
   },
   {
    "imdb": "tt29768334",
@@ -3091,7 +3094,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 119979
+   "iv": 120060
   },
   {
    "imdb": "tt27351074",
@@ -3163,7 +3166,7 @@
     ]
    },
    "ir": 8,
-   "iv": 494164
+   "iv": 494223
   },
   {
    "imdb": "tt14905854",
@@ -3209,7 +3212,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 143545
+   "iv": 143674
   },
   {
    "imdb": "tt0091251",
@@ -3244,7 +3247,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128548
+   "iv": 128564
   },
   {
    "imdb": "tt0095327",
@@ -3280,7 +3283,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 402386
+   "iv": 402482
   },
   {
    "imdb": "tt34966650",
@@ -3323,7 +3326,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3599
+   "iv": 3602
   },
   {
    "imdb": "tt0118694",
@@ -3370,7 +3373,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193326
+   "iv": 193354
   },
   {
    "imdb": "tt31937069",
@@ -3449,7 +3452,7 @@
     ]
    },
    "ir": 7,
-   "iv": 39946
+   "iv": 39977
   },
   {
    "imdb": "tt32525017",
@@ -3490,7 +3493,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 575
+   "iv": 576
   },
   {
    "imdb": "tt33412851",
@@ -3570,7 +3573,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 30442
+   "iv": 30448
   },
   {
    "imdb": "tt17491088",
@@ -3605,7 +3608,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 110486
+   "iv": 110552
   },
   {
    "imdb": "tt27549797",
@@ -3671,7 +3674,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 29678
+   "iv": 30409
   },
   {
    "imdb": "tt7428530",
@@ -3728,7 +3731,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 5512
+   "iv": 5571
   },
   {
    "imdb": "tt4995790",
@@ -3768,7 +3771,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84036
+   "iv": 84038
   },
   {
    "imdb": "tt26931594",
@@ -3803,7 +3806,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 3938
+   "iv": 3942
   },
   {
    "imdb": "tt42605728",
@@ -3835,7 +3838,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 1075
+   "iv": 1077
   },
   {
    "imdb": "tt14173636",
@@ -3884,7 +3887,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 110655
+   "iv": 111280
   },
   {
    "imdb": "tt30459041",
@@ -3920,7 +3923,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 70025
+   "iv": 70043
   },
   {
    "imdb": "tt35328184",
@@ -3953,7 +3956,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3414
+   "iv": 3416
   },
   {
    "imdb": "tt26933824",
@@ -3988,7 +3991,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89393
+   "iv": 89446
   },
   {
    "imdb": "tt34966678",
@@ -4020,7 +4023,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1048
+   "iv": 1050
   },
   {
    "imdb": "tt31378509",
@@ -4123,7 +4126,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31387
+   "iv": 31390
   },
   {
    "imdb": "tt32499466",
@@ -4168,7 +4171,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 8133
+   "iv": 8170
   },
   {
    "imdb": "tt37510326",
@@ -4213,7 +4216,7 @@
     ]
    },
    "ir": 6.6,
-   "iv": 13855
+   "iv": 14509
   },
   {
    "imdb": "tt34385689",
@@ -4247,7 +4250,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 3041
+   "iv": 3475
   },
   {
    "imdb": "tt35410859",
@@ -4279,7 +4282,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 9990
+   "iv": 10476
   },
   {
    "imdb": "tt19850008",
@@ -4388,7 +4391,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43530
+   "iv": 43538
   },
   {
    "imdb": "tt38063160",
@@ -4422,8 +4425,8 @@
     ],
     "buy": []
    },
-   "ir": 7.9,
-   "iv": 637
+   "ir": 7.8,
+   "iv": 645
   },
   {
    "imdb": "tt36834996",
@@ -4455,7 +4458,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 2418
+   "iv": 2463
   },
   {
    "imdb": "tt34206385",
@@ -4489,7 +4492,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 53020
+   "iv": 53620
   },
   {
    "imdb": "tt38058097",
@@ -4521,8 +4524,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 8.2,
-   "iv": 4252
+   "ir": 8.1,
+   "iv": 4497
   },
   {
    "imdb": "tt36482679",
@@ -4556,7 +4559,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 3591
+   "iv": 3636
   },
   {
    "imdb": "tt28553375",
@@ -4589,8 +4592,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.5,
-   "iv": 5635
+   "ir": 7.6,
+   "iv": 5672
   },
   {
    "imdb": "tt35856133",
@@ -4624,7 +4627,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3418
+   "iv": 3447
   },
   {
    "imdb": "tt38504111",
@@ -4659,7 +4662,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11374
+   "iv": 11411
   },
   {
    "imdb": "tt45368240",
@@ -4692,7 +4695,42 @@
     "buy": []
    },
    "ir": 8.8,
-   "iv": 56405
+   "iv": 60441
+  },
+  {
+   "imdb": "tt9113406",
+   "pos": 113,
+   "title": "Wu-Tang: An American Saga",
+   "orig": "Wu-Tang: An American Saga",
+   "year": 2019,
+   "seen": 0,
+   "found": true,
+   "t": "tv",
+   "id": 90870,
+   "runtime": 0,
+   "seasons": 3,
+   "genres": [
+    "Drama"
+   ],
+   "vote": 8.2,
+   "poster": "/kbZFfquhFg2EOUnKbZedWCs1kWO.jpg",
+   "overview": "Begin jaren negentig begint in New York, tijdens het hoogtepunt van de crack-cocaïne-epidemie, een visionaire muzikant genaamd Bobby Diggs, ook bekend als The RZA, een supergroep te vormen van een tiental jonge, zwarte mannen, die uiteindelijk zullen uitgroeien tot een van de meest onwaarschijnlijke succesverhalen in de Amerikaanse muziekgeschiedenis.",
+   "directors": [
+    "Alex Tse",
+    "RZA"
+   ],
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/90870-wu-tang-an-american-saga/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.2,
+   "iv": 13521
   }
  ],
  "tips": [
@@ -4730,7 +4768,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50004
+   "iv": 50014
   },
   {
    "t": "tv",
@@ -4765,7 +4803,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53009
+   "iv": 53022
   },
   {
    "t": "tv",
@@ -4797,7 +4835,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38448
+   "iv": 38447
   },
   {
    "t": "movie",
@@ -4829,7 +4867,7 @@
     "buy": []
    },
    "ir": 6.1,
-   "iv": 51072
+   "iv": 51073
   },
   {
    "t": "tv",
@@ -4861,7 +4899,41 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69014
+   "iv": 69019
+  },
+  {
+   "t": "tv",
+   "id": 199001,
+   "title": "My Life with the Walter Boys",
+   "orig": "My Life with the Walter Boys",
+   "year": 2023,
+   "poster": "/dQOwpTpBQEqRUcev4423LrU32G6.jpg",
+   "vote": 7.8,
+   "overview": "Nadat ze haar familie heeft verloren bij een tragisch ongeval, wordt de 15-jarige Jackie Howard gedwongen haar bevoorrechte leven in Manhattan te verlaten. Ze trekt in bij de familie Walter, een groot, luidruchtig gezin met tien zonen op het platteland van Colorado. Hier raakt ze verstrikt in een driehoeksverhouding met twee van de broers.",
+   "score": 3.86,
+   "why": [
+    {
+     "title": "Normal People",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt8323628",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/199001-my-life-with-the-walter-boys/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.8,
+   "iv": 29687
   },
   {
    "t": "tv",
@@ -4927,7 +4999,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61159
+   "iv": 61171
   },
   {
    "t": "tv",
@@ -4961,7 +5033,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 56781
+   "iv": 56795
   },
   {
    "t": "movie",
@@ -5002,7 +5074,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 438710
+   "iv": 438735
   },
   {
    "t": "tv",
@@ -5070,7 +5142,39 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36174
+   "iv": 36180
+  },
+  {
+   "t": "tv",
+   "id": 107365,
+   "title": "Bel-Air",
+   "orig": "Bel-Air",
+   "year": 2022,
+   "poster": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
+   "vote": 7.7,
+   "overview": "De reis van een slimme straattiener wiens leven voor altijd verandert wanneer hij van de straten van West-Philadelphia verhuist om bij zijn familie te gaan wonen in een van de rijkste buitenwijken van LA.",
+   "score": 3.26,
+   "why": [
+    {
+     "title": "Normal People",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt12878838",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.4,
+   "iv": 15602
   },
   {
    "t": "movie",
@@ -5098,7 +5202,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53164
+   "iv": 53166
   },
   {
    "t": "movie",
@@ -5130,7 +5234,7 @@
     "buy": []
    },
    "ir": 5.7,
-   "iv": 10794
+   "iv": 10795
   },
   {
    "t": "movie",
@@ -5163,7 +5267,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50911
+   "iv": 50916
   },
   {
    "t": "movie",
@@ -5203,7 +5307,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 15839
+   "iv": 15840
   },
   {
    "t": "tv",
@@ -5238,7 +5342,41 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 20923
+   "iv": 20944
+  },
+  {
+   "t": "tv",
+   "id": 72071,
+   "title": "The Chi",
+   "orig": "The Chi",
+   "year": 2018,
+   "poster": "/niD8X5pEXpmRUDhSPdDOgI3Gw5Q.jpg",
+   "vote": 7.9,
+   "overview": "Een relevant, actueel en onderscheidend coming-of-age-verhaal dat een zestal onderling verbonden personages volgt in de South Side van Chicago. Het verhaal draait om Brandon, een ambitieuze en zelfverzekerde jongeman die ervan droomt ooit een eigen restaurant te openen, maar in conflict verkeert tussen de belofte van een nieuw leven en zijn verantwoordelijkheid tegenover zijn moeder en tienerbroer",
+   "score": 2.95,
+   "why": [
+    {
+     "title": "The Bear",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt6294706",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/72071-the-chi/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.5,
+   "iv": 10121
   },
   {
    "t": "movie",
@@ -5276,7 +5414,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23458
+   "iv": 23478
   },
   {
    "t": "tv",
@@ -5307,7 +5445,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 341751
+   "iv": 341787
   },
   {
    "t": "tv",
@@ -5347,7 +5485,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 65423
+   "iv": 65428
   },
   {
    "t": "movie",
@@ -5377,37 +5515,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 20174
-  },
-  {
-   "t": "tv",
-   "id": 199001,
-   "title": "My Life with the Walter Boys",
-   "orig": "My Life with the Walter Boys",
-   "year": 2023,
-   "poster": "/dQOwpTpBQEqRUcev4423LrU32G6.jpg",
-   "vote": 7.8,
-   "overview": "Nadat ze haar familie heeft verloren bij een tragisch ongeval, wordt de 15-jarige Jackie Howard gedwongen haar bevoorrechte leven in Manhattan te verlaten. Ze trekt in bij de familie Walter, een groot, luidruchtig gezin met tien zonen op het platteland van Colorado. Hier raakt ze verstrikt in een driehoeksverhouding met twee van de broers.",
-   "score": 2.67,
-   "why": [
-    {
-     "title": "Normal People",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt8323628",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/199001-my-life-with-the-walter-boys/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.8,
-   "iv": 29674
+   "iv": 20181
   },
   {
    "t": "tv",
@@ -5437,7 +5545,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134773
+   "iv": 134788
   },
   {
    "t": "tv",
@@ -5537,7 +5645,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55319
+   "iv": 55338
   },
   {
    "t": "tv",
@@ -5605,7 +5713,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 22981
+   "iv": 22982
   },
   {
    "t": "movie",
@@ -5643,7 +5751,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192347
+   "iv": 192353
   },
   {
    "t": "movie",
@@ -5681,7 +5789,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 167213
+   "iv": 167273
   },
   {
    "t": "movie",
@@ -5715,7 +5823,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55215
+   "iv": 55220
   },
   {
    "t": "movie",
@@ -5743,7 +5851,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9300
+   "iv": 9302
   },
   {
    "t": "movie",
@@ -5781,7 +5889,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 463673
+   "iv": 463695
   },
   {
    "t": "movie",
@@ -5819,7 +5927,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18029
+   "iv": 18028
   },
   {
    "t": "movie",
@@ -5915,7 +6023,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99003
+   "iv": 99028
   },
   {
    "t": "tv",
@@ -5950,7 +6058,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 26783
+   "iv": 26804
   },
   {
    "t": "tv",
@@ -5984,7 +6092,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 53532
+   "iv": 53550
   },
   {
    "t": "tv",
@@ -6014,7 +6122,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 79971
+   "iv": 79998
   },
   {
    "t": "movie",
@@ -6042,7 +6150,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22658
+   "iv": 22664
   },
   {
    "t": "tv",
@@ -6073,37 +6181,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58053
-  },
-  {
-   "t": "tv",
-   "id": 72071,
-   "title": "The Chi",
-   "orig": "The Chi",
-   "year": 2018,
-   "poster": "/niD8X5pEXpmRUDhSPdDOgI3Gw5Q.jpg",
-   "vote": 7.9,
-   "overview": "Een relevant, actueel en onderscheidend coming-of-age-verhaal dat een zestal onderling verbonden personages volgt in de South Side van Chicago. Het verhaal draait om Brandon, een ambitieuze en zelfverzekerde jongeman die ervan droomt ooit een eigen restaurant te openen, maar in conflict verkeert tussen de belofte van een nieuw leven en zijn verantwoordelijkheid tegenover zijn moeder en tienerbroer",
-   "score": 2.39,
-   "why": [
-    {
-     "title": "The Bear",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt6294706",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/72071-the-chi/watch?locale=NL",
-    "flatrate": [
-     337
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.5,
-   "iv": 10119
+   "iv": 58054
   },
   {
    "t": "movie",
@@ -6135,7 +6213,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 6594
+   "iv": 6595
   },
   {
    "t": "tv",
@@ -6165,7 +6243,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102407
+   "iv": 102426
   },
   {
    "t": "tv",
@@ -6195,7 +6273,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35722
+   "iv": 35728
   },
   {
    "t": "movie",
@@ -6233,7 +6311,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 174897
+   "iv": 174921
   },
   {
    "t": "movie",
@@ -6291,7 +6369,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42693
+   "iv": 42696
   },
   {
    "t": "movie",
@@ -6319,7 +6397,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15263
+   "iv": 15264
   },
   {
    "t": "movie",
@@ -6347,7 +6425,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 23379
+   "iv": 23380
   },
   {
    "t": "movie",
@@ -6387,7 +6465,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16515
+   "iv": 16531
   },
   {
    "t": "movie",
@@ -6425,7 +6503,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70149
+   "iv": 70154
   },
   {
    "t": "tv",
@@ -6456,7 +6534,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172201
+   "iv": 172219
   },
   {
    "t": "movie",
@@ -6490,7 +6568,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 115181
+   "iv": 115186
   },
   {
    "t": "movie",
@@ -6578,7 +6656,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 25173
+   "iv": 25175
   },
   {
    "t": "tv",
@@ -6608,7 +6686,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68679
+   "iv": 68688
   },
   {
    "t": "movie",
@@ -6643,42 +6721,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22744
-  },
-  {
-   "t": "tv",
-   "id": 72787,
-   "title": "Patrick Melrose",
-   "orig": "Patrick Melrose",
-   "year": 2018,
-   "poster": "/t6ubZ1Bpu0elTzA8tT2mxkrfpxA.jpg",
-   "vote": 7.5,
-   "overview": "Miniserie die zich richt op Patrick Melrose, vanaf zijn diep traumatische jeugd tot en met drugsmisbruik en uiteindelijk tot herstel. Elke aflevering is gewijd aan een van de vijf romans van Melrose.",
-   "score": 2.11,
-   "why": [
-    {
-     "title": "Dopesick",
-     "rating": 9
-    },
-    {
-     "title": "Normal People",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt6586318",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/72787-patrick-melrose/watch?locale=NL",
-    "flatrate": [
-     472,
-     1986
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8,
-   "iv": 36078
+   "iv": 22757
   }
  ],
  "warnings": []
