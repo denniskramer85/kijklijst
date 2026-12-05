@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T07:38:55.634Z",
+ "generatedAt": "2026-12-05T20:25:34.994Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -601,7 +601,8 @@
    "offers": {
     "link": "https://www.themoviedb.org/movie/11202-patton/watch?locale=NL",
     "flatrate": [
-     337
+     337,
+     72
     ],
     "free": [],
     "ads": [],
@@ -1093,10 +1094,12 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      35,
      697
     ],
     "buy": [
+     71,
      35,
      697
     ]
@@ -1536,11 +1539,13 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      10,
      697
