@@ -69,6 +69,8 @@ button, input, select { font: inherit; color: inherit; }
 .tabs { display: flex; gap: 4px; }
 .tabs a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--muted); font-weight: 500; }
 .tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); }
+.tabs a { display: inline-flex; align-items: center; white-space: nowrap; }
+.badge { display: inline-grid; place-items: center; min-width: 19px; height: 19px; padding: 0 5px; margin-left: 6px; border-radius: 999px; background: var(--good-fill); color: var(--on-good); font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .sync { margin-left: auto; display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 14px; }
 .bar { width: 120px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .bar span { display: block; height: 100%; background: var(--accent-fill); width: 0; transition: width .3s; }
@@ -121,6 +123,7 @@ main { padding: 24px 0 56px; }
 .s-none .poster img, .s-unknown .poster img { filter: grayscale(.9); opacity: .55; }
 .s-none .pill, .s-unknown .pill, .s-loading .pill { color: var(--muted); }
 .seen { position: absolute; right: 8px; top: 8px; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: rgba(20,18,28,.78); color: #fff; }
+.fresh { position: absolute; left: 8px; bottom: 8px; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--good-fill); color: var(--on-good); box-shadow: 0 1px 4px rgba(0,0,0,.25); }
 .card h3 { font: 600 15px/1.25 var(--font-body); overflow-wrap: anywhere; }
 .card .sub { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 .card .why { color: var(--muted); font-size: 13px; line-height: 1.35; }
@@ -177,11 +180,30 @@ dialog::backdrop { background: rgba(12,10,18,.6); }
 .detail .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .detail .actions a.btn { text-decoration: none; color: var(--ink); }
 .close { position: sticky; top: 0; float: right; margin: 10px 10px 0 0; z-index: 2; }
+/* Tijdlijn */
+.timeline { display: grid; gap: 26px; max-width: 760px; }
+.tl-day { display: grid; gap: 8px; }
+.tl-day h2 { font-size: 15px; font-weight: 600; color: var(--muted); font-family: var(--font-body); }
+.ev { display: grid; grid-template-columns: 46px 1fr; gap: 14px; align-items: center; padding: 10px 12px 10px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); cursor: pointer; text-align: left; width: 100%; }
+.ev:hover { border-color: var(--muted); }
+.ev .thumb { width: 46px; aspect-ratio: 2 / 3; border-radius: 6px; overflow: hidden; background: var(--poster-empty); }
+.ev .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ev .body { display: grid; gap: 5px; min-width: 0; }
+.ev strong { font-weight: 600; overflow-wrap: anywhere; }
+.ev .what { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); }
+.ev.in .what b { color: var(--good); font-weight: 600; }
+.ev.out { background: transparent; }
+.ev.out .thumb img { filter: grayscale(1); opacity: .6; }
+.ev .logo { width: 24px; height: 24px; border-radius: 6px; }
+.ev .unseen { font-size: 11px; font-weight: 700; color: var(--on-good); background: var(--good-fill); border-radius: 999px; padding: 1px 7px; }
+.offer .prov .since { color: var(--muted); font-weight: 400; font-size: 13px; }
 @media (max-width: 600px) {
   .detail { grid-template-columns: 1fr; }
   .detail .poster { max-width: 150px; }
   .offer { grid-template-columns: 1fr; gap: 4px; }
   .sync { margin-left: 0; width: 100%; justify-content: space-between; }
+  .tabs { width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .tabs a { padding: 6px 11px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 18px 12px; }
 }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 18px 0 30px; }
@@ -195,6 +217,7 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
     <a class="brand" href="#kijklijst">Kijk<i>lijst</i></a>
     <nav class="tabs" aria-label="Onderdelen">
       <a href="#kijklijst" data-tab="kijklijst">Kijklijst</a>
+      <a href="#nieuw" data-tab="nieuw">Nieuw<span class="badge" id="newBadge" hidden></span></a>
       <a href="#tips" data-tab="tips">Tips</a>
       <a href="#instellingen" data-tab="instellingen">Instellingen</a>
     </nav>
@@ -235,6 +258,23 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
       </div>
       <div class="grid" id="grid"></div>
     </div>
+  </section>
+
+  <!-- Nieuw -->
+  <section id="view-nieuw" hidden>
+    <div class="summary">
+      <div class="headline-row">
+        <div>
+          <p class="headline" id="newHead"></p>
+          <p id="newSub" style="color:var(--muted);margin-top:8px;max-width:68ch"></p>
+        </div>
+        <div class="row">
+          <label class="check" id="newMineWrap"><input type="checkbox" id="newMine" checked> Alleen mijn diensten</label>
+          <label class="check"><input type="checkbox" id="newOut" checked> Ook wat verdwijnt</label>
+        </div>
+      </div>
+    </div>
+    <div class="timeline" id="timeline"></div>
   </section>
 
   <!-- Tips -->
@@ -307,8 +347,8 @@ const store = {
 
 /* -------------------------------------------------------------------- state */
 let D = null;                                                    // data/data.json, written by the daily sync
-const L = { services: store.get("services", null), hidden: store.get("hidden", []) };   // choices kept on this device
-const ui = { tab: "kijklijst", status: "all", service: null, type: "all", q: "", sort: "added", hideSeen: false, tipsMine: false, reroll: 0, svcQ: "", loadError: null };
+const L = { services: store.get("services", null), hidden: store.get("hidden", []), newSeen: store.get("newSeen", null) };   // choices kept on this device
+const ui = { tab: "kijklijst", status: "all", service: null, type: "all", q: "", sort: "added", hideSeen: false, tipsMine: false, reroll: 0, newMine: true, newOut: true, newSince: null, svcQ: "", loadError: null };
 
 const mineSet = () => new Set(L.services || (D && D.defaultServices) || []);
 const myServices = () => [...mineSet()];
@@ -353,9 +393,11 @@ function offerLogos(a, mine) {
 /* ------------------------------------------------------------ render: shell */
 function render() {
   document.querySelectorAll(".tabs a").forEach(a => a.dataset.tab === ui.tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  for (const t of ["kijklijst", "tips", "instellingen"]) $("view-" + t).hidden = t !== ui.tab;
+  for (const t of ["kijklijst", "nieuw", "tips", "instellingen"]) $("view-" + t).hidden = t !== ui.tab;
   $("syncText").textContent = D ? "Bijgewerkt " + when(D.generatedAt) + (isStale() ? " · verouderd" : "") : "";
+  renderBadge();
   if (ui.tab === "kijklijst") renderList();
+  else if (ui.tab === "nieuw") renderNew();
   else if (ui.tab === "tips") renderTips();
   else renderSettings();
 }
@@ -364,6 +406,75 @@ function when(iso) {
   return (today ? "vandaag " : d.toLocaleDateString("nl-NL", { day: "numeric", month: "short" }) + " ") + d.toLocaleTimeString("nl-NL", { hour: "2-digit", minute: "2-digit" });
 }
 const isStale = () => D && Date.now() - new Date(D.generatedAt).getTime() > 3 * 864e5;
+
+/* ------------------------------------------------------ beschikbaarheid */
+const WEEK = 7 * 864e5;
+// Gebeurtenissen van titels die nog op de lijst staan; met "alleen mijn diensten" blijven alleen die diensten over.
+function relevantEvents(onlyMine) {
+  if (!D || !D.events) return [];
+  const mine = mineSet(), byId = new Map(D.watchlist.map(w => [w.imdb, w]));
+  const out = [];
+  for (const e of D.events) {
+    const w = byId.get(e.imdb); if (!w) continue;
+    const p = onlyMine && mine.size ? e.p.filter(id => mine.has(id)) : e.p;
+    if (p.length) out.push({ ...e, p, w });
+  }
+  return out;
+}
+// Titels die de afgelopen week op een (eigen) dienst verschenen en daar nu nog staan
+function freshSet() {
+  const mine = mineSet(), set = new Set(), now = Date.now();
+  for (const e of relevantEvents(true)) {
+    if (e.k !== "in" || now - Date.parse(e.at) > WEEK || !e.w.offers) continue;
+    const stream = new Set([...e.w.offers.flatrate, ...e.w.offers.free, ...e.w.offers.ads]);
+    if (e.p.some(id => stream.has(id))) set.add(e.imdb);
+  }
+  return set;
+}
+function unseenCount() {
+  const since = L.newSeen || new Date(Date.now() - WEEK).toISOString();
+  return relevantEvents(true).filter(e => e.k === "in" && e.at > since).length;
+}
+function renderBadge() {
+  const n = ui.tab === "nieuw" ? 0 : unseenCount(), b = $("newBadge");
+  b.hidden = !n; b.textContent = n > 99 ? "99+" : n;
+  b.title = n ? `${n} nieuw sinds je vorige bezoek` : "";
+}
+function dayLabel(iso) {
+  const d = new Date(iso), t = new Date(); t.setHours(0, 0, 0, 0);
+  const diff = Math.round((t - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5);
+  const s = d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", ...(d.getFullYear() !== t.getFullYear() ? { year: "numeric" } : {}) });
+  return diff === 0 ? "Vandaag" : diff === 1 ? "Gisteren" : s.charAt(0).toUpperCase() + s.slice(1);
+}
+function renderNew() {
+  const tl = $("timeline");
+  if (!D) { $("newHead").textContent = "Nieuw beschikbaar"; $("newSub").textContent = ""; tl.innerHTML = ""; return; }
+  // Wat nieuw is sinds het vorige bezoek, markeren en daarna als gezien onthouden
+  if (ui.newSince === null) ui.newSince = L.newSeen || new Date(Date.now() - WEEK).toISOString();
+  const latest = (D.events || []).reduce((m, e) => e.at > m ? e.at : m, "");
+  if (latest && latest !== L.newSeen) { L.newSeen = latest; store.set("newSeen", latest); }
+  const mine = mineSet(), hasMine = mine.size > 0;
+  $("newMineWrap").hidden = !hasMine;
+  const list = relevantEvents(ui.newMine).filter(e => ui.newOut || e.k === "in");
+  const month = relevantEvents(ui.newMine).filter(e => e.k === "in" && Date.now() - Date.parse(e.at) < 30 * 864e5);
+  const n = new Set(month.map(e => e.imdb)).size;
+  const where = ui.newMine && hasMine ? "op je diensten" : "op een streamingdienst";
+  $("newHead").innerHTML = n ? `<b>${n}</b> ${n === 1 ? "titel" : "titels"} van je watchlist ${n === 1 ? "kwam" : "kwamen"} de afgelopen 30 dagen ${where} beschikbaar.`
+                             : `De afgelopen 30 dagen kwam er niets van je watchlist ${where} bij.`;
+  $("newSub").innerHTML = "Het aanbod van je watchlist wordt vier keer per dag vergeleken. Wat erbij komt of verdwijnt, staat hier, tot 90 dagen terug."
+    + (hasMine ? "" : ` Kies bij <a href="#instellingen">Instellingen</a> je diensten om alleen die te volgen.`);
+  if (!list.length) { tl.innerHTML = `<div class="empty"><h2>Nog niets te melden</h2><p>${ui.newMine && hasMine ? "Zet het filter uit om ook andere diensten te zien." : "Zodra een titel op je watchlist ergens bij komt of verdwijnt, zie je het hier."}</p></div>`; return; }
+  const days = new Map();
+  for (const e of list) { const k = dayLabel(e.at); if (!days.has(k)) days.set(k, []); days.get(k).push(e); }
+  tl.innerHTML = [...days].map(([day, evs]) => `<div class="tl-day"><h2>${esc(day)}</h2>${evs.map(e => `
+    <button class="ev ${e.k}" type="button" data-open="${esc(e.imdb)}">
+      <span class="thumb">${e.w.poster ? `<img src="${IMG}w92${esc(e.w.poster)}" alt="" loading="lazy">` : ""}</span>
+      <span class="body">
+        <strong>${esc(e.w.title)}${e.k === "in" && e.at > ui.newSince ? ` <span class="unseen">Nieuw</span>` : ""}</strong>
+        <span class="what">${e.k === "in" ? "<b>Nu op</b>" : "Niet meer op"} ${e.p.map(id => logo(id)).join("")} ${esc(e.p.map(provName).join(", "))}</span>
+      </span>
+    </button>`).join("")}</div>`).join("");
+}
 
 /* ------------------------------------------------------- render: kijklijst */
 function renderStart() {
@@ -385,7 +496,8 @@ function renderList() {
   const rows = D.watchlist.map(w => ({ w, a: analyse(w, mine) }));
   $("hideSeenWrap").hidden = !rows.some(r => r.w.seen);
   const base = rows.filter(r => !(ui.hideSeen && r.w.seen));
-  const count = { all: base.length, mine: 0, other: 0, paid: 0, none: 0 };
+  const fresh = freshSet();
+  const count = { all: base.length, fresh: base.filter(r => fresh.has(r.w.imdb)).length, mine: 0, other: 0, paid: 0, none: 0 };
   const perSvc = new Map();
   for (const r of base) {
     if (count[r.a.code] !== undefined) count[r.a.code]++;
@@ -403,12 +515,13 @@ function renderList() {
   const others = [...perSvc].filter(([id]) => !mine.has(id)).sort((a, b) => b[1] - a[1]).slice(0, 5);
   $("facetsOther").innerHTML = others.length ? `<span class="lead">Elders het meest</span>` + others.map(([id]) => facet(id, true)).join("") : "";
 
-  const chips = [["all", "Alles"], ["mine", "Op mijn diensten"], ["other", "Andere diensten"], ["paid", "Huur of koop"], ["none", "Niet te streamen"]];
+  if (ui.status === "fresh" && !count.fresh) ui.status = "all";
+  const chips = [["all", "Alles"], ...(count.fresh ? [["fresh", "Nieuw deze week"]] : []), ["mine", "Op mijn diensten"], ["other", "Andere diensten"], ["paid", "Huur of koop"], ["none", "Niet te streamen"]];
   $("statusChips").innerHTML = chips.map(([k, label]) => `<button class="chip" type="button" data-status="${k}" aria-pressed="${ui.status === k}">${label}<b>${count[k]}</b></button>`).join("");
 
   const q = norm(ui.q);
   const list = base.filter(r => {
-    if (ui.status !== "all" && r.a.code !== ui.status) return false;
+    if (ui.status === "fresh" ? !fresh.has(r.w.imdb) : ui.status !== "all" && r.a.code !== ui.status) return false;
     if (ui.service != null && !(r.a.stream || []).includes(ui.service)) return false;
     if (ui.type !== "all" && r.w.t !== ui.type) return false;
     if (q && !norm([r.w.title, r.w.orig, (r.w.directors || []).join(" "), (r.w.genres || []).join(" "), r.w.year].join(" ")).includes(q)) return false;
@@ -422,16 +535,16 @@ function renderList() {
     title: (x, y) => x.w.title.localeCompare(y.w.title, "nl")
   };
   list.sort(sorters[ui.sort]);
-  $("grid").innerHTML = list.length ? list.map(r => cardHtml(r, mine)).join("")
+  $("grid").innerHTML = list.length ? list.map(r => cardHtml(r, mine, fresh.has(r.w.imdb))).join("")
     : `<div class="empty" style="grid-column:1/-1"><h2>Geen titels gevonden</h2><p>Pas je filters aan of wis je zoekopdracht.</p></div>`;
 }
 const scoreLabel = x => x.ir ? "IMDb " + fmt1(x.ir) : x.vote ? "TMDB " + fmt1(x.vote) : "";
 const scoreOf = x => x.ir || x.vote || 0;
 const subLine = x => [x.year || "", x.t === "tv" ? (x.seasons ? x.seasons + (x.seasons === 1 ? " seizoen" : " seizoenen") : "Serie") : fmtRuntime(x.runtime), scoreLabel(x)].filter(Boolean).join(" · ");
-function cardHtml(r, mine) {
+function cardHtml(r, mine, isFresh) {
   const w = r.w, a = r.a;
   return `<article class="card s-${a.code}" tabindex="0" role="button" data-open="${esc(w.imdb)}" aria-label="${esc(w.title)}: ${esc(STATUS[a.code])}">
-    <div class="poster">${posterHtml(w.poster, w.title)}<span class="pill">${STATUS[a.code]}</span>${w.seen ? `<span class="seen">Gezien · ${w.seen}</span>` : ""}</div>
+    <div class="poster">${posterHtml(w.poster, w.title)}<span class="pill">${STATUS[a.code]}</span>${w.seen ? `<span class="seen">Gezien · ${w.seen}</span>` : ""}${isFresh ? `<span class="fresh">Nieuw</span>` : ""}</div>
     <h3>${esc(w.title)}</h3>
     <p class="sub">${esc(subLine(w))}</p>
     <div class="logos">${offerLogos(a, mine)}</div>
@@ -493,11 +606,12 @@ function renderSettings() {
 }
 
 /* ------------------------------------------------------------------ detail */
-function offersHtml(o, mine) {
+const shortDate = iso => new Date(iso).toLocaleDateString("nl-NL", { day: "numeric", month: "short" });
+function offersHtml(o, mine, since) {
   if (!o) return `<p class="sub">Het aanbod voor deze titel is niet bekend.</p>`;
   const groups = [["flatrate", "Abonnement"], ["free", "Gratis"], ["ads", "Gratis met reclame"], ["rent", "Huren"], ["buy", "Kopen"]];
   const rows = groups.filter(([k]) => o[k].length).map(([k, label]) =>
-    `<div class="offer"><span>${label}</span><div class="list">${o[k].map(id => `<span class="prov ${mine.has(id) && k !== "rent" && k !== "buy" ? "mine" : ""}">${logo(id)}${esc(provName(id))}</span>`).join("")}</div></div>`);
+    `<div class="offer"><span>${label}</span><div class="list">${o[k].map(id => `<span class="prov ${mine.has(id) && k !== "rent" && k !== "buy" ? "mine" : ""}">${logo(id)}${esc(provName(id))}${since && since[id] && k !== "rent" && k !== "buy" ? ` <span class="since">sinds ${shortDate(since[id])}</span>` : ""}</span>`).join("")}</div></div>`);
   return rows.length ? `<div class="offers">${rows.join("")}</div>` : `<p class="sub">In dit land is deze titel nu nergens te streamen, huren of kopen.</p>`;
 }
 function openDetail(html) { const d = $("dlg"); d.innerHTML = `<button class="btn ghost close" type="button" data-close>Sluiten</button>` + html; if (!d.open) d.showModal(); d.scrollTop = 0; }
@@ -507,6 +621,13 @@ function scoresLine(x) {
   if (x.ir) parts.push(`IMDb ${fmt1(x.ir)}${x.iv ? " (" + fmtVotes(x.iv) + " stemmen)" : ""}`);
   if (x.vote) parts.push(`TMDB ${fmt1(x.vote)}`);
   return parts.length ? `<p class="sub">${esc(parts.join(" · "))}</p>` : "";
+}
+function goneHtml(x) {
+  if (!x.imdb || !D.events) return "";
+  const now = Date.now(), cur = x.offers ? new Set([...x.offers.flatrate, ...x.offers.free, ...x.offers.ads]) : new Set();
+  const gone = D.events.filter(e => e.imdb === x.imdb && e.k === "out" && now - Date.parse(e.at) < 60 * 864e5)
+    .map(e => ({ at: e.at, p: e.p.filter(id => !cur.has(id)) })).filter(e => e.p.length);
+  return gone.map(e => `<p class="sub">Niet meer op ${esc(e.p.map(provName).join(", "))} sinds ${shortDate(e.at)}</p>`).join("");
 }
 function detailHtml(x, extra, actions) {
   const mine = mineSet();
@@ -520,7 +641,7 @@ function detailHtml(x, extra, actions) {
       ${scoresLine(x)}
       ${extra || ""}
       ${x.overview ? `<p class="overview">${esc(x.overview)}</p>` : ""}
-      ${x.found === false ? `<p class="sub">Deze titel is niet gevonden bij TMDB, dus er is geen aanbod bekend.</p>` : offersHtml(x.offers, mine)}
+      ${x.found === false ? `<p class="sub">Deze titel is niet gevonden bij TMDB, dus er is geen aanbod bekend.</p>` : offersHtml(x.offers, mine, x.since)}${goneHtml(x)}
       <div class="actions">
         ${x.offers && x.offers.link ? `<a class="btn primary" href="${esc(x.offers.link)}" target="_blank" rel="noopener">Bekijk het aanbod</a>` : ""}
         ${actions}
@@ -541,7 +662,7 @@ function openTip(key) {
 /* ------------------------------------------------------------------ events */
 function setTab() {
   const h = location.hash.replace("#", "");
-  ui.tab = ["kijklijst", "tips", "instellingen"].includes(h) ? h : "kijklijst";
+  ui.tab = ["kijklijst", "nieuw", "tips", "instellingen"].includes(h) ? h : "kijklijst";
   render();
 }
 window.addEventListener("hashchange", setTab);
@@ -572,6 +693,8 @@ $("btnPick").addEventListener("click", () => {
   if (from.length) openWatchlistItem(from[Math.floor(Math.random() * from.length)].imdb);
 });
 $("tipsMine").addEventListener("change", e => { ui.tipsMine = e.target.checked; renderTips(); });
+$("newMine").addEventListener("change", e => { ui.newMine = e.target.checked; renderNew(); });
+$("newOut").addEventListener("change", e => { ui.newOut = e.target.checked; renderNew(); });
 $("btnReroll").addEventListener("click", () => { ui.reroll++; renderTips(); });
 $("svcSearch").addEventListener("input", e => { ui.svcQ = e.target.value; renderSettings(); });
 $("btnSvcReset").addEventListener("click", () => { L.services = null; store.del("services"); ui.service = null; renderSettings(); });

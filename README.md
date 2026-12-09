@@ -9,7 +9,8 @@ Vier keer per dag draait de taak **Kijklijst verversen** (GitHub Actions). Die t
 1. leest de openbare IMDb-watchlist en de beoordelingen van het profiel uit `config.json`;
 2. zoekt elke titel op bij TMDB en haalt daar de filmgegevens en het streamingaanbod (JustWatch) op;
 3. stelt tips samen uit titels die verwant zijn aan hoog beoordeelde films en de watchlist;
-4. bewaart het resultaat in `site/data/data.json` en publiceert de map `site/` via GitHub Pages.
+4. vergelijkt het aanbod met de vorige runs en legt vast welke titels op een dienst verschijnen of verdwijnen (`scripts/history.mjs`; de stand staat in `cache/cache.json`, de gebeurtenissen van de laatste 90 dagen in `data.json`);
+5. bewaart het resultaat in `site/data/data.json` en publiceert de map `site/` via GitHub Pages.
 
 De app zelf (`site/index.html`) leest alleen dat ene gegevensbestand. Welke diensten "van mij" zijn wordt per apparaat in de browser onthouden; `services` in `config.json` is de standaardkeuze voor een nieuw apparaat.
 

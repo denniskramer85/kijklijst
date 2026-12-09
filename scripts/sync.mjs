@@ -13,6 +13,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { track, sinceOf, mergeEvents } from "./history.mjs";
 import { createGunzip } from "node:zlib";
 import { Readable } from "node:stream";
 
@@ -323,6 +324,14 @@ try {
     });
   });
   outList.sort((a, b) => a.pos - b.pos);
+
+  // Beschikbaarheid: wat is erbij gekomen of verdwenen sinds de vorige runs
+  const sameRegion = cache.availRegion === region && cache.avail;
+  if (!sameRegion) { cache.avail = {}; cache.availRegion = region; }
+  const fresh = track(cache.avail, outList, now);
+  for (const x of outList) { const s = sinceOf(cache.avail, x.imdb); if (s) x.since = s; }
+  const events = mergeEvents(fresh, sameRegion && previous && previous.region === region ? previous.events : [], outList, now);
+  log(`Beschikbaarheid: ${fresh.filter(e => e.k === "in").length} nieuw, ${fresh.filter(e => e.k === "out").length} verdwenen${sameRegion ? "" : " (eerste meting, nog geen vergelijking)"}`);
   const missing = outList.filter(x => !x.found).length;
   log(`TMDB: ${outList.length - missing} gevonden, ${missing} niet gevonden${skipped ? ", " + skipped + " overgeslagen (geen film of serie)" : ""}`);
 
@@ -399,7 +408,7 @@ try {
   await writeJson("site/data/data.json", {
     version: 1, generatedAt: new Date(now).toISOString(), region, nick: user.nick || "",
     stats: { watchlist: outList.length, ratings: ratings.length, skipped },
-    defaultServices, catalog, providers, watchlist: outList, tips, warnings
+    defaultServices, catalog, providers, watchlist: outList, tips, events, warnings
   }, 1);
   await writeJson("cache/cache.json", cache, 0);
   log(`Klaar: ${tmdbCalls} TMDB-aanvragen, ${warnings.length} waarschuwing(en).`);
