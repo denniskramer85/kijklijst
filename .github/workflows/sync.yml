@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -63,6 +63,19 @@ jobs:
         if: ${{ !cancelled() }}
         with:
           path: site
-      - id: deploy
+          name: github-pages-${{ github.run_attempt }}   # eigen naam per poging, zodat opnieuw starten ook werkt
+      # GitHub vindt het zojuist geüploade pakket soms nog niet; dan na een korte pauze nog een keer.
+      - id: deploy1
         uses: actions/deploy-pages@v5
         if: ${{ !cancelled() }}
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Even wachten voor een tweede poging
+        if: ${{ !cancelled() && steps.deploy1.outcome == 'failure' }}
+        run: sleep 45
+      - id: deploy2
+        uses: actions/deploy-pages@v5
+        if: ${{ !cancelled() && steps.deploy1.outcome == 'failure' }}
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
