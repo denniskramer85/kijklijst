@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T20:48:51.914Z",
+ "generatedAt": "2026-12-10T14:25:07.558Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
-  "watchlist": 113,
+  "watchlist": 110,
   "ratings": 847,
   "skipped": 0
  },
@@ -453,7 +453,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1038778
+   "iv": 1038860
   },
   {
    "imdb": "tt1191111",
@@ -486,7 +486,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96297
+   "iv": 96306
   },
   {
    "imdb": "tt11214590",
@@ -532,7 +532,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178542
+   "iv": 178554
   },
   {
    "imdb": "tt2948372",
@@ -574,7 +574,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462461
+   "iv": 462515
   },
   {
    "imdb": "tt0066206",
@@ -620,7 +620,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114793
+   "iv": 114799
   },
   {
    "imdb": "tt1832382",
@@ -661,7 +661,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 282137
+   "iv": 282153
   },
   {
    "imdb": "tt14208870",
@@ -707,7 +707,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138346
+   "iv": 138358
   },
   {
    "imdb": "tt5461944",
@@ -746,7 +746,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81193
+   "iv": 81204
   },
   {
    "imdb": "tt9620292",
@@ -788,7 +788,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262524
+   "iv": 262546
   },
   {
    "imdb": "tt13845660",
@@ -873,7 +873,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241260
+   "iv": 241329
   },
   {
    "imdb": "tt7160372",
@@ -924,7 +924,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195322
+   "iv": 195351
   },
   {
    "imdb": "tt3612616",
@@ -966,7 +966,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66546
+   "iv": 66551
   },
   {
    "imdb": "tt0208629",
@@ -997,7 +997,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7934
+   "iv": 7935
   },
   {
    "imdb": "tt16277242",
@@ -1032,7 +1032,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180511
+   "iv": 180554
   },
   {
    "imdb": "tt10370644",
@@ -1112,7 +1112,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 264684
+   "iv": 264757
   },
   {
    "imdb": "tt20561198",
@@ -1161,7 +1161,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44046
+   "iv": 44061
   },
   {
    "imdb": "tt24082438",
@@ -1198,7 +1198,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66292
+   "iv": 66297
   },
   {
    "imdb": "tt1305619",
@@ -1232,7 +1232,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1821
+   "iv": 1823
   },
   {
    "imdb": "tt20426466",
@@ -1301,43 +1301,8 @@
    "iv": 6676
   },
   {
-   "imdb": "tt33323674",
-   "pos": 22,
-   "title": "Chef's Table: Noodles",
-   "orig": "Chef's Table: Noodles",
-   "year": 2024,
-   "seen": 0,
-   "found": true,
-   "t": "tv",
-   "id": 270480,
-   "runtime": 0,
-   "seasons": 1,
-   "genres": [
-    "Documentaire"
-   ],
-   "vote": 7.9,
-   "poster": "/4jSqWny3Th2iWg2AtQPA1pf5ykP.jpg",
-   "overview": "Ontdek de kunst van noedels maken met wereldberoemde chef-koks die hun culinaire reizen en de verhalen achter hun heerlijke bekende gerechten delen.",
-   "directors": [
-    "David Gelb"
-   ],
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/270480-chef-s-table-noodles/watch?locale=NL",
-    "flatrate": [
-     8,
-     175
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.5,
-   "iv": 582
-  },
-  {
    "imdb": "tt8368368",
-   "pos": 23,
+   "pos": 22,
    "title": "The Apprentice",
    "orig": "The Apprentice",
    "year": 2024,
@@ -1382,11 +1347,11 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77489
+   "iv": 77506
   },
   {
    "imdb": "tt22022452",
-   "pos": 24,
+   "pos": 23,
    "title": "Inside Out 2",
    "orig": "Inside Out 2",
    "year": 2024,
@@ -1431,11 +1396,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 264743
+   "iv": 264792
   },
   {
    "imdb": "tt31392609",
-   "pos": 25,
+   "pos": 24,
    "title": "How to Make Millions Before Grandma Dies",
    "orig": "Lahn Mah",
    "year": 2024,
@@ -1472,11 +1437,11 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24065
+   "iv": 24079
   },
   {
    "imdb": "tt11563598",
-   "pos": 26,
+   "pos": 25,
    "title": "A Complete Unknown",
    "orig": "A Complete Unknown",
    "year": 2024,
@@ -1517,11 +1482,11 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124712
+   "iv": 124740
   },
   {
    "imdb": "tt13097932",
-   "pos": 27,
+   "pos": 26,
    "title": "One Life",
    "orig": "One Life",
    "year": 2023,
@@ -1561,11 +1526,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42372
+   "iv": 42392
   },
   {
    "imdb": "tt15783698",
-   "pos": 28,
+   "pos": 27,
    "title": "South Park: The Streaming Wars",
    "orig": "South Park: The Streaming Wars",
    "year": 2022,
@@ -1599,7 +1564,7 @@
   },
   {
    "imdb": "tt21198156",
-   "pos": 29,
+   "pos": 28,
    "title": "South Park: The Streaming Wars Part 2",
    "orig": "South Park: The Streaming Wars Part 2",
    "year": 2022,
@@ -1633,7 +1598,7 @@
   },
   {
    "imdb": "tt5040012",
-   "pos": 30,
+   "pos": 29,
    "title": "Nosferatu",
    "orig": "Nosferatu",
    "year": 2024,
@@ -1672,11 +1637,11 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285270
+   "iv": 285365
   },
   {
    "imdb": "tt26743414",
-   "pos": 31,
+   "pos": 30,
    "title": "Monsieur Aznavour",
    "orig": "Monsieur Aznavour",
    "year": 2024,
@@ -1722,11 +1687,11 @@
     ]
    },
    "ir": 7.2,
-   "iv": 5004
+   "iv": 5007
   },
   {
    "imdb": "tt30953834",
-   "pos": 32,
+   "pos": 31,
    "title": "Teaches of Peaches",
    "orig": "Teaches of Peaches",
    "year": 2024,
@@ -1765,7 +1730,7 @@
   },
   {
    "imdb": "tt32149731",
-   "pos": 33,
+   "pos": 32,
    "title": "¡Casa Bonita Mi Amor!",
    "orig": "¡Casa bonita mi amor!",
    "year": 2024,
@@ -1794,11 +1759,11 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1932
+   "iv": 1933
   },
   {
    "imdb": "tt0088847",
-   "pos": 34,
+   "pos": 33,
    "title": "The Breakfast Club",
    "orig": "The Breakfast Club",
    "year": 1985,
@@ -1835,11 +1800,11 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480111
+   "iv": 480145
   },
   {
    "imdb": "tt23782584",
-   "pos": 35,
+   "pos": 34,
    "title": "Nr. 24",
    "orig": "Nr. 24",
    "year": 2024,
@@ -1871,11 +1836,11 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21464
+   "iv": 21471
   },
   {
    "imdb": "tt6787076",
-   "pos": 36,
+   "pos": 35,
    "title": "Open Seas",
    "orig": "Niemand in de stad",
    "year": 2018,
@@ -1911,11 +1876,11 @@
     ]
    },
    "ir": 7,
-   "iv": 1904
+   "iv": 1905
   },
   {
    "imdb": "tt0092005",
-   "pos": 37,
+   "pos": 36,
    "title": "Stand by Me",
    "orig": "Stand by Me",
    "year": 1986,
@@ -1948,11 +1913,11 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499617
+   "iv": 499684
   },
   {
    "imdb": "tt11790780",
-   "pos": 38,
+   "pos": 37,
    "title": "The Alpinist",
    "orig": "The Alpinist",
    "year": 2021,
@@ -1992,11 +1957,11 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17721
+   "iv": 17723
   },
   {
    "imdb": "tt14452174",
-   "pos": 39,
+   "pos": 38,
    "title": "Soundtrack to a Coup d'Etat",
    "orig": "Soundtrack to a Coup d'Etat",
    "year": 2024,
@@ -2033,11 +1998,11 @@
     ]
    },
    "ir": 7.8,
-   "iv": 4316
+   "iv": 4318
   },
   {
    "imdb": "tt12789212",
-   "pos": 40,
+   "pos": 39,
    "title": "Final Account",
    "orig": "Final Account",
    "year": 2020,
@@ -2070,7 +2035,7 @@
   },
   {
    "imdb": "tt2545118",
-   "pos": 41,
+   "pos": 40,
    "title": "Blackfish",
    "orig": "Blackfish",
    "year": 2013,
@@ -2098,11 +2063,11 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77399
+   "iv": 77404
   },
   {
    "imdb": "tt26629652",
-   "pos": 42,
+   "pos": 41,
    "title": "Loveable",
    "orig": "Elskling",
    "year": 2024,
@@ -2139,11 +2104,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5468
+   "iv": 5471
   },
   {
    "imdb": "tt31193180",
-   "pos": 43,
+   "pos": 42,
    "title": "Sinners",
    "orig": "Sinners",
    "year": 2025,
@@ -2183,11 +2148,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 548342
+   "iv": 548570
   },
   {
    "imdb": "tt36704220",
-   "pos": 44,
+   "pos": 43,
    "title": "Kees vliegt écht uit",
    "orig": "Kees vliegt écht uit",
    "year": 2025,
@@ -2221,7 +2186,7 @@
   },
   {
    "imdb": "tt36408401",
-   "pos": 45,
+   "pos": 44,
    "title": "The Further Mis-Adventures of Cliff Booth",
    "orig": "The Further Mis-Adventures of Cliff Booth",
    "year": 2026,
@@ -2250,12 +2215,12 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.8,
-   "iv": 7429
+   "ir": 7.7,
+   "iv": 7735
   },
   {
    "imdb": "tt0083987",
-   "pos": 46,
+   "pos": 45,
    "title": "Gandhi",
    "orig": "Gandhi",
    "year": 1982,
@@ -2294,11 +2259,11 @@
     ]
    },
    "ir": 8,
-   "iv": 247874
+   "iv": 247878
   },
   {
    "imdb": "tt0072684",
-   "pos": 47,
+   "pos": 46,
    "title": "Barry Lyndon",
    "orig": "Barry Lyndon",
    "year": 1975,
@@ -2335,11 +2300,11 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211014
+   "iv": 211045
   },
   {
    "imdb": "tt28613536",
-   "pos": 48,
+   "pos": 47,
    "title": "Bob Trevino Likes It",
    "orig": "Bob Trevino Likes It",
    "year": 2024,
@@ -2380,11 +2345,11 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8968
+   "iv": 8971
   },
   {
    "imdb": "tt31688586",
-   "pos": 49,
+   "pos": 48,
    "title": "Nouvelle Vague",
    "orig": "Nouvelle Vague",
    "year": 2025,
@@ -2420,11 +2385,11 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12929
+   "iv": 12937
   },
   {
    "imdb": "tt27847051",
-   "pos": 50,
+   "pos": 49,
    "title": "The Secret Agent",
    "orig": "O Agente Secreto",
    "year": 2025,
@@ -2466,11 +2431,11 @@
     ]
    },
    "ir": 7.2,
-   "iv": 66333
+   "iv": 66365
   },
   {
    "imdb": "tt0113540",
-   "pos": 51,
+   "pos": 50,
    "title": "Kids",
    "orig": "Kids",
    "year": 1995,
@@ -2499,11 +2464,11 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93280
+   "iv": 93289
   },
   {
    "imdb": "tt0074084",
-   "pos": 52,
+   "pos": 51,
    "title": "1900",
    "orig": "Novecento",
    "year": 1976,
@@ -2532,11 +2497,11 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28246
+   "iv": 28248
   },
   {
    "imdb": "tt0203119",
-   "pos": 53,
+   "pos": 52,
    "title": "Sexy Beast",
    "orig": "Sexy Beast",
    "year": 2000,
@@ -2566,11 +2531,11 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77884
+   "iv": 77891
   },
   {
    "imdb": "tt0375063",
-   "pos": 54,
+   "pos": 53,
    "title": "Sideways",
    "orig": "Sideways",
    "year": 2004,
@@ -2610,11 +2575,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219870
+   "iv": 219878
   },
   {
    "imdb": "tt0181875",
-   "pos": 55,
+   "pos": 54,
    "title": "Almost Famous",
    "orig": "Almost Famous",
    "year": 2000,
@@ -2654,11 +2619,11 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319786
+   "iv": 319803
   },
   {
    "imdb": "tt0112697",
-   "pos": 56,
+   "pos": 55,
    "title": "Clueless",
    "orig": "Clueless",
    "year": 1995,
@@ -2697,11 +2662,11 @@
     ]
    },
    "ir": 6.9,
-   "iv": 284964
+   "iv": 284985
   },
   {
    "imdb": "tt0044741",
-   "pos": 57,
+   "pos": 56,
    "title": "Ikiru",
    "orig": "Ikiru",
    "year": 1952,
@@ -2731,11 +2696,11 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105039
+   "iv": 105052
   },
   {
    "imdb": "tt0042876",
-   "pos": 58,
+   "pos": 57,
    "title": "Rashomon",
    "orig": "Rashômon",
    "year": 1950,
@@ -2767,11 +2732,11 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200117
+   "iv": 200132
   },
   {
    "imdb": "tt0300140",
-   "pos": 59,
+   "pos": 58,
    "title": "Lilya 4-Ever",
    "orig": "Lilja 4-ever",
    "year": 2002,
@@ -2802,11 +2767,11 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57124
+   "iv": 57129
   },
   {
    "imdb": "tt0047478",
-   "pos": 60,
+   "pos": 59,
    "title": "Seven Samurai",
    "orig": "Shichinin no samurai",
    "year": 1954,
@@ -2841,12 +2806,15 @@
      2
     ]
    },
+   "since": {
+    "201": "2026-12-09T20:48:51.914Z"
+   },
    "ir": 8.6,
-   "iv": 408620
+   "iv": 408632
   },
   {
    "imdb": "tt1772925",
-   "pos": 61,
+   "pos": 60,
    "title": "Jiro Dreams of Sushi",
    "orig": "Jiro Dreams of Sushi",
    "year": 2011,
@@ -2874,11 +2842,11 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40282
+   "iv": 40287
   },
   {
    "imdb": "tt0120669",
-   "pos": 62,
+   "pos": 61,
    "title": "Fear and Loathing in Las Vegas",
    "orig": "Fear and Loathing in Las Vegas",
    "year": 1998,
@@ -2908,11 +2876,11 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323318
+   "iv": 323332
   },
   {
    "imdb": "tt29567915",
-   "pos": 63,
+   "pos": 62,
    "title": "Nuremberg",
    "orig": "Nuremberg",
    "year": 2025,
@@ -2955,11 +2923,11 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127152
+   "iv": 127290
   },
   {
    "imdb": "tt4484722",
-   "pos": 64,
+   "pos": 63,
    "title": "The Making of the Mob",
    "orig": "The Making of the Mob",
    "year": 2015,
@@ -2993,7 +2961,7 @@
   },
   {
    "imdb": "tt0095765",
-   "pos": 65,
+   "pos": 64,
    "title": "Cinema Paradiso",
    "orig": "Nuovo Cinema Paradiso",
    "year": 1988,
@@ -3022,11 +2990,11 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323663
+   "iv": 323693
   },
   {
    "imdb": "tt27817389",
-   "pos": 66,
+   "pos": 65,
    "title": "The Last Viking",
    "orig": "Den sidste viking",
    "year": 2025,
@@ -3069,11 +3037,11 @@
     ]
    },
    "ir": 7.1,
-   "iv": 18972
+   "iv": 18986
   },
   {
    "imdb": "tt29768334",
-   "pos": 67,
+   "pos": 66,
    "title": "Train Dreams",
    "orig": "Train Dreams",
    "year": 2025,
@@ -3103,11 +3071,11 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120555
+   "iv": 120617
   },
   {
    "imdb": "tt27351074",
-   "pos": 68,
+   "pos": 67,
    "title": "Heat 2",
    "orig": "Heat 2",
    "year": 0,
@@ -3139,7 +3107,7 @@
   },
   {
    "imdb": "tt0093779",
-   "pos": 69,
+   "pos": 68,
    "title": "The Princess Bride",
    "orig": "The Princess Bride",
    "year": 1987,
@@ -3179,11 +3147,11 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494536
+   "iv": 494578
   },
   {
    "imdb": "tt14905854",
-   "pos": 70,
+   "pos": 69,
    "title": "Hamnet",
    "orig": "Hamnet",
    "year": 2025,
@@ -3225,11 +3193,11 @@
     ]
    },
    "ir": 7.8,
-   "iv": 144412
+   "iv": 144559
   },
   {
    "imdb": "tt0091251",
-   "pos": 71,
+   "pos": 70,
    "title": "Come and See",
    "orig": "Idi i smotri",
    "year": 1985,
@@ -3260,11 +3228,11 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128787
+   "iv": 128817
   },
   {
    "imdb": "tt0095327",
-   "pos": 72,
+   "pos": 71,
    "title": "Grave of the Fireflies",
    "orig": "Hotaru no haka",
    "year": 1988,
@@ -3296,11 +3264,11 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403010
+   "iv": 403107
   },
   {
    "imdb": "tt34966650",
-   "pos": 73,
+   "pos": 72,
    "title": "It's Never Over, Jeff Buckley",
    "orig": "It's Never Over, Jeff Buckley",
    "year": 2025,
@@ -3339,11 +3307,11 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3635
+   "iv": 3644
   },
   {
    "imdb": "tt0118694",
-   "pos": 74,
+   "pos": 73,
    "title": "In the Mood for Love",
    "orig": "Fa yeung nin wah",
    "year": 2000,
@@ -3386,11 +3354,11 @@
     ]
    },
    "ir": 8,
-   "iv": 193554
+   "iv": 193582
   },
   {
    "imdb": "tt31937069",
-   "pos": 75,
+   "pos": 74,
    "title": "The Day Iceland Stood Still",
    "orig": "The Day Iceland Stood Still",
    "year": 2023,
@@ -3422,7 +3390,7 @@
   },
   {
    "imdb": "tt32298285",
-   "pos": 76,
+   "pos": 75,
    "title": "Sirat",
    "orig": "Sirât",
    "year": 2025,
@@ -3465,11 +3433,11 @@
     ]
    },
    "ir": 7,
-   "iv": 40215
+   "iv": 40236
   },
   {
    "imdb": "tt32525017",
-   "pos": 77,
+   "pos": 76,
    "title": "Joe Speedboot",
    "orig": "Joe Speedboot",
    "year": 2026,
@@ -3510,7 +3478,7 @@
   },
   {
    "imdb": "tt33412851",
-   "pos": 78,
+   "pos": 77,
    "title": "A Family",
    "orig": "A Family",
    "year": 2026,
@@ -3542,7 +3510,7 @@
   },
   {
    "imdb": "tt15109082",
-   "pos": 79,
+   "pos": 78,
    "title": "The Quiet Girl",
    "orig": "An Cailín Ciúin",
    "year": 2022,
@@ -3586,46 +3554,11 @@
     ]
    },
    "ir": 7.7,
-   "iv": 30514
-  },
-  {
-   "imdb": "tt17491088",
-   "pos": 80,
-   "title": "The Diplomat",
-   "orig": "The Diplomat",
-   "year": 2023,
-   "seen": 0,
-   "found": true,
-   "t": "tv",
-   "id": 203857,
-   "runtime": 0,
-   "seasons": 4,
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "vote": 7.6,
-   "poster": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-   "overview": "Tijdens een internationale crisis worstelt een Amerikaanse diplomaat met haar belangrijke baan als ambassadeur in het VK en haar gespannen huwelijk met een politieke ster.",
-   "directors": [
-    "Debora Cahn"
-   ],
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/203857-the-diplomat/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8.1,
-   "iv": 111210
+   "iv": 30519
   },
   {
    "imdb": "tt27549797",
-   "pos": 81,
+   "pos": 79,
    "title": "What Happens at Night",
    "orig": "What Happens at Night",
    "year": 0,
@@ -3657,7 +3590,7 @@
   },
   {
    "imdb": "tt7428530",
-   "pos": 82,
+   "pos": 80,
    "title": "Roosevelt",
    "orig": "Roosevelt",
    "year": 0,
@@ -3669,7 +3602,7 @@
   },
   {
    "imdb": "tt21402698",
-   "pos": 83,
+   "pos": 81,
    "title": "The Wager: A Tale of Shipwreck, Mutiny, and Murder",
    "orig": "The Wager: A Tale of Shipwreck, Mutiny, and Murder",
    "year": 0,
@@ -3681,7 +3614,7 @@
   },
   {
    "imdb": "tt37304295",
-   "pos": 84,
+   "pos": 82,
    "title": "Fatherland",
    "orig": "Fatherland",
    "year": 2026,
@@ -3710,11 +3643,11 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 6486
+   "iv": 6633
   },
   {
    "imdb": "tt4995790",
-   "pos": 85,
+   "pos": 83,
    "title": "The Square",
    "orig": "The Square",
    "year": 2017,
@@ -3754,7 +3687,7 @@
   },
   {
    "imdb": "tt26931594",
-   "pos": 86,
+   "pos": 84,
    "title": "Man on the Run",
    "orig": "Paul McCartney: Man on the Run",
    "year": 2025,
@@ -3785,11 +3718,11 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 3973
+   "iv": 3976
   },
   {
    "imdb": "tt42605728",
-   "pos": 87,
+   "pos": 85,
    "title": "The American Experiment",
    "orig": "The American Experiment",
    "year": 2026,
@@ -3817,47 +3750,11 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 1097
-  },
-  {
-   "imdb": "tt30459041",
-   "pos": 88,
-   "title": "Your Friends & Neighbors",
-   "orig": "Your Friends & Neighbors",
-   "year": 2025,
-   "seen": 0,
-   "found": true,
-   "t": "tv",
-   "id": 241609,
-   "runtime": 0,
-   "seasons": 2,
-   "genres": [
-    "Drama",
-    "Misdaad"
-   ],
-   "vote": 7.7,
-   "poster": "/lcp63INKEsVHUly9eayx7gEEOcG.jpg",
-   "overview": "Als een financiële gigant ineens zowel gescheiden als werkeloos is, gaat hij van zijn buren stelen om geen gezichtsverlies te lijden. Het stelen van zijn vrienden bevalt behoorlijk goed, ware het niet dat hij zichzelf in een levensgevaarlijk web verstrikt.",
-   "directors": [
-    "Jonathan Tropper"
-   ],
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/241609-your-friends-neighbors/watch?locale=NL",
-    "flatrate": [
-     350,
-     2243
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.6,
-   "iv": 70260
+   "iv": 1098
   },
   {
    "imdb": "tt35328184",
-   "pos": 89,
+   "pos": 86,
    "title": "The American Revolution",
    "orig": "The American Revolution",
    "year": 2025,
@@ -3886,11 +3783,11 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3443
+   "iv": 3444
   },
   {
    "imdb": "tt26933824",
-   "pos": 90,
+   "pos": 87,
    "title": "Nobody Wants This",
    "orig": "Nobody Wants This",
    "year": 2024,
@@ -3921,11 +3818,11 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89748
+   "iv": 89792
   },
   {
    "imdb": "tt34966678",
-   "pos": 91,
+   "pos": 88,
    "title": "The Librarians",
    "orig": "The Librarians",
    "year": 2025,
@@ -3953,11 +3850,11 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1059
+   "iv": 1061
   },
   {
    "imdb": "tt31378509",
-   "pos": 92,
+   "pos": 89,
    "title": "Dune: Part Three",
    "orig": "Dune: Part Three",
    "year": 2026,
@@ -3988,7 +3885,7 @@
   },
   {
    "imdb": "tt4136056",
-   "pos": 93,
+   "pos": 90,
    "title": "The Seven Five",
    "orig": "The Seven Five",
    "year": 2014,
@@ -4020,7 +3917,7 @@
   },
   {
    "imdb": "tt28479262",
-   "pos": 94,
+   "pos": 91,
    "title": "Sing Sing",
    "orig": "Sing Sing",
    "year": 2023,
@@ -4056,11 +3953,11 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31431
+   "iv": 31432
   },
   {
    "imdb": "tt32499466",
-   "pos": 95,
+   "pos": 92,
    "title": "Finding Emily",
    "orig": "Finding Emily",
    "year": 2026,
@@ -4099,11 +3996,11 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8388
+   "iv": 8411
   },
   {
    "imdb": "tt37510326",
-   "pos": 96,
+   "pos": 93,
    "title": "The Social Reckoning",
    "orig": "The Social Reckoning",
    "year": 2026,
@@ -4144,11 +4041,11 @@
     ]
    },
    "ir": 6.5,
-   "iv": 17488
+   "iv": 17785
   },
   {
    "imdb": "tt34385689",
-   "pos": 97,
+   "pos": 94,
    "title": "Paper Tiger",
    "orig": "Paper Tiger",
    "year": 2026,
@@ -4178,11 +4075,11 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 5329
+   "iv": 5451
   },
   {
    "imdb": "tt35410859",
-   "pos": 98,
+   "pos": 95,
    "title": "Fjord",
    "orig": "Fjord",
    "year": 2026,
@@ -4210,11 +4107,11 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 12876
+   "iv": 13185
   },
   {
    "imdb": "tt19850008",
-   "pos": 99,
+   "pos": 96,
    "title": "The Batman: Part II",
    "orig": "The Batman: Part II",
    "year": 2028,
@@ -4247,7 +4144,7 @@
   },
   {
    "imdb": "tt0108515",
-   "pos": 100,
+   "pos": 97,
    "title": "The War Room",
    "orig": "The War Room",
    "year": 1993,
@@ -4281,7 +4178,7 @@
   },
   {
    "imdb": "tt11317142",
-   "pos": 101,
+   "pos": 98,
    "title": "Shiva Baby",
    "orig": "Shiva Baby",
    "year": 2020,
@@ -4319,11 +4216,11 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43598
+   "iv": 43602
   },
   {
    "imdb": "tt38063160",
-   "pos": 102,
+   "pos": 99,
    "title": "The Cycle of Love",
    "orig": "The Cycle of Love",
    "year": 2025,
@@ -4354,11 +4251,11 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 673
+   "iv": 674
   },
   {
    "imdb": "tt36834996",
-   "pos": 103,
+   "pos": 100,
    "title": "All of a Sudden",
    "orig": "Soudain",
    "year": 2026,
@@ -4386,11 +4283,11 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 2824
+   "iv": 2877
   },
   {
    "imdb": "tt34206385",
-   "pos": 104,
+   "pos": 101,
    "title": "Primetime",
    "orig": "Primetime",
    "year": 2026,
@@ -4420,11 +4317,11 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 57214
+   "iv": 57569
   },
   {
    "imdb": "tt38058097",
-   "pos": 105,
+   "pos": 102,
    "title": "Club Kid",
    "orig": "Club Kid",
    "year": 2026,
@@ -4453,11 +4350,11 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 6360
+   "iv": 6600
   },
   {
    "imdb": "tt36482679",
-   "pos": 106,
+   "pos": 103,
    "title": "The Only Living Pickpocket in New York",
    "orig": "The Only Living Pickpocket in New York",
    "year": 2026,
@@ -4487,11 +4384,11 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 3866
+   "iv": 3892
   },
   {
    "imdb": "tt28553375",
-   "pos": 107,
+   "pos": 104,
    "title": "De Gaulle: Résistance",
    "orig": "La Bataille de Gaulle: L'âge de fer",
    "year": 2026,
@@ -4532,11 +4429,11 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5931
+   "iv": 5963
   },
   {
    "imdb": "tt35856133",
-   "pos": 108,
+   "pos": 105,
    "title": "De Gaulle - Part II: Liberty",
    "orig": "La Bataille de Gaulle: J'écris ton nom",
    "year": 2026,
@@ -4563,18 +4460,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      451
     ],
     "buy": [
+     71,
      35
     ]
    },
    "ir": 7.8,
-   "iv": 3648
+   "iv": 3677
   },
   {
    "imdb": "tt38504111",
-   "pos": 109,
+   "pos": 106,
    "title": "Small Prophets",
    "orig": "Small Prophets",
    "year": 2026,
@@ -4605,11 +4504,11 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11702
+   "iv": 11746
   },
   {
    "imdb": "tt45368240",
-   "pos": 110,
+   "pos": 107,
    "title": "You Can See Everything",
    "orig": "You Can See Everything",
    "year": 2026,
@@ -4638,11 +4537,11 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 80257
+   "iv": 82464
   },
   {
    "imdb": "tt9113406",
-   "pos": 111,
+   "pos": 108,
    "title": "Wu-Tang: An American Saga",
    "orig": "Wu-Tang: An American Saga",
    "year": 2019,
@@ -4673,11 +4572,11 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13537
+   "iv": 13544
   },
   {
    "imdb": "tt34718200",
-   "pos": 112,
+   "pos": 109,
    "title": "The Debut",
    "orig": "The Debut",
    "year": 2026,
@@ -4707,46 +4606,10 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 993
+   "iv": 1028
   }
  ],
  "tips": [
-  {
-   "t": "tv",
-   "id": 64199,
-   "title": "Sneaky Pete",
-   "orig": "Sneaky Pete",
-   "year": 2015,
-   "poster": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
-   "vote": 7.5,
-   "overview": "Marius (Giovanni Ribisi) is een net vrijgelaten gevangene, die de identiteit van zijn celgenoot Pete Murphy overneemt om te ontsnappen aan zijn verleden. De mensen om hem heen lijken hem te geloven - of toch niet? Het lijkt erop dat Marius een minstens net zo gevaarlijke wereld binnentreedt als de wereld die hij zo wanhopig probeert te ontvluchten.",
-   "score": 6.57,
-   "why": [
-    {
-     "title": "Ripley",
-     "rating": 9
-    },
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt5011816",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/64199-sneaky-pete/watch?locale=NL",
-    "flatrate": [
-     119
-    ],
-    "free": [
-     119
-    ],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8,
-   "iv": 50074
-  },
   {
    "t": "tv",
    "id": 71694,
@@ -4780,7 +4643,43 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53162
+   "iv": 53187
+  },
+  {
+   "t": "tv",
+   "id": 64199,
+   "title": "Sneaky Pete",
+   "orig": "Sneaky Pete",
+   "year": 2015,
+   "poster": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
+   "vote": 7.5,
+   "overview": "Marius (Giovanni Ribisi) is een net vrijgelaten gevangene, die de identiteit van zijn celgenoot Pete Murphy overneemt om te ontsnappen aan zijn verleden. De mensen om hem heen lijken hem te geloven - of toch niet? Het lijkt erop dat Marius een minstens net zo gevaarlijke wereld binnentreedt als de wereld die hij zo wanhopig probeert te ontvluchten.",
+   "score": 5.61,
+   "why": [
+    {
+     "title": "Ripley",
+     "rating": 9
+    },
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt5011816",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/64199-sneaky-pete/watch?locale=NL",
+    "flatrate": [
+     119
+    ],
+    "free": [
+     119
+    ],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8,
+   "iv": 50087
   },
   {
    "t": "tv",
@@ -4812,7 +4711,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38471
+   "iv": 38473
   },
   {
    "t": "movie",
@@ -4844,39 +4743,7 @@
     "buy": []
    },
    "ir": 6.1,
-   "iv": 51097
-  },
-  {
-   "t": "tv",
-   "id": 71715,
-   "title": "Good Girls",
-   "orig": "Good Girls",
-   "year": 2018,
-   "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
-   "vote": 7.8,
-   "overview": "Drie voorstedelijke moeders orkestreren een overval op een plaatselijke supermarkt om financieel uit het slop te komen en onafhankelijk te worden. En dat doen ze samen.",
-   "score": 3.89,
-   "why": [
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    },
-    {
-     "title": "Your Friends & Neighbors",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt6474378",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.7,
-   "iv": 69062
+   "iv": 51099
   },
   {
    "t": "tv",
@@ -4910,7 +4777,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29771
+   "iv": 29785
   },
   {
    "t": "tv",
@@ -4942,7 +4809,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 8147
+   "iv": 8149
   },
   {
    "t": "tv",
@@ -4976,7 +4843,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61270
+   "iv": 61281
   },
   {
    "t": "tv",
@@ -5010,7 +4877,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 56989
+   "iv": 57022
   },
   {
    "t": "movie",
@@ -5048,7 +4915,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439033
+   "iv": 439067
   },
   {
    "t": "tv",
@@ -5116,7 +4983,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36252
+   "iv": 36263
   },
   {
    "t": "tv",
@@ -5148,7 +5015,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15620
+   "iv": 15621
   },
   {
    "t": "movie",
@@ -5176,7 +5043,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53180
+   "iv": 53186
   },
   {
    "t": "movie",
@@ -5208,7 +5075,7 @@
     "buy": []
    },
    "ir": 5.7,
-   "iv": 10799
+   "iv": 10801
   },
   {
    "t": "movie",
@@ -5241,7 +5108,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50947
+   "iv": 50954
   },
   {
    "t": "movie",
@@ -5281,42 +5148,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 15851
-  },
-  {
-   "t": "tv",
-   "id": 278624,
-   "title": "Lucky",
-   "orig": "Lucky",
-   "year": 2026,
-   "poster": "/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
-   "vote": 7.3,
-   "overview": "Als een miljoenenroof misloopt, kan oplichter Lucky niet anders dan op de vlucht slaan. Met de FBI en een maffiabaas op haar hielen doet Lucky er alles aan om in leven te blijven en een uitweg te vinden.",
-   "score": 3.04,
-   "why": [
-    {
-     "title": "Ripley",
-     "rating": 9
-    },
-    {
-     "title": "Your Friends & Neighbors",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt34866681",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/278624-lucky/watch?locale=NL",
-    "flatrate": [
-     350,
-     2243
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.7,
-   "iv": 21165
+   "iv": 15852
   },
   {
    "t": "tv",
@@ -5386,7 +5218,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23580
+   "iv": 23589
   },
   {
    "t": "tv",
@@ -5417,47 +5249,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342016
-  },
-  {
-   "t": "tv",
-   "id": 67384,
-   "title": "Reus",
-   "orig": "Goliath",
-   "year": 2016,
-   "poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
-   "vote": 7.6,
-   "overview": "Billy McBride was ooit een machtige advocaat, maar is nu opgebrand en uitgeblust. Hij is vaker in een café dan in de rechtszaal. Als hij met tegenzin een zaak wegens dood door schuld aanneemt tegen de grootste cliënt van het advocatenkantoor dat hij heeft opgezet, ontdekken Billy en zijn team een groots en dodelijk complot, dat hen tegenover de ultieme reus stelt in een proces op leven en dood.",
-   "score": 2.7,
-   "why": [
-    {
-     "title": "Better Call Saul",
-     "rating": 9
-    },
-    {
-     "title": "Your Friends & Neighbors",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt4687880",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/67384-goliath/watch?locale=NL",
-    "flatrate": [
-     119,
-     472,
-     1986
-    ],
-    "free": [
-     119
-    ],
-    "ads": [
-     360
-    ],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8.1,
-   "iv": 65502
+   "iv": 342039
   },
   {
    "t": "movie",
@@ -5487,7 +5279,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 20204
+   "iv": 20207
   },
   {
    "t": "tv",
@@ -5517,7 +5309,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134870
+   "iv": 134880
   },
   {
    "t": "tv",
@@ -5583,7 +5375,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 9082
+   "iv": 9081
   },
   {
    "t": "tv",
@@ -5617,7 +5409,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55415
+   "iv": 55431
   },
   {
    "t": "tv",
@@ -5685,7 +5477,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 23007
+   "iv": 23009
   },
   {
    "t": "movie",
@@ -5723,7 +5515,39 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192427
+   "iv": 192437
+  },
+  {
+   "t": "tv",
+   "id": 71715,
+   "title": "Good Girls",
+   "orig": "Good Girls",
+   "year": 2018,
+   "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+   "vote": 7.8,
+   "overview": "Drie voorstedelijke moeders orkestreren een overval op een plaatselijke supermarkt om financieel uit het slop te komen en onafhankelijk te worden. En dat doen ze samen.",
+   "score": 2.55,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    },
+    {
+     "title": "Ripley",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt6474378",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.7,
+   "iv": 69064
   },
   {
    "t": "movie",
@@ -5761,7 +5585,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 167690
+   "iv": 167740
   },
   {
    "t": "movie",
@@ -5797,7 +5621,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55254
+   "iv": 55261
   },
   {
    "t": "movie",
@@ -5825,7 +5649,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9314
+   "iv": 9316
   },
   {
    "t": "movie",
@@ -5863,7 +5687,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464028
+   "iv": 464076
   },
   {
    "t": "movie",
@@ -5901,7 +5725,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18028
+   "iv": 18030
   },
   {
    "t": "movie",
@@ -5957,7 +5781,7 @@
     "buy": []
    },
    "ir": 6.9,
-   "iv": 12365
+   "iv": 12368
   },
   {
    "t": "movie",
@@ -5997,76 +5821,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99196
-  },
-  {
-   "t": "tv",
-   "id": 277439,
-   "title": "Cape Fear",
-   "orig": "Cape Fear",
-   "year": 2026,
-   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
-   "vote": 7.1,
-   "overview": "Er dreigt een storm voor een gelukkig getrouwd advocatenkoppel als een beruchte moordenaar uit hun verleden uit de gevangenis komt.",
-   "score": 2.47,
-   "why": [
-    {
-     "title": "Ripley",
-     "rating": 9
-    },
-    {
-     "title": "Dopesick",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt34675596",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/277439-cape-fear/watch?locale=NL",
-    "flatrate": [
-     350,
-     2243
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.7,
-   "iv": 27028
-  },
-  {
-   "t": "tv",
-   "id": 249039,
-   "title": "Black Rabbit",
-   "orig": "Black Rabbit",
-   "year": 2025,
-   "poster": "/4e9CraVtGY00jLP2YGwsuEtaIjR.jpg",
-   "vote": 6.9,
-   "overview": "Een opkomende restauranthouder komt terecht in de criminele onderwereld van New York wanneer zijn chaotische broer terugkeert naar de stad en achtervolgd wordt door woekeraars.",
-   "score": 2.44,
-   "why": [
-    {
-     "title": "The Bear",
-     "rating": 9
-    },
-    {
-     "title": "Your Friends & Neighbors",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt23055142",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/249039-black-rabbit/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.3,
-   "iv": 53677
+   "iv": 99219
   },
   {
    "t": "tv",
@@ -6096,7 +5851,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80180
+   "iv": 80220
   },
   {
    "t": "movie",
@@ -6124,7 +5879,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22675
+   "iv": 22677
   },
   {
    "t": "tv",
@@ -6155,7 +5910,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58097
+   "iv": 58102
   },
   {
    "t": "movie",
@@ -6187,7 +5942,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 6597
+   "iv": 6599
   },
   {
    "t": "tv",
@@ -6217,7 +5972,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102563
+   "iv": 102589
   },
   {
    "t": "tv",
@@ -6247,7 +6002,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35754
+   "iv": 35760
   },
   {
    "t": "movie",
@@ -6285,7 +6040,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175071
+   "iv": 175097
   },
   {
    "t": "movie",
@@ -6313,7 +6068,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28143
+   "iv": 28148
   },
   {
    "t": "tv",
@@ -6343,7 +6098,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42720
+   "iv": 42718
   },
   {
    "t": "movie",
@@ -6371,7 +6126,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15274
+   "iv": 15275
   },
   {
    "t": "movie",
@@ -6399,7 +6154,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 23398
+   "iv": 23399
   },
   {
    "t": "movie",
@@ -6439,7 +6194,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16667
+   "iv": 16679
   },
   {
    "t": "movie",
@@ -6475,7 +6230,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70209
+   "iv": 70217
   },
   {
    "t": "tv",
@@ -6506,7 +6261,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172395
+   "iv": 172409
   },
   {
    "t": "movie",
@@ -6540,7 +6295,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 115231
+   "iv": 115236
   },
   {
    "t": "movie",
@@ -6596,7 +6351,7 @@
     "buy": []
    },
    "ir": 6,
-   "iv": 7558
+   "iv": 7559
   },
   {
    "t": "movie",
@@ -6628,7 +6383,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 25176
+   "iv": 25178
   },
   {
    "t": "tv",
@@ -6658,7 +6413,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68800
+   "iv": 68816
   },
   {
    "t": "movie",
@@ -6693,10 +6448,152 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22802
+   "iv": 22807
+  },
+  {
+   "t": "tv",
+   "id": 72787,
+   "title": "Patrick Melrose",
+   "orig": "Patrick Melrose",
+   "year": 2018,
+   "poster": "/t6ubZ1Bpu0elTzA8tT2mxkrfpxA.jpg",
+   "vote": 7.5,
+   "overview": "Miniserie die zich richt op Patrick Melrose, vanaf zijn diep traumatische jeugd tot en met drugsmisbruik en uiteindelijk tot herstel. Elke aflevering is gewijd aan een van de vijf romans van Melrose.",
+   "score": 2.11,
+   "why": [
+    {
+     "title": "Dopesick",
+     "rating": 9
+    },
+    {
+     "title": "Normal People",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt6586318",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/72787-patrick-melrose/watch?locale=NL",
+    "flatrate": [
+     472,
+     1986
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8,
+   "iv": 36113
+  },
+  {
+   "t": "tv",
+   "id": 67384,
+   "title": "Reus",
+   "orig": "Goliath",
+   "year": 2016,
+   "poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+   "vote": 7.6,
+   "overview": "Billy McBride was ooit een machtige advocaat, maar is nu opgebrand en uitgeblust. Hij is vaker in een café dan in de rechtszaal. Als hij met tegenzin een zaak wegens dood door schuld aanneemt tegen de grootste cliënt van het advocatenkantoor dat hij heeft opgezet, ontdekken Billy en zijn team een groots en dodelijk complot, dat hen tegenover de ultieme reus stelt in een proces op leven en dood.",
+   "score": 2.11,
+   "why": [
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt4687880",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/67384-goliath/watch?locale=NL",
+    "flatrate": [
+     119,
+     472,
+     1986
+    ],
+    "free": [
+     119
+    ],
+    "ads": [
+     360
+    ],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.1,
+   "iv": 65506
+  },
+  {
+   "t": "tv",
+   "id": 39852,
+   "title": "The Sinner",
+   "orig": "The Sinner",
+   "year": 2017,
+   "poster": "/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+   "vote": 7.5,
+   "overview": "The Sinner is een anthologieserie waarin rechercheur Harry Ambrose elk seizoen op zoek gaat naar de waarheid achter een moord. De vraag is hierbij niet wie het heeft gedaan of wat er gebeurd is, maar waarom de dader tot zijn of haar acties gekomen is.",
+   "score": 2.1,
+   "why": [
+    {
+     "title": "Dopesick",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt6048596",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/39852-the-sinner/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.8,
+   "iv": 155730
+  },
+  {
+   "t": "tv",
+   "id": 62649,
+   "title": "Superstore",
+   "orig": "Superstore",
+   "year": 2015,
+   "poster": "/A2ogFsUOqMPh1oUixYXJsJ2L8ji.jpg",
+   "vote": 7.5,
+   "overview": "In een superstore in St. Louis probeert een groep werknemers met unieke persoonlijkheden om te gaan met klanten, het dagelijkse werk en elkaar.",
+   "score": 2.1,
+   "why": [
+    {
+     "title": "The Office",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt4477976",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/62649-superstore/watch?locale=NL",
+    "flatrate": [
+     119,
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": [
+     10
+    ]
+   },
+   "ir": 7.8,
+   "iv": 88053
   }
  ],
  "events": [
+  {
+   "at": "2026-12-09T20:48:51.914Z",
+   "imdb": "tt0047478",
+   "k": "in",
+   "p": [
+    201
+   ]
+  },
   {
    "at": "2026-12-08T01:55:58.162Z",
    "imdb": "tt8368368",
