@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T09:12:40.954Z",
+ "generatedAt": "2026-12-12T05:50:44.433Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -2806,6 +2806,7 @@
     ]
    },
    "since": {
+    "11": "2026-12-11T09:12:40.954Z",
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
@@ -3497,12 +3498,20 @@
     "Mees Peijnenburg"
    ],
    "offers": {
-    "link": null,
+    "link": "https://www.themoviedb.org/movie/1359694-a-family/watch?locale=NL",
     "flatrate": [],
     "free": [],
     "ads": [],
-    "rent": [],
-    "buy": []
+    "rent": [
+     2,
+     10,
+     697
+    ],
+    "buy": [
+     2,
+     10,
+     697
+    ]
    },
    "ir": 6.8,
    "iv": 272
@@ -5046,38 +5055,6 @@
   },
   {
    "t": "movie",
-   "id": 20411,
-   "title": "Until Death",
-   "orig": "Until Death",
-   "year": 2007,
-   "poster": "/kI6Wpkz5FzkomIDDRtMIsDjMhnh.jpg",
-   "vote": 5.9,
-   "overview": "Anthony (Jean-Claude Van Damme) is een aan heroïne verslaafde politieman en niemand mag hem. Na een aanslag op zijn leven raakt hij in coma, waaruit hij als een beter persoon ontwaakt. Nu wil hij alle verkeerde dingen die hij gedaan heeft rechtzetten",
-   "score": 3.09,
-   "why": [
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    },
-    {
-     "title": "Irreversible",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt0783598",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 5.7,
-   "iv": 10802
-  },
-  {
-   "t": "movie",
    "id": 899082,
    "title": "Harry Potter 20e Verjaardag: Keert terug naar Zweinstein",
    "orig": "Harry Potter 20th Anniversary: Return to Hogwarts",
@@ -5108,46 +5085,6 @@
    },
    "ir": 8,
    "iv": 50960
-  },
-  {
-   "t": "movie",
-   "id": 455236,
-   "title": "Accident Man",
-   "orig": "Accident Man",
-   "year": 2018,
-   "poster": "/bHFKej3Dbr8kGRSRHpkoFHq9TJQ.jpg",
-   "vote": 6.3,
-   "overview": "Mike Fallon is een gevoelloze huurmoordenaar die elke moord op een ongeluk laat lijken. Daardoor tast de politie keer op keer in het duister. De cliënten die Mike inhuren zijn echter zeer tevreden over hem.",
-   "score": 3.04,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    },
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt6237612",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/455236-accident-man/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     35,
-     10
-    ],
-    "buy": [
-     2,
-     35,
-     10
-    ]
-   },
-   "ir": 6.2,
-   "iv": 15852
   },
   {
    "t": "tv",
@@ -5182,6 +5119,43 @@
    },
    "ir": 7.5,
    "iv": 10132
+  },
+  {
+   "t": "movie",
+   "id": 22048,
+   "title": "Foxy Brown",
+   "orig": "Foxy Brown",
+   "year": 1974,
+   "poster": "/d0K6SWsZi1VrZm6nALMY4Y1PxZq.jpg",
+   "vote": 6.3,
+   "overview": "Foxy Brown (Grier) heeft haar liefde gevonden in een undercover narcotica-inspecteur, maar wanneer hij op brute wijze wordt vermoord, zweert zij wraak te nemen op de verantwoordelijke bende. Door zich voor te doen als een callgirl ontdekt ze hoe ver de corruptie is uitgestreken. Een vernietigde oorlog volgt, wanneer zij plannen smeedt om de moordenaars van haar vriend voorgoed uit te schakelen.",
+   "score": 2.9,
+   "why": [
+    {
+     "title": "Pulp Fiction",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt0071517",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/22048-foxy-brown/watch?locale=NL",
+    "flatrate": [
+     2141,
+     2623
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 6.4,
+   "iv": 14561
   },
   {
    "t": "movie",
@@ -5249,36 +5223,6 @@
    },
    "ir": 8.5,
    "iv": 342070
-  },
-  {
-   "t": "movie",
-   "id": 11018,
-   "title": "Year of the Dragon",
-   "orig": "Year of the Dragon",
-   "year": 1985,
-   "poster": "/c8SfIgwR5mfu0c0qTBKbsvBfecJ.jpg",
-   "vote": 6.8,
-   "overview": "Gebruikmakend van excessief geweld schopt Joey Tai het tot hoofd van de Chinese maffia in New York. Stanley White, de hoogst onderscheiden agent in New York krijgt Chinatown onder zijn verantwoordelijkheid. De onvermijdelijke confrontatie tussen de twee kemphanen leidt tot een bloedig conflict.",
-   "score": 2.69,
-   "why": [
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt0090350",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/11018-year-of-the-dragon/watch?locale=NL",
-    "flatrate": [
-     119
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.8,
-   "iv": 20208
   },
   {
    "t": "tv",
@@ -5477,44 +5421,6 @@
    },
    "ir": 7.8,
    "iv": 23011
-  },
-  {
-   "t": "movie",
-   "id": 1429,
-   "title": "25th Hour",
-   "orig": "25th Hour",
-   "year": 2002,
-   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
-   "vote": 7.3,
-   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
-   "score": 2.56,
-   "why": [
-    {
-     "title": "Marty Supreme",
-     "rating": 9
-    },
-    {
-     "title": "The Godfather Part II",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt0307901",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 7.6,
-   "iv": 192445
   },
   {
    "t": "tv",
@@ -5751,6 +5657,44 @@
    },
    "ir": 7,
    "iv": 8686
+  },
+  {
+   "t": "movie",
+   "id": 1429,
+   "title": "25th Hour",
+   "orig": "25th Hour",
+   "year": 2002,
+   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
+   "vote": 7.3,
+   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
+   "score": 2.5,
+   "why": [
+    {
+     "title": "Marty Supreme",
+     "rating": 9
+    },
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt0307901",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 7.6,
+   "iv": 192445
   },
   {
    "t": "movie",
@@ -6127,34 +6071,6 @@
   },
   {
    "t": "movie",
-   "id": 13054,
-   "title": "Rise of the Footsoldier",
-   "orig": "Rise of the Footsoldier",
-   "year": 2007,
-   "poster": "/k8lbsM0Nl0c1Qp7NnARWjS6TTRA.jpg",
-   "vote": 6.4,
-   "overview": "Carlton Leach is al één van de meest gevreesde leiders van de hooligans die tribunes bij het voetbal bevolken, maar het gaat met hem van kwaad tot erger. Hij wordt lid van een criminele bende die in de late jaren '80 en begin jaren '90 heel Londen en Essex onveilig maakt. Leach groeit op die manier in de loop van de jaren uit tot een topcrimineel die niet met zich laat spotten.",
-   "score": 2.19,
-   "why": [
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt0901507",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.7,
-   "iv": 23399
-  },
-  {
-   "t": "movie",
    "id": 1159206,
    "title": "Father Mother Sister Brother",
    "orig": "Father Mother Sister Brother",
@@ -6192,6 +6108,89 @@
    },
    "ir": 6.5,
    "iv": 16691
+  },
+  {
+   "t": "movie",
+   "id": 879444,
+   "title": "Accident Man: Hitman's Holiday",
+   "orig": "Accident Man: Hitman's Holiday",
+   "year": 2022,
+   "poster": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
+   "vote": 6.8,
+   "overview": "Mike Fallon, de huurmoordenaar die zijn opdrachten met succes op een ongeluk laat lijken, is terug. Deze keer moet hij het tegen de beste huurmoordenaars ter wereld opnemen om de ondankbare zoon van een maffiabaas te beschermen. Daarnaast moet Mike het leven van zijn enige vriend zien te redden en de relatie met zijn maniakale vaderfiguur nieuw leven inblazen.",
+   "score": 2.18,
+   "why": [
+    {
+     "title": "Sin City",
+     "rating": 9
+    },
+    {
+     "title": "Pulp Fiction",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt9669176",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/879444-accident-man-hitman-s-holiday/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     35,
+     10,
+     697
+    ],
+    "buy": [
+     2,
+     35,
+     10,
+     697
+    ]
+   },
+   "ir": 5.9,
+   "iv": 7125
+  },
+  {
+   "t": "movie",
+   "id": 169917,
+   "title": "A Walk Among the Tombstones",
+   "orig": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "vote": 6.3,
+   "overview": "Matt Scudder, een voormalig rechercheur van de NYPD en herstellend alcoholist, wordt achtervolgd door spijt. Wanneer een reeks van ontvoeringen gericht op de zwaarste drugscrimineel van de stad escaleert in een gruwelijke moord overtuigt de meedogenloze leider Scudder ervan om de daders te vinden en voor het gerecht te slepen. Werkend als een niet gecertificeerde privé-detective heeft Scudder een ",
+   "score": 2.18,
+   "why": [
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    },
+    {
+     "title": "Paper Tiger",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0365907",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/169917-a-walk-among-the-tombstones/watch?locale=NL",
+    "flatrate": [
+     119,
+     72
+    ],
+    "free": [],
+    "ads": [
+     35
+    ],
+    "rent": [
+     2
+    ],
+    "buy": [
+     2
+    ]
+   },
+   "ir": 6.5,
+   "iv": 132918
   },
   {
    "t": "movie",
@@ -6293,6 +6292,44 @@
    },
    "ir": 6.3,
    "iv": 115241
+  },
+  {
+   "t": "movie",
+   "id": 9583,
+   "title": "Divine Secrets of the Ya-Ya Sisterhood",
+   "orig": "Divine Secrets of the Ya-Ya Sisterhood",
+   "year": 2002,
+   "poster": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+   "vote": 6,
+   "overview": "De toneelschrijfster Sidda Lee Walker leeft in New York, ver van haar geboorteplaats in Louisiana. Nog veel groter echter, is de emotionele kloof die gaat tussen Sidda en haar extentrieke moeder Vivi. Zo moeder, zo dochter, helaas, want geen van beiden is geneigd om toenadering te zoeken.",
+   "score": 2.16,
+   "why": [
+    {
+     "title": "Shiva Baby",
+     "rating": 0
+    },
+    {
+     "title": "The Debut",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0279778",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/9583-divine-secrets-of-the-ya-ya-sisterhood/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 6.1,
+   "iv": 22148
   },
   {
    "t": "movie",
@@ -6583,6 +6620,14 @@
   }
  ],
  "events": [
+  {
+   "at": "2026-12-11T09:12:40.954Z",
+   "imdb": "tt0047478",
+   "k": "in",
+   "p": [
+    11
+   ]
+  },
   {
    "at": "2026-12-09T20:48:51.914Z",
    "imdb": "tt0047478",
