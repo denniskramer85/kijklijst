@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T07:49:05.076Z",
+ "generatedAt": "2026-12-15T10:02:00.553Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -453,7 +453,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039147
+   "iv": 1039310
   },
   {
    "imdb": "tt1191111",
@@ -486,7 +486,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96332
+   "iv": 96341
   },
   {
    "imdb": "tt11214590",
@@ -532,7 +532,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178602
+   "iv": 178625
   },
   {
    "imdb": "tt2948372",
@@ -574,7 +574,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462651
+   "iv": 462730
   },
   {
    "imdb": "tt0066206",
@@ -620,7 +620,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114817
+   "iv": 114832
   },
   {
    "imdb": "tt1832382",
@@ -661,7 +661,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 282215
+   "iv": 282252
   },
   {
    "imdb": "tt14208870",
@@ -707,7 +707,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138414
+   "iv": 138462
   },
   {
    "imdb": "tt5461944",
@@ -739,14 +739,15 @@
     "free": [],
     "ads": [],
     "rent": [
-     35
+     35,
+     10
     ],
     "buy": [
      35
     ]
    },
    "ir": 7.6,
-   "iv": 81230
+   "iv": 81243
   },
   {
    "imdb": "tt9620292",
@@ -788,7 +789,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262649
+   "iv": 262690
   },
   {
    "imdb": "tt13845660",
@@ -823,7 +824,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 3176
+   "iv": 3177
   },
   {
    "imdb": "tt17009710",
@@ -873,7 +874,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241444
+   "iv": 241530
   },
   {
    "imdb": "tt7160372",
@@ -924,7 +925,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195423
+   "iv": 195473
   },
   {
    "imdb": "tt3612616",
@@ -966,7 +967,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66563
+   "iv": 66572
   },
   {
    "imdb": "tt0208629",
@@ -997,7 +998,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7937
+   "iv": 7940
   },
   {
    "imdb": "tt16277242",
@@ -1032,7 +1033,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180658
+   "iv": 180714
   },
   {
    "imdb": "tt10370644",
@@ -1110,7 +1111,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 264956
+   "iv": 265059
   },
   {
    "imdb": "tt20561198",
@@ -1159,7 +1160,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44116
+   "iv": 44153
   },
   {
    "imdb": "tt24082438",
@@ -1196,7 +1197,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66308
+   "iv": 66320
   },
   {
    "imdb": "tt1305619",
@@ -1345,7 +1346,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77542
+   "iv": 77559
   },
   {
    "imdb": "tt22022452",
@@ -1394,7 +1395,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 264912
+   "iv": 264989
   },
   {
    "imdb": "tt31392609",
@@ -1435,7 +1436,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24096
+   "iv": 24113
   },
   {
    "imdb": "tt11563598",
@@ -1480,7 +1481,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124822
+   "iv": 124867
   },
   {
    "imdb": "tt13097932",
@@ -1524,7 +1525,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42421
+   "iv": 42442
   },
   {
    "imdb": "tt15783698",
@@ -1558,7 +1559,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 7054
+   "iv": 7056
   },
   {
    "imdb": "tt21198156",
@@ -1592,7 +1593,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 4803
+   "iv": 4804
   },
   {
    "imdb": "tt5040012",
@@ -1635,7 +1636,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285601
+   "iv": 285780
   },
   {
    "imdb": "tt26743414",
@@ -1685,7 +1686,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 5015
+   "iv": 5021
   },
   {
    "imdb": "tt30953834",
@@ -1798,7 +1799,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480216
+   "iv": 480267
   },
   {
    "imdb": "tt23782584",
@@ -1834,7 +1835,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21495
+   "iv": 21505
   },
   {
    "imdb": "tt6787076",
@@ -1874,7 +1875,7 @@
     ]
    },
    "ir": 7,
-   "iv": 1905
+   "iv": 1906
   },
   {
    "imdb": "tt0092005",
@@ -1911,7 +1912,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499806
+   "iv": 499893
   },
   {
    "imdb": "tt11790780",
@@ -1955,7 +1956,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17740
+   "iv": 17746
   },
   {
    "imdb": "tt14452174",
@@ -1996,7 +1997,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 4324
+   "iv": 4331
   },
   {
    "imdb": "tt12789212",
@@ -2061,7 +2062,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77418
+   "iv": 77424
   },
   {
    "imdb": "tt26629652",
@@ -2102,7 +2103,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5476
+   "iv": 5479
   },
   {
    "imdb": "tt31193180",
@@ -2146,7 +2147,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 549218
+   "iv": 549570
   },
   {
    "imdb": "tt36704220",
@@ -2214,7 +2215,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8159
+   "iv": 8298
   },
   {
    "imdb": "tt0083987",
@@ -2257,7 +2258,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247902
+   "iv": 247920
   },
   {
    "imdb": "tt0072684",
@@ -2298,7 +2299,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211154
+   "iv": 211216
   },
   {
    "imdb": "tt28613536",
@@ -2343,7 +2344,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8982
+   "iv": 8985
   },
   {
    "imdb": "tt31688586",
@@ -2383,7 +2384,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12956
+   "iv": 12971
   },
   {
    "imdb": "tt27847051",
@@ -2429,7 +2430,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66467
+   "iv": 66548
   },
   {
    "imdb": "tt0113540",
@@ -2462,7 +2463,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93305
+   "iv": 93313
   },
   {
    "imdb": "tt0074084",
@@ -2495,7 +2496,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28253
+   "iv": 28257
   },
   {
    "imdb": "tt0203119",
@@ -2529,7 +2530,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77918
+   "iv": 77938
   },
   {
    "imdb": "tt0375063",
@@ -2573,7 +2574,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219921
+   "iv": 219942
   },
   {
    "imdb": "tt0181875",
@@ -2617,7 +2618,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319867
+   "iv": 319921
   },
   {
    "imdb": "tt0112697",
@@ -2660,7 +2661,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285084
+   "iv": 285129
   },
   {
    "imdb": "tt0044741",
@@ -2694,7 +2695,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105089
+   "iv": 105106
   },
   {
    "imdb": "tt0042876",
@@ -2730,7 +2731,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200173
+   "iv": 200193
   },
   {
    "imdb": "tt0300140",
@@ -2765,7 +2766,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57148
+   "iv": 57163
   },
   {
    "imdb": "tt0047478",
@@ -2810,7 +2811,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408695
+   "iv": 408728
   },
   {
    "imdb": "tt1772925",
@@ -2842,7 +2843,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40289
+   "iv": 40292
   },
   {
    "imdb": "tt0120669",
@@ -2876,7 +2877,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323375
+   "iv": 323405
   },
   {
    "imdb": "tt29567915",
@@ -2923,7 +2924,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127541
+   "iv": 127700
   },
   {
    "imdb": "tt4484722",
@@ -2990,7 +2991,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323795
+   "iv": 323852
   },
   {
    "imdb": "tt27817389",
@@ -3037,7 +3038,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19034
+   "iv": 19067
   },
   {
    "imdb": "tt29768334",
@@ -3071,7 +3072,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120751
+   "iv": 120848
   },
   {
    "imdb": "tt27351074",
@@ -3147,7 +3148,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494687
+   "iv": 494740
   },
   {
    "imdb": "tt14905854",
@@ -3193,7 +3194,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 144795
+   "iv": 144970
   },
   {
    "imdb": "tt0091251",
@@ -3228,7 +3229,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128894
+   "iv": 128941
   },
   {
    "imdb": "tt0095327",
@@ -3264,7 +3265,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403332
+   "iv": 403436
   },
   {
    "imdb": "tt34966650",
@@ -3307,7 +3308,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3655
+   "iv": 3662
   },
   {
    "imdb": "tt0118694",
@@ -3354,7 +3355,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193650
+   "iv": 193707
   },
   {
    "imdb": "tt31937069",
@@ -3433,7 +3434,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40301
+   "iv": 40354
   },
   {
    "imdb": "tt32525017",
@@ -3458,7 +3459,9 @@
    ],
    "offers": {
     "link": "https://www.themoviedb.org/movie/1484183-joe-speedboot/watch?locale=NL",
-    "flatrate": [],
+    "flatrate": [
+     472
+    ],
     "free": [],
     "ads": [],
     "rent": [
@@ -3473,8 +3476,8 @@
      697
     ]
    },
-   "ir": 7.2,
-   "iv": 582
+   "ir": 7.1,
+   "iv": 619
   },
   {
    "imdb": "tt33412851",
@@ -3562,7 +3565,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 30534
+   "iv": 30550
   },
   {
    "imdb": "tt27549797",
@@ -3651,7 +3654,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 6930
+   "iv": 7134
   },
   {
    "imdb": "tt4995790",
@@ -3691,7 +3694,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84105
+   "iv": 84119
   },
   {
    "imdb": "tt26931594",
@@ -3726,7 +3729,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 3992
+   "iv": 3999
   },
   {
    "imdb": "tt42605728",
@@ -3776,7 +3779,7 @@
     "Documentaire",
     "War & Politics"
    ],
-   "vote": 6.1,
+   "vote": 6.2,
    "poster": "/hXDHzOJxbsWZNy5jd5TMBAKIb0w.jpg",
    "overview": "De Amerikaanse Revolutie was tegelijk een oorlog voor onafhankelijkheid, een veroveringsoorlog, een burgeroorlog en een wereldoorlog, uitgevochten door buren op Amerikaanse boerderijen en tussen wereldmachten een oceaan of verder weg. Het trof miljoenen mensen, van de Green Mountains in Vermont tot de moerassen van South Carolina, van Indian Country tot het Iberisch schiereiland. Door het Britse Rijk te verslaan en een nieuwe natie voort te brengen, zette de Amerikaanse Revolutie de wereld op zijn kop. Dertien koloniën aan de Atlantische kust verenigden zich in opstand, wonnen hun onafhankelijkheid en vestigden een republiek die nog steeds voortduurt. De Amerikaanse Revolutie zal het verhaal",
    "directors": [
@@ -3791,7 +3794,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3454
+   "iv": 3455
   },
   {
    "imdb": "tt26933824",
@@ -3826,7 +3829,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89857
+   "iv": 89915
   },
   {
    "imdb": "tt34966678",
@@ -3858,7 +3861,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1069
+   "iv": 1072
   },
   {
    "imdb": "tt31378509",
@@ -3961,7 +3964,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31441
+   "iv": 31455
   },
   {
    "imdb": "tt32499466",
@@ -4004,7 +4007,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8477
+   "iv": 8533
   },
   {
    "imdb": "tt37510326",
@@ -4044,12 +4047,11 @@
      71,
      2,
      35,
-     10,
      697
     ]
    },
    "ir": 6.5,
-   "iv": 18359
+   "iv": 18766
   },
   {
    "imdb": "tt34385689",
@@ -4068,7 +4070,7 @@
     "Drama",
     "Thriller"
    ],
-   "vote": 6,
+   "vote": 7,
    "poster": "/2oLOjtdujRfoIuWGcYsb05cw6T3.jpg",
    "overview": "Twee broers raken verwikkeld in een complot dat te mooi lijkt om waar te zijn. Terwijl ze zich een weg proberen te banen door de gevaarlijke wereld van de Russische maffia, komen de familiebanden onder druk te staan ​​met ingrijpende gevolgen voor hun leven.",
    "directors": [
@@ -4083,7 +4085,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 5714
+   "iv": 5832
   },
   {
    "imdb": "tt35410859",
@@ -4115,7 +4117,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 13924
+   "iv": 14376
   },
   {
    "imdb": "tt19850008",
@@ -4224,7 +4226,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43612
+   "iv": 43620
   },
   {
    "imdb": "tt38063160",
@@ -4258,8 +4260,8 @@
     ],
     "buy": []
    },
-   "ir": 7.9,
-   "iv": 689
+   "ir": 7.8,
+   "iv": 699
   },
   {
    "imdb": "tt36834996",
@@ -4291,7 +4293,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3042
+   "iv": 3151
   },
   {
    "imdb": "tt34206385",
@@ -4325,7 +4327,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 58531
+   "iv": 59157
   },
   {
    "imdb": "tt38058097",
@@ -4358,7 +4360,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7106
+   "iv": 7503
   },
   {
    "imdb": "tt36482679",
@@ -4392,7 +4394,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 3962
+   "iv": 4013
   },
   {
    "imdb": "tt28553375",
@@ -4437,7 +4439,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6056
+   "iv": 6113
   },
   {
    "imdb": "tt35856133",
@@ -4477,7 +4479,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3742
+   "iv": 3784
   },
   {
    "imdb": "tt38504111",
@@ -4512,7 +4514,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11846
+   "iv": 11893
   },
   {
    "imdb": "tt45368240",
@@ -4545,7 +4547,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 86802
+   "iv": 89729
   },
   {
    "imdb": "tt9113406",
@@ -4580,7 +4582,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13548
+   "iv": 13551
   },
   {
    "imdb": "tt34718200",
@@ -4614,7 +4616,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1246
+   "iv": 1496
   }
  ],
  "tips": [
@@ -4651,7 +4653,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53236
+   "iv": 53262
   },
   {
    "t": "tv",
@@ -4687,7 +4689,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50106
+   "iv": 50118
   },
   {
    "t": "tv",
@@ -4698,7 +4700,7 @@
    "poster": "/bWdwEYQQEsz9HuXy5m95z95BYQM.jpg",
    "vote": 8.3,
    "overview": "The World at War is een Britse televisiedocumentaire van 26 afleveringen waarin de gebeurtenissen uit de Tweede Wereldoorlog worden vastgelegd. Op het moment van voltooïng in 1973 was het de duurste serie ooit gemaakt en kostte £ 900.000. Het werd geproduceerd door Jeremy Isaacs, verteld door Laurence Olivier en bevat een score gecomponeerd door Carl Davis. Een boek, The World at War, werd geschre",
-   "score": 4.18,
+   "score": 4.13,
    "why": [
     {
      "title": "The Roosevelts: An Intimate History",
@@ -4719,7 +4721,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38483
+   "iv": 38488
   },
   {
    "t": "movie",
@@ -4751,7 +4753,7 @@
     "buy": []
    },
    "ir": 6.1,
-   "iv": 51103
+   "iv": 51105
   },
   {
    "t": "tv",
@@ -4785,39 +4787,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29807
-  },
-  {
-   "t": "tv",
-   "id": 42154,
-   "title": "2e Wereld Oorlog In Kleur - HD",
-   "orig": "World War II in Colour",
-   "year": 2009,
-   "poster": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
-   "vote": 7.6,
-   "overview": "2e Wereld Oorlog In HD Kleur is een televisiedocumentaire met 13 afleveringen waarin de gebeurtenissen van de Tweede Wereldoorlog worden verteld door Robert Powell. De show beslaat het westfront, het oostfront en de Pacific War. Het gaat over syndicatie in Amerika op het militaire kanaal. Deze serie is in kleur en combineert zowel originele als gekleurde beelden.",
-   "score": 3.83,
-   "why": [
-    {
-     "title": "The Roosevelts: An Intimate History",
-     "rating": 9
-    },
-    {
-     "title": "Once Upon a Time in Iraq",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt2069688",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8.7,
-   "iv": 8153
+   "iv": 29826
   },
   {
    "t": "tv",
@@ -4851,7 +4821,39 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61325
+   "iv": 61343
+  },
+  {
+   "t": "tv",
+   "id": 42154,
+   "title": "2e Wereld Oorlog In Kleur - HD",
+   "orig": "World War II in Colour",
+   "year": 2009,
+   "poster": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
+   "vote": 7.6,
+   "overview": "2e Wereld Oorlog In HD Kleur is een televisiedocumentaire met 13 afleveringen waarin de gebeurtenissen van de Tweede Wereldoorlog worden verteld door Robert Powell. De show beslaat het westfront, het oostfront en de Pacific War. Het gaat over syndicatie in Amerika op het militaire kanaal. Deze serie is in kleur en combineert zowel originele als gekleurde beelden.",
+   "score": 3.75,
+   "why": [
+    {
+     "title": "The Roosevelts: An Intimate History",
+     "rating": 9
+    },
+    {
+     "title": "Once Upon a Time in Iraq",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt2069688",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.7,
+   "iv": 8155
   },
   {
    "t": "tv",
@@ -4885,7 +4887,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57097
+   "iv": 57127
   },
   {
    "t": "movie",
@@ -4923,7 +4925,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439161
+   "iv": 439211
   },
   {
    "t": "tv",
@@ -4991,7 +4993,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36282
+   "iv": 36299
   },
   {
    "t": "tv",
@@ -5023,7 +5025,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15623
+   "iv": 15624
   },
   {
    "t": "movie",
@@ -5051,7 +5053,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53191
+   "iv": 53193
   },
   {
    "t": "movie",
@@ -5084,7 +5086,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50973
+   "iv": 50979
   },
   {
    "t": "tv",
@@ -5155,7 +5157,7 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14565
+   "iv": 14566
   },
   {
    "t": "movie",
@@ -5191,7 +5193,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23601
+   "iv": 23617
   },
   {
    "t": "tv",
@@ -5222,7 +5224,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342128
+   "iv": 342171
   },
   {
    "t": "tv",
@@ -5252,7 +5254,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134910
+   "iv": 134929
   },
   {
    "t": "tv",
@@ -5318,7 +5320,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 9083
+   "iv": 9085
   },
   {
    "t": "tv",
@@ -5352,7 +5354,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55467
+   "iv": 55478
   },
   {
    "t": "tv",
@@ -5420,7 +5422,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 23017
+   "iv": 23027
   },
   {
    "t": "tv",
@@ -5452,7 +5454,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69080
+   "iv": 69084
   },
   {
    "t": "movie",
@@ -5490,7 +5492,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 167888
+   "iv": 167977
   },
   {
    "t": "movie",
@@ -5524,7 +5526,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55268
+   "iv": 55276
   },
   {
    "t": "movie",
@@ -5552,7 +5554,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9316
+   "iv": 9317
   },
   {
    "t": "movie",
@@ -5590,7 +5592,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464179
+   "iv": 464245
   },
   {
    "t": "movie",
@@ -5656,7 +5658,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 8690
+   "iv": 8691
   },
   {
    "t": "movie",
@@ -5694,7 +5696,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192461
+   "iv": 192473
   },
   {
    "t": "movie",
@@ -5722,7 +5724,7 @@
     "buy": []
    },
    "ir": 6.9,
-   "iv": 12376
+   "iv": 12378
   },
   {
    "t": "movie",
@@ -5762,7 +5764,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99288
+   "iv": 99322
   },
   {
    "t": "tv",
@@ -5792,7 +5794,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80287
+   "iv": 80327
   },
   {
    "t": "movie",
@@ -5820,7 +5822,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22684
+   "iv": 22687
   },
   {
    "t": "tv",
@@ -5851,7 +5853,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58123
+   "iv": 58128
   },
   {
    "t": "movie",
@@ -5883,7 +5885,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 6600
+   "iv": 6603
   },
   {
    "t": "tv",
@@ -5913,7 +5915,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102632
+   "iv": 102654
   },
   {
    "t": "tv",
@@ -5943,7 +5945,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35771
+   "iv": 35777
   },
   {
    "t": "movie",
@@ -5981,7 +5983,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175153
+   "iv": 175193
   },
   {
    "t": "movie",
@@ -6009,7 +6011,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28156
+   "iv": 28160
   },
   {
    "t": "tv",
@@ -6067,7 +6069,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15277
+   "iv": 15278
   },
   {
    "t": "movie",
@@ -6107,7 +6109,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16717
+   "iv": 16737
   },
   {
    "t": "movie",
@@ -6149,48 +6151,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 7124
-  },
-  {
-   "t": "movie",
-   "id": 169917,
-   "title": "A Walk Among the Tombstones",
-   "orig": "A Walk Among the Tombstones",
-   "year": 2014,
-   "poster": "/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
-   "vote": 6.3,
-   "overview": "Matt Scudder, een voormalig rechercheur van de NYPD en herstellend alcoholist, wordt achtervolgd door spijt. Wanneer een reeks van ontvoeringen gericht op de zwaarste drugscrimineel van de stad escaleert in een gruwelijke moord overtuigt de meedogenloze leider Scudder ervan om de daders te vinden en voor het gerecht te slepen. Werkend als een niet gecertificeerde privé-detective heeft Scudder een ",
-   "score": 2.18,
-   "why": [
-    {
-     "title": "The Godfather Part II",
-     "rating": 10
-    },
-    {
-     "title": "Paper Tiger",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt0365907",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/169917-a-walk-among-the-tombstones/watch?locale=NL",
-    "flatrate": [
-     119,
-     72
-    ],
-    "free": [],
-    "ads": [
-     35
-    ],
-    "rent": [
-     2
-    ],
-    "buy": [
-     2
-    ]
-   },
-   "ir": 6.5,
-   "iv": 132927
+   "iv": 7127
   },
   {
    "t": "movie",
@@ -6226,7 +6187,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70243
+   "iv": 70261
   },
   {
    "t": "tv",
@@ -6257,7 +6218,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172469
+   "iv": 172496
   },
   {
    "t": "movie",
@@ -6291,7 +6252,48 @@
     ]
    },
    "ir": 6.3,
-   "iv": 115252
+   "iv": 115263
+  },
+  {
+   "t": "movie",
+   "id": 169917,
+   "title": "A Walk Among the Tombstones",
+   "orig": "A Walk Among the Tombstones",
+   "year": 2014,
+   "poster": "/euPgyPsiNFp6gOBB7nUFxvN5ZaY.jpg",
+   "vote": 6.3,
+   "overview": "Matt Scudder, een voormalig rechercheur van de NYPD en herstellend alcoholist, wordt achtervolgd door spijt. Wanneer een reeks van ontvoeringen gericht op de zwaarste drugscrimineel van de stad escaleert in een gruwelijke moord overtuigt de meedogenloze leider Scudder ervan om de daders te vinden en voor het gerecht te slepen. Werkend als een niet gecertificeerde privé-detective heeft Scudder een ",
+   "score": 2.16,
+   "why": [
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    },
+    {
+     "title": "Paper Tiger",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0365907",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/169917-a-walk-among-the-tombstones/watch?locale=NL",
+    "flatrate": [
+     119,
+     72
+    ],
+    "free": [],
+    "ads": [
+     35
+    ],
+    "rent": [
+     2
+    ],
+    "buy": [
+     2
+    ]
+   },
+   "ir": 6.5,
+   "iv": 132934
   },
   {
    "t": "movie",
@@ -6329,7 +6331,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 22152
+   "iv": 22154
   },
   {
    "t": "movie",
@@ -6357,7 +6359,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 18097
+   "iv": 18098
   },
   {
    "t": "movie",
@@ -6447,7 +6449,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68866
+   "iv": 68898
   },
   {
    "t": "movie",
@@ -6482,7 +6484,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22816
+   "iv": 22823
   },
   {
    "t": "tv",
@@ -6517,7 +6519,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 36125
+   "iv": 36132
   },
   {
    "t": "tv",
@@ -6553,7 +6555,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 65540
+   "iv": 65564
   },
   {
    "t": "tv",
@@ -6583,7 +6585,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 155794
+   "iv": 155828
   },
   {
    "t": "tv",
@@ -6616,7 +6618,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 88112
+   "iv": 88135
   }
  ],
  "events": [
