@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-16T05:54:45.756Z",
+ "generatedAt": "2026-12-16T17:08:50.210Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -468,7 +468,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039428
+   "iv": 1039465
   },
   {
    "imdb": "tt1191111",
@@ -501,7 +501,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96351
+   "iv": 96354
   },
   {
    "imdb": "tt11214590",
@@ -520,7 +520,7 @@
     "Historisch"
    ],
    "vote": 6.6,
-   "poster": "/oJCQjD2byiVF1EG408F9dBn9ndU.jpg",
+   "poster": "/2WFMS4v0oiDMtkeZQTdmiamjyaR.jpg",
    "overview": "Patrizia Reggiani beraamt in het jaar 1995 het plan om haar voormalige echtgenoot uit de weg te ruimen. Hij is de Italiaanse zakenman Maurizio Gucci en staat aan het hoofd van het gelijknamige modehuis. Hij is tevens de kleinzoon van de befaamde modeontwerper Guccio. Reggiani laat een huurmoordenaar het vuile werk opknappen. Ze zou later opgepakt worden door de politie en in de gevangenis belanden.",
    "directors": [
     "Ridley Scott"
@@ -547,7 +547,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178641
+   "iv": 178646
   },
   {
    "imdb": "tt2948372",
@@ -589,7 +589,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462784
+   "iv": 462804
   },
   {
    "imdb": "tt0066206",
@@ -635,7 +635,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114837
+   "iv": 114838
   },
   {
    "imdb": "tt1832382",
@@ -676,8 +676,11 @@
      35
     ]
    },
+   "since": {
+    "2900": "2026-12-16T05:54:45.756Z"
+   },
    "ir": 8.3,
-   "iv": 282266
+   "iv": 282277
   },
   {
    "imdb": "tt14208870",
@@ -723,7 +726,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138492
+   "iv": 138503
   },
   {
    "imdb": "tt5461944",
@@ -764,7 +767,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81252
+   "iv": 81256
   },
   {
    "imdb": "tt9620292",
@@ -806,7 +809,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262714
+   "iv": 262729
   },
   {
    "imdb": "tt13845660",
@@ -891,7 +894,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241575
+   "iv": 241587
   },
   {
    "imdb": "tt7160372",
@@ -942,7 +945,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195496
+   "iv": 195509
   },
   {
    "imdb": "tt3612616",
@@ -984,7 +987,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66577
+   "iv": 66578
   },
   {
    "imdb": "tt0208629",
@@ -1050,7 +1053,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180753
+   "iv": 180780
   },
   {
    "imdb": "tt10370644",
@@ -1128,8 +1131,11 @@
      697
     ]
    },
+   "since": {
+    "2900": "2026-12-16T05:54:45.756Z"
+   },
    "ir": 8.3,
-   "iv": 265125
+   "iv": 265142
   },
   {
    "imdb": "tt20561198",
@@ -1178,7 +1184,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44172
+   "iv": 44173
   },
   {
    "imdb": "tt24082438",
@@ -1215,7 +1221,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66323
+   "iv": 66325
   },
   {
    "imdb": "tt1305619",
@@ -1364,7 +1370,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77574
+   "iv": 77584
   },
   {
    "imdb": "tt22022452",
@@ -1413,7 +1419,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 265034
+   "iv": 265068
   },
   {
    "imdb": "tt31392609",
@@ -1454,7 +1460,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24119
+   "iv": 24122
   },
   {
    "imdb": "tt11563598",
@@ -1499,7 +1505,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124894
+   "iv": 124901
   },
   {
    "imdb": "tt13097932",
@@ -1543,7 +1549,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42450
+   "iv": 42454
   },
   {
    "imdb": "tt15783698",
@@ -1654,7 +1660,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285871
+   "iv": 285910
   },
   {
    "imdb": "tt26743414",
@@ -1704,7 +1710,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 5023
+   "iv": 5025
   },
   {
    "imdb": "tt30953834",
@@ -1817,7 +1823,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480294
+   "iv": 480305
   },
   {
    "imdb": "tt23782584",
@@ -1853,7 +1859,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21517
+   "iv": 21519
   },
   {
    "imdb": "tt6787076",
@@ -1884,10 +1890,12 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      697
     ],
     "buy": [
+     71,
      2,
      697
     ]
@@ -1930,7 +1938,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499940
+   "iv": 499949
   },
   {
    "imdb": "tt11790780",
@@ -1974,7 +1982,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17752
+   "iv": 17754
   },
   {
    "imdb": "tt14452174",
@@ -2033,7 +2041,7 @@
     "Documentaire",
     "Oorlog"
    ],
-   "vote": 7.5,
+   "vote": 7.6,
    "poster": "/goEb22NOo1TuSFUPUxa5hbDAU1d.jpg",
    "overview": "A depiction of the last living generation of German participants in Adolf Hitler’s Third Reich.",
    "directors": [
@@ -2165,7 +2173,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 549773
+   "iv": 549863
   },
   {
    "imdb": "tt36704220",
@@ -2233,7 +2241,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8385
+   "iv": 8414
   },
   {
    "imdb": "tt0083987",
@@ -2276,7 +2284,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247927
+   "iv": 247931
   },
   {
    "imdb": "tt0072684",
@@ -2295,7 +2303,7 @@
     "Historisch"
    ],
    "vote": 8,
-   "poster": "/A0byHUHMwZ7dtBQtfZ44QIgDbjo.jpg",
+   "poster": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
    "overview": "Ierland, 18e eeuw. De jonge Redmond Barry blijft na de dood van zijn vader alleen achter met zijn moeder. Hij wordt verliefd op zijn nichtje Nora Brady en gaat een duel aan met haar verloofde Captain Quin.",
    "directors": [
     "Stanley Kubrick"
@@ -2317,7 +2325,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211254
+   "iv": 211260
   },
   {
    "imdb": "tt28613536",
@@ -2362,7 +2370,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8994
+   "iv": 8996
   },
   {
    "imdb": "tt31688586",
@@ -2402,7 +2410,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12985
+   "iv": 12989
   },
   {
    "imdb": "tt27847051",
@@ -2448,7 +2456,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66587
+   "iv": 66598
   },
   {
    "imdb": "tt0113540",
@@ -2481,7 +2489,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93321
+   "iv": 93325
   },
   {
    "imdb": "tt0074084",
@@ -2514,7 +2522,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28259
+   "iv": 28260
   },
   {
    "imdb": "tt0203119",
@@ -2548,7 +2556,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77946
+   "iv": 77949
   },
   {
    "imdb": "tt0375063",
@@ -2592,7 +2600,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219959
+   "iv": 219962
   },
   {
    "imdb": "tt0181875",
@@ -2636,7 +2644,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319946
+   "iv": 319954
   },
   {
    "imdb": "tt0112697",
@@ -2679,7 +2687,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285161
+   "iv": 285169
   },
   {
    "imdb": "tt0044741",
@@ -2713,7 +2721,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105117
+   "iv": 105128
   },
   {
    "imdb": "tt0042876",
@@ -2749,7 +2757,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200206
+   "iv": 200212
   },
   {
    "imdb": "tt0300140",
@@ -2784,7 +2792,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57168
+   "iv": 57173
   },
   {
    "imdb": "tt0047478",
@@ -2829,7 +2837,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408762
+   "iv": 408773
   },
   {
    "imdb": "tt1772925",
@@ -2861,7 +2869,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40294
+   "iv": 40295
   },
   {
    "imdb": "tt0120669",
@@ -2895,7 +2903,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323430
+   "iv": 323438
   },
   {
    "imdb": "tt29567915",
@@ -2942,7 +2950,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127786
+   "iv": 127818
   },
   {
    "imdb": "tt4484722",
@@ -3009,7 +3017,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323868
+   "iv": 323879
   },
   {
    "imdb": "tt27817389",
@@ -3056,7 +3064,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19085
+   "iv": 19088
   },
   {
    "imdb": "tt29768334",
@@ -3090,7 +3098,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120894
+   "iv": 120907
   },
   {
    "imdb": "tt27351074",
@@ -3166,7 +3174,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494781
+   "iv": 494798
   },
   {
    "imdb": "tt14905854",
@@ -3212,7 +3220,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 145061
+   "iv": 145100
   },
   {
    "imdb": "tt0091251",
@@ -3247,7 +3255,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128975
+   "iv": 128980
   },
   {
    "imdb": "tt0095327",
@@ -3283,7 +3291,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403503
+   "iv": 403534
   },
   {
    "imdb": "tt34966650",
@@ -3373,7 +3381,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193737
+   "iv": 193749
   },
   {
    "imdb": "tt31937069",
@@ -3452,7 +3460,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40365
+   "iv": 40370
   },
   {
    "imdb": "tt32525017",
@@ -3498,7 +3506,7 @@
     "472": "2026-12-15T10:02:00.553Z"
    },
    "ir": 7.1,
-   "iv": 644
+   "iv": 650
   },
   {
    "imdb": "tt33412851",
@@ -3586,8 +3594,11 @@
      697
     ]
    },
+   "since": {
+    "2900": "2026-12-16T05:54:45.756Z"
+   },
    "ir": 7.7,
-   "iv": 30564
+   "iv": 30565
   },
   {
    "imdb": "tt27549797",
@@ -3676,7 +3687,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7242
+   "iv": 7272
   },
   {
    "imdb": "tt4995790",
@@ -3716,7 +3727,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84124
+   "iv": 84123
   },
   {
    "imdb": "tt26931594",
@@ -3816,7 +3827,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3457
+   "iv": 3459
   },
   {
    "imdb": "tt26933824",
@@ -3851,7 +3862,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89946
+   "iv": 89962
   },
   {
    "imdb": "tt34966678",
@@ -3883,7 +3894,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1073
+   "iv": 1074
   },
   {
    "imdb": "tt31378509",
@@ -3986,7 +3997,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31465
+   "iv": 31469
   },
   {
    "imdb": "tt32499466",
@@ -4029,7 +4040,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8561
+   "iv": 8570
   },
   {
    "imdb": "tt37510326",
@@ -4074,7 +4085,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 18955
+   "iv": 19015
   },
   {
    "imdb": "tt34385689",
@@ -4108,7 +4119,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 5915
+   "iv": 6064
   },
   {
    "imdb": "tt35410859",
@@ -4140,7 +4151,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 14616
+   "iv": 14695
   },
   {
    "imdb": "tt19850008",
@@ -4248,7 +4259,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43627
+   "iv": 43632
   },
   {
    "imdb": "tt38063160",
@@ -4283,7 +4294,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 701
+   "iv": 702
   },
   {
    "imdb": "tt36834996",
@@ -4315,7 +4326,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3213
+   "iv": 3234
   },
   {
    "imdb": "tt34206385",
@@ -4349,7 +4360,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 59484
+   "iv": 59580
   },
   {
    "imdb": "tt38058097",
@@ -4382,7 +4393,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7643
+   "iv": 7676
   },
   {
    "imdb": "tt36482679",
@@ -4416,7 +4427,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 4044
+   "iv": 4103
   },
   {
    "imdb": "tt28553375",
@@ -4458,11 +4469,12 @@
      71,
      2,
      35,
+     10,
      697
     ]
    },
    "ir": 7.5,
-   "iv": 6140
+   "iv": 6156
   },
   {
    "imdb": "tt35856133",
@@ -4502,7 +4514,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3808
+   "iv": 3823
   },
   {
    "imdb": "tt38504111",
@@ -4537,7 +4549,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11928
+   "iv": 11937
   },
   {
    "imdb": "tt45368240",
@@ -4570,7 +4582,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 91158
+   "iv": 91606
   },
   {
    "imdb": "tt9113406",
@@ -4639,7 +4651,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1618
+   "iv": 1664
   }
  ],
  "tips": [
@@ -4676,7 +4688,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53284
+   "iv": 53299
   },
   {
    "t": "tv",
@@ -4687,7 +4699,7 @@
    "poster": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
    "vote": 7.5,
    "overview": "Marius (Giovanni Ribisi) is een net vrijgelaten gevangene, die de identiteit van zijn celgenoot Pete Murphy overneemt om te ontsnappen aan zijn verleden. De mensen om hem heen lijken hem te geloven - of toch niet? Het lijkt erop dat Marius een minstens net zo gevaarlijke wereld binnentreedt als de wereld die hij zo wanhopig probeert te ontvluchten.",
-   "score": 5.61,
+   "score": 4.77,
    "why": [
     {
      "title": "Ripley",
@@ -4712,7 +4724,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50133
+   "iv": 50135
   },
   {
    "t": "tv",
@@ -4744,7 +4756,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38489
+   "iv": 38490
   },
   {
    "t": "movie",
@@ -4810,7 +4822,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29835
+   "iv": 29838
   },
   {
    "t": "tv",
@@ -4844,7 +4856,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61356
+   "iv": 61364
   },
   {
    "t": "tv",
@@ -4887,7 +4899,7 @@
    "poster": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
    "vote": 8.3,
    "overview": "Ray is uitsmijter bij een stripclub, maar buiten kantooruren klust hij ook nog een beetje bij als deurwaarder. Hij is alles behalve het vriendelijke, meedenkende type. Je zou zeggen dat Ray een harteloze vent is, maar dat valt dus eigenlijk reuze mee. Sterker nog hij is iemand die weke knieën krijgt bij het zien van zijn dochtertje of de schuld op zich neemt als één van zijn vrienden in de problem",
-   "score": 3.56,
+   "score": 3.62,
    "why": [
     {
      "title": "Breaking Bad",
@@ -4910,7 +4922,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57159
+   "iv": 57165
   },
   {
    "t": "movie",
@@ -4948,7 +4960,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439258
+   "iv": 439259
   },
   {
    "t": "tv",
@@ -4959,7 +4971,7 @@
    "poster": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
    "vote": 7.6,
    "overview": "Dit meeslepende, waargebeurde misdaadverhaal gaat in op het leven van de broers Menendez, die zijn veroordeeld voor de brute moord op hun ouders in Beverly Hills in 1989.",
-   "score": 3.43,
+   "score": 3.33,
    "why": [
     {
      "title": "The Bear",
@@ -5016,7 +5028,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36311
+   "iv": 36310
   },
   {
    "t": "tv",
@@ -5025,9 +5037,9 @@
    "orig": "Bel-Air",
    "year": 2022,
    "poster": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
-   "vote": 7.7,
+   "vote": 7.6,
    "overview": "De reis van een slimme straattiener wiens leven voor altijd verandert wanneer hij van de straten van West-Philadelphia verhuist om bij zijn familie te gaan wonen in een van de rijkste buitenwijken van LA.",
-   "score": 3.26,
+   "score": 3.24,
    "why": [
     {
      "title": "Normal People",
@@ -5109,7 +5121,47 @@
     ]
    },
    "ir": 8,
-   "iv": 50981
+   "iv": 50985
+  },
+  {
+   "t": "movie",
+   "id": 69735,
+   "title": "Batman: Year One",
+   "orig": "Batman: Year One",
+   "year": 2011,
+   "poster": "/mLZRhulJcDsxZWTdfx0trtk6y07.jpg",
+   "vote": 7.3,
+   "overview": "We volgen de jonge Bruce Wayne als zijn Batman-persoonlijkheid nog in ontwikkeling is. Er zijn een aantal obstakels die hij moet nemen om de misdaad te bestrijden en in leven te blijven. Hij wordt hierin bijgestaan door James Gordon. Ondertussen ondergaat een zekere Selina Kyle een duistere transformatie, tot Batmans vrouwelijke vijand: Catwoman.",
+   "score": 3.02,
+   "why": [
+    {
+     "title": "The Dark Knight",
+     "rating": 10
+    },
+    {
+     "title": "The Batman: Part II",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt1672723",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/69735-batman-year-one/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     35,
+     10
+    ],
+    "buy": [
+     2,
+     35,
+     10
+    ]
+   },
+   "ir": 7.3,
+   "iv": 41741
   },
   {
    "t": "tv",
@@ -5180,7 +5232,41 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14569
+   "iv": 14571
+  },
+  {
+   "t": "tv",
+   "id": 86942,
+   "title": "Undercover",
+   "orig": "Undercover",
+   "year": 2019,
+   "poster": "/ziOJNiNUbomrs81behksd0z9Qoz.jpg",
+   "vote": 7.5,
+   "overview": "Als één van de grootste xtc-producenten in de wereld heeft Ferry Bouman een comfortabel leven in zijn villa op de Belgisch-Nederlandse grens. Dit verandert echter drastisch, wanneer twee undercoveragenten Boumans territorium betreden om zijn netwerk op te rollen.",
+   "score": 2.89,
+   "why": [
+    {
+     "title": "Dopesick",
+     "rating": 9
+    },
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt7263154",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/86942-undercover/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.8,
+   "iv": 23028
   },
   {
    "t": "movie",
@@ -5247,7 +5333,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342200
+   "iv": 342216
   },
   {
    "t": "tv",
@@ -5277,7 +5363,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134941
+   "iv": 134945
   },
   {
    "t": "tv",
@@ -5307,7 +5393,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35778
+   "iv": 35780
   },
   {
    "t": "tv",
@@ -5407,7 +5493,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55492
+   "iv": 55496
   },
   {
    "t": "tv",
@@ -5445,40 +5531,6 @@
   },
   {
    "t": "tv",
-   "id": 86942,
-   "title": "Undercover",
-   "orig": "Undercover",
-   "year": 2019,
-   "poster": "/ziOJNiNUbomrs81behksd0z9Qoz.jpg",
-   "vote": 7.5,
-   "overview": "Als één van de grootste xtc-producenten in de wereld heeft Ferry Bouman een comfortabel leven in zijn villa op de Belgisch-Nederlandse grens. Dit verandert echter drastisch, wanneer twee undercoveragenten Boumans territorium betreden om zijn netwerk op te rollen.",
-   "score": 2.59,
-   "why": [
-    {
-     "title": "Dopesick",
-     "rating": 9
-    },
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt7263154",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/86942-undercover/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.8,
-   "iv": 23028
-  },
-  {
-   "t": "tv",
    "id": 71715,
    "title": "Good Girls",
    "orig": "Good Girls",
@@ -5507,7 +5559,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69088
+   "iv": 69091
   },
   {
    "t": "movie",
@@ -5545,7 +5597,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 168022
+   "iv": 168039
   },
   {
    "t": "movie",
@@ -5607,7 +5659,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9317
+   "iv": 9318
   },
   {
    "t": "movie",
@@ -5645,7 +5697,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464298
+   "iv": 464313
   },
   {
    "t": "movie",
@@ -5749,7 +5801,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192482
+   "iv": 192485
   },
   {
    "t": "movie",
@@ -5817,7 +5869,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99350
+   "iv": 99357
   },
   {
    "t": "tv",
@@ -5826,9 +5878,9 @@
    "orig": "The Summer I Turned Pretty",
    "year": 2022,
    "poster": "/xBIz53wYWsKfFpN0TaizVAjKJ0z.jpg",
-   "vote": 8.1,
+   "vote": 8,
    "overview": "Belly Conklin wordt bijna 16, en ze is op weg naar haar favoriete plek, Cousins Beach, om de zomer door te brengen met haar familie en de Fishers. Belly is het afgelopen jaar erg gegroeid, en ze heeft het gevoel dat deze zomer anders zal zijn dan de vorige. The Summer I Turned Pretty is gebaseerd op het boek van Jenny Han, die de bedenker en de uitvoerend producent is.",
-   "score": 2.41,
+   "score": 2.4,
    "why": [
     {
      "title": "Normal People",
@@ -5847,7 +5899,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80349
+   "iv": 80359
   },
   {
    "t": "movie",
@@ -5875,7 +5927,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22688
+   "iv": 22689
   },
   {
    "t": "tv",
@@ -5906,7 +5958,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58132
+   "iv": 58138
   },
   {
    "t": "tv",
@@ -5936,7 +5988,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102672
+   "iv": 102680
   },
   {
    "t": "movie",
@@ -5974,7 +6026,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175212
+   "iv": 175225
   },
   {
    "t": "movie",
@@ -6032,7 +6084,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42734
+   "iv": 42735
   },
   {
    "t": "movie",
@@ -6065,6 +6117,41 @@
    },
    "ir": 6.4,
    "iv": 6604
+  },
+  {
+   "t": "tv",
+   "id": 277439,
+   "title": "Cape Fear",
+   "orig": "Cape Fear",
+   "year": 2026,
+   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
+   "vote": 7.1,
+   "overview": "Er dreigt een storm voor een gelukkig getrouwd advocatenkoppel als een beruchte moordenaar uit hun verleden uit de gevangenis komt.",
+   "score": 2.26,
+   "why": [
+    {
+     "title": "Ripley",
+     "rating": 9
+    },
+    {
+     "title": "Dopesick",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt34675596",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/277439-cape-fear/watch?locale=NL",
+    "flatrate": [
+     350,
+     2243
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.7,
+   "iv": 27221
   },
   {
    "t": "movie",
@@ -6132,7 +6219,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16749
+   "iv": 16757
   },
   {
    "t": "movie",
@@ -6174,7 +6261,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 7129
+   "iv": 7130
   },
   {
    "t": "movie",
@@ -6210,7 +6297,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70267
+   "iv": 70272
   },
   {
    "t": "tv",
@@ -6241,7 +6328,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172527
+   "iv": 172539
   },
   {
    "t": "movie",
@@ -6316,7 +6403,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132936
+   "iv": 132940
   },
   {
    "t": "movie",
@@ -6354,7 +6441,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 22155
+   "iv": 22157
   },
   {
    "t": "movie",
@@ -6382,7 +6469,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 18098
+   "iv": 18099
   },
   {
    "t": "movie",
@@ -6442,7 +6529,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 25187
+   "iv": 25188
   },
   {
    "t": "tv",
@@ -6472,7 +6559,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68920
+   "iv": 68928
   },
   {
    "t": "movie",
@@ -6507,42 +6594,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22826
-  },
-  {
-   "t": "tv",
-   "id": 72787,
-   "title": "Patrick Melrose",
-   "orig": "Patrick Melrose",
-   "year": 2018,
-   "poster": "/t6ubZ1Bpu0elTzA8tT2mxkrfpxA.jpg",
-   "vote": 7.5,
-   "overview": "Miniserie die zich richt op Patrick Melrose, vanaf zijn diep traumatische jeugd tot en met drugsmisbruik en uiteindelijk tot herstel. Elke aflevering is gewijd aan een van de vijf romans van Melrose.",
-   "score": 2.11,
-   "why": [
-    {
-     "title": "Dopesick",
-     "rating": 9
-    },
-    {
-     "title": "Normal People",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt6586318",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/72787-patrick-melrose/watch?locale=NL",
-    "flatrate": [
-     472,
-     1986
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8,
-   "iv": 36134
+   "iv": 22829
   },
   {
    "t": "tv",
@@ -6578,7 +6630,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 65571
+   "iv": 65578
   },
   {
    "t": "tv",
@@ -6608,43 +6660,34 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 155840
-  },
-  {
-   "t": "tv",
-   "id": 62649,
-   "title": "Superstore",
-   "orig": "Superstore",
-   "year": 2015,
-   "poster": "/A2ogFsUOqMPh1oUixYXJsJ2L8ji.jpg",
-   "vote": 7.5,
-   "overview": "In een superstore in St. Louis probeert een groep werknemers met unieke persoonlijkheden om te gaan met klanten, het dagelijkse werk en elkaar.",
-   "score": 2.1,
-   "why": [
-    {
-     "title": "The Office",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt4477976",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/62649-superstore/watch?locale=NL",
-    "flatrate": [
-     119,
-     337
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": [
-     10
-    ]
-   },
-   "ir": 7.8,
-   "iv": 88151
+   "iv": 155846
   }
  ],
  "events": [
+  {
+   "at": "2026-12-16T05:54:45.756Z",
+   "imdb": "tt1832382",
+   "k": "in",
+   "p": [
+    2900
+   ]
+  },
+  {
+   "at": "2026-12-16T05:54:45.756Z",
+   "imdb": "tt1255953",
+   "k": "in",
+   "p": [
+    2900
+   ]
+  },
+  {
+   "at": "2026-12-16T05:54:45.756Z",
+   "imdb": "tt15109082",
+   "k": "in",
+   "p": [
+    2900
+   ]
+  },
   {
    "at": "2026-12-15T10:02:00.553Z",
    "imdb": "tt32525017",
