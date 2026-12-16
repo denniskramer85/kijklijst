@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T10:02:00.553Z",
+ "generatedAt": "2026-12-16T05:54:45.756Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -88,7 +88,10 @@
   2801,
   2266,
   1738,
-  2810
+  2810,
+  2898,
+  2900,
+  2901
  ],
  "providers": {
   "2": {
@@ -406,6 +409,18 @@
   "2810": {
    "name": "Mezzo Amazon Channel",
    "logo": "/wNXaF1JikWbezntBddK6idQ88cM.png"
+  },
+  "2898": {
+   "name": "Manna Amazon Channel",
+   "logo": "/3OsqFcVPGry96kgwYr1KHKhdJKW.png"
+  },
+  "2900": {
+   "name": "Cineart presents Amazon Channel",
+   "logo": "/qhTDWMFmbhAtzb7L3WpduqiP8MB.png"
+  },
+  "2901": {
+   "name": "Comedy Station Amazon Channel",
+   "logo": "/2eklCD3JfU5nXocfKsPccR1WKmA.png"
   }
  },
  "watchlist": [
@@ -453,7 +468,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039310
+   "iv": 1039428
   },
   {
    "imdb": "tt1191111",
@@ -486,7 +501,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96341
+   "iv": 96351
   },
   {
    "imdb": "tt11214590",
@@ -532,7 +547,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178625
+   "iv": 178641
   },
   {
    "imdb": "tt2948372",
@@ -574,7 +589,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462730
+   "iv": 462784
   },
   {
    "imdb": "tt0066206",
@@ -620,7 +635,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114832
+   "iv": 114837
   },
   {
    "imdb": "tt1832382",
@@ -647,7 +662,8 @@
     "link": "https://www.themoviedb.org/movie/60243-jdyy-ndr-z-symyn/watch?locale=NL",
     "flatrate": [
      389,
-     639
+     639,
+     2900
     ],
     "free": [],
     "ads": [],
@@ -661,7 +677,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 282252
+   "iv": 282266
   },
   {
    "imdb": "tt14208870",
@@ -707,7 +723,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138462
+   "iv": 138492
   },
   {
    "imdb": "tt5461944",
@@ -743,11 +759,12 @@
      10
     ],
     "buy": [
-     35
+     35,
+     10
     ]
    },
    "ir": 7.6,
-   "iv": 81243
+   "iv": 81252
   },
   {
    "imdb": "tt9620292",
@@ -767,7 +784,7 @@
     "Drama"
    ],
    "vote": 7.4,
-   "poster": "/2h4EkRxy36zSsBDkijXSUMJFDaz.jpg",
+   "poster": "/73QoFJFmUrJfDG2EynFjNc5gJxk.jpg",
    "overview": "Cassie had een veelbelovende toekomst tot een mysterieus incident haar leven omgooide. Sindsdien is niets in haar leven nog wat het lijkt en leidt ze een dubbelleven.",
    "directors": [
     "Emerald Fennell"
@@ -789,7 +806,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262690
+   "iv": 262714
   },
   {
    "imdb": "tt13845660",
@@ -874,7 +891,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241530
+   "iv": 241575
   },
   {
    "imdb": "tt7160372",
@@ -925,7 +942,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195473
+   "iv": 195496
   },
   {
    "imdb": "tt3612616",
@@ -967,7 +984,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66572
+   "iv": 66577
   },
   {
    "imdb": "tt0208629",
@@ -998,7 +1015,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7940
+   "iv": 7941
   },
   {
    "imdb": "tt16277242",
@@ -1033,7 +1050,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180714
+   "iv": 180753
   },
   {
    "imdb": "tt10370644",
@@ -1097,7 +1114,8 @@
    "offers": {
     "link": "https://www.themoviedb.org/movie/46738-incendies/watch?locale=NL",
     "flatrate": [
-     639
+     639,
+     2900
     ],
     "free": [],
     "ads": [],
@@ -1111,7 +1129,7 @@
     ]
    },
    "ir": 8.3,
-   "iv": 265059
+   "iv": 265125
   },
   {
    "imdb": "tt20561198",
@@ -1160,7 +1178,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44153
+   "iv": 44172
   },
   {
    "imdb": "tt24082438",
@@ -1197,7 +1215,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66320
+   "iv": 66323
   },
   {
    "imdb": "tt1305619",
@@ -1297,7 +1315,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 6680
+   "iv": 6682
   },
   {
    "imdb": "tt8368368",
@@ -1346,7 +1364,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77559
+   "iv": 77574
   },
   {
    "imdb": "tt22022452",
@@ -1395,7 +1413,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 264989
+   "iv": 265034
   },
   {
    "imdb": "tt31392609",
@@ -1436,7 +1454,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24113
+   "iv": 24119
   },
   {
    "imdb": "tt11563598",
@@ -1481,7 +1499,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124867
+   "iv": 124894
   },
   {
    "imdb": "tt13097932",
@@ -1500,7 +1518,7 @@
     "Drama"
    ],
    "vote": 7.8,
-   "poster": "/peP8CS31pi5iw7C1GEhkcJWqCeJ.jpg",
+   "poster": "/cChmwKzZQmaCdO0DmVIGQs5b8aW.jpg",
    "overview": "One Life vertelt het inspirerende, waargebeurde verhaal van Sir Nicholas Winton, door wiens inspanningen aan de vooravond van de Tweede Wereldoorlog meer dan zeshonderd voornamelijk Joodse kinderen uit de handen van de Nazi’s werden gered. Jarenlang zette hij en een aantal vrienden zich in om de kinderen veilig naar het Verenigd Koninkrijk te brengen, waar zij veelal geadopteerd werden door Britse gezinnen. Vijftig jaar later, in 1988, verwijt Nicholas zichzelf echter dat hij niet genoeg heeft gedaan om alle kinderen te redden. Pas als het BBC-programma 'That's Life!’ hem uitnodigt om in hun programma te verschijnen, gebeurt er iets waardoor hij eindelijk in het reine begint te komen met het",
    "directors": [
     "James Hawes"
@@ -1525,7 +1543,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42442
+   "iv": 42450
   },
   {
    "imdb": "tt15783698",
@@ -1636,7 +1654,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285780
+   "iv": 285871
   },
   {
    "imdb": "tt26743414",
@@ -1686,7 +1704,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 5021
+   "iv": 5023
   },
   {
    "imdb": "tt30953834",
@@ -1799,7 +1817,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480267
+   "iv": 480294
   },
   {
    "imdb": "tt23782584",
@@ -1835,7 +1853,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21505
+   "iv": 21517
   },
   {
    "imdb": "tt6787076",
@@ -1875,7 +1893,7 @@
     ]
    },
    "ir": 7,
-   "iv": 1906
+   "iv": 1907
   },
   {
    "imdb": "tt0092005",
@@ -1912,7 +1930,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499893
+   "iv": 499940
   },
   {
    "imdb": "tt11790780",
@@ -1956,7 +1974,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17746
+   "iv": 17752
   },
   {
    "imdb": "tt14452174",
@@ -1997,7 +2015,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 4331
+   "iv": 4332
   },
   {
    "imdb": "tt12789212",
@@ -2062,7 +2080,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77424
+   "iv": 77425
   },
   {
    "imdb": "tt26629652",
@@ -2103,7 +2121,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5479
+   "iv": 5480
   },
   {
    "imdb": "tt31193180",
@@ -2147,7 +2165,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 549570
+   "iv": 549773
   },
   {
    "imdb": "tt36704220",
@@ -2215,7 +2233,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8298
+   "iv": 8385
   },
   {
    "imdb": "tt0083987",
@@ -2258,7 +2276,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247920
+   "iv": 247927
   },
   {
    "imdb": "tt0072684",
@@ -2299,7 +2317,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211216
+   "iv": 211254
   },
   {
    "imdb": "tt28613536",
@@ -2344,7 +2362,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8985
+   "iv": 8994
   },
   {
    "imdb": "tt31688586",
@@ -2384,7 +2402,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12971
+   "iv": 12985
   },
   {
    "imdb": "tt27847051",
@@ -2430,7 +2448,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66548
+   "iv": 66587
   },
   {
    "imdb": "tt0113540",
@@ -2463,7 +2481,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93313
+   "iv": 93321
   },
   {
    "imdb": "tt0074084",
@@ -2496,7 +2514,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28257
+   "iv": 28259
   },
   {
    "imdb": "tt0203119",
@@ -2530,7 +2548,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77938
+   "iv": 77946
   },
   {
    "imdb": "tt0375063",
@@ -2574,7 +2592,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219942
+   "iv": 219959
   },
   {
    "imdb": "tt0181875",
@@ -2618,7 +2636,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319921
+   "iv": 319946
   },
   {
    "imdb": "tt0112697",
@@ -2661,7 +2679,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285129
+   "iv": 285161
   },
   {
    "imdb": "tt0044741",
@@ -2695,7 +2713,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105106
+   "iv": 105117
   },
   {
    "imdb": "tt0042876",
@@ -2731,7 +2749,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200193
+   "iv": 200206
   },
   {
    "imdb": "tt0300140",
@@ -2766,7 +2784,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57163
+   "iv": 57168
   },
   {
    "imdb": "tt0047478",
@@ -2811,7 +2829,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408728
+   "iv": 408762
   },
   {
    "imdb": "tt1772925",
@@ -2843,7 +2861,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40292
+   "iv": 40294
   },
   {
    "imdb": "tt0120669",
@@ -2877,7 +2895,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323405
+   "iv": 323430
   },
   {
    "imdb": "tt29567915",
@@ -2924,7 +2942,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127700
+   "iv": 127786
   },
   {
    "imdb": "tt4484722",
@@ -2991,7 +3009,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323852
+   "iv": 323868
   },
   {
    "imdb": "tt27817389",
@@ -3038,7 +3056,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19067
+   "iv": 19085
   },
   {
    "imdb": "tt29768334",
@@ -3072,7 +3090,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120848
+   "iv": 120894
   },
   {
    "imdb": "tt27351074",
@@ -3148,7 +3166,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494740
+   "iv": 494781
   },
   {
    "imdb": "tt14905854",
@@ -3194,7 +3212,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 144970
+   "iv": 145061
   },
   {
    "imdb": "tt0091251",
@@ -3229,7 +3247,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128941
+   "iv": 128975
   },
   {
    "imdb": "tt0095327",
@@ -3265,7 +3283,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403436
+   "iv": 403503
   },
   {
    "imdb": "tt34966650",
@@ -3308,7 +3326,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3662
+   "iv": 3665
   },
   {
    "imdb": "tt0118694",
@@ -3355,7 +3373,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193707
+   "iv": 193737
   },
   {
    "imdb": "tt31937069",
@@ -3387,7 +3405,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 288
+   "iv": 289
   },
   {
    "imdb": "tt32298285",
@@ -3434,7 +3452,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40354
+   "iv": 40365
   },
   {
    "imdb": "tt32525017",
@@ -3476,8 +3494,11 @@
      697
     ]
    },
+   "since": {
+    "472": "2026-12-15T10:02:00.553Z"
+   },
    "ir": 7.1,
-   "iv": 619
+   "iv": 644
   },
   {
    "imdb": "tt33412851",
@@ -3549,7 +3570,8 @@
      639,
      1986,
      1899,
-     1825
+     1825,
+     2900
     ],
     "free": [],
     "ads": [],
@@ -3565,7 +3587,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 30550
+   "iv": 30564
   },
   {
    "imdb": "tt27549797",
@@ -3654,7 +3676,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7134
+   "iv": 7242
   },
   {
    "imdb": "tt4995790",
@@ -3694,7 +3716,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84119
+   "iv": 84124
   },
   {
    "imdb": "tt26931594",
@@ -3729,7 +3751,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 3999
+   "iv": 4002
   },
   {
    "imdb": "tt42605728",
@@ -3761,7 +3783,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 1102
+   "iv": 1103
   },
   {
    "imdb": "tt35328184",
@@ -3794,7 +3816,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3455
+   "iv": 3457
   },
   {
    "imdb": "tt26933824",
@@ -3829,7 +3851,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89915
+   "iv": 89946
   },
   {
    "imdb": "tt34966678",
@@ -3861,7 +3883,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1072
+   "iv": 1073
   },
   {
    "imdb": "tt31378509",
@@ -3924,7 +3946,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 6791
+   "iv": 6792
   },
   {
    "imdb": "tt28479262",
@@ -3964,7 +3986,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31455
+   "iv": 31465
   },
   {
    "imdb": "tt32499466",
@@ -4007,7 +4029,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8533
+   "iv": 8561
   },
   {
    "imdb": "tt37510326",
@@ -4047,11 +4069,12 @@
      71,
      2,
      35,
+     10,
      697
     ]
    },
    "ir": 6.5,
-   "iv": 18766
+   "iv": 18955
   },
   {
    "imdb": "tt34385689",
@@ -4085,7 +4108,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 5832
+   "iv": 5915
   },
   {
    "imdb": "tt35410859",
@@ -4117,7 +4140,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 14376
+   "iv": 14616
   },
   {
    "imdb": "tt19850008",
@@ -4140,8 +4163,7 @@
    "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
    "overview": "Sequel to the 2022 film The Batman.",
    "directors": [
-    "Matt Reeves",
-    "Steven Soderbergh"
+    "Matt Reeves"
    ],
    "offers": {
     "link": null,
@@ -4184,7 +4206,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 4793
+   "iv": 4795
   },
   {
    "imdb": "tt11317142",
@@ -4226,7 +4248,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43620
+   "iv": 43627
   },
   {
    "imdb": "tt38063160",
@@ -4261,7 +4283,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 699
+   "iv": 701
   },
   {
    "imdb": "tt36834996",
@@ -4293,7 +4315,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3151
+   "iv": 3213
   },
   {
    "imdb": "tt34206385",
@@ -4327,7 +4349,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 59157
+   "iv": 59484
   },
   {
    "imdb": "tt38058097",
@@ -4360,7 +4382,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7503
+   "iv": 7643
   },
   {
    "imdb": "tt36482679",
@@ -4394,7 +4416,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 4013
+   "iv": 4044
   },
   {
    "imdb": "tt28553375",
@@ -4429,6 +4451,7 @@
      2,
      35,
      451,
+     10,
      697
     ],
     "buy": [
@@ -4439,7 +4462,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6113
+   "iv": 6140
   },
   {
    "imdb": "tt35856133",
@@ -4479,7 +4502,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3784
+   "iv": 3808
   },
   {
    "imdb": "tt38504111",
@@ -4514,7 +4537,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11893
+   "iv": 11928
   },
   {
    "imdb": "tt45368240",
@@ -4547,7 +4570,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 89729
+   "iv": 91158
   },
   {
    "imdb": "tt9113406",
@@ -4582,7 +4605,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13551
+   "iv": 13553
   },
   {
    "imdb": "tt34718200",
@@ -4616,7 +4639,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1496
+   "iv": 1618
   }
  ],
  "tips": [
@@ -4653,7 +4676,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53262
+   "iv": 53284
   },
   {
    "t": "tv",
@@ -4689,7 +4712,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50118
+   "iv": 50133
   },
   {
    "t": "tv",
@@ -4721,7 +4744,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38488
+   "iv": 38489
   },
   {
    "t": "movie",
@@ -4753,7 +4776,7 @@
     "buy": []
    },
    "ir": 6.1,
-   "iv": 51105
+   "iv": 51106
   },
   {
    "t": "tv",
@@ -4787,7 +4810,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29826
+   "iv": 29835
   },
   {
    "t": "tv",
@@ -4821,7 +4844,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61343
+   "iv": 61356
   },
   {
    "t": "tv",
@@ -4853,7 +4876,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 8155
+   "iv": 8156
   },
   {
    "t": "tv",
@@ -4887,7 +4910,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57127
+   "iv": 57159
   },
   {
    "t": "movie",
@@ -4925,7 +4948,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439211
+   "iv": 439258
   },
   {
    "t": "tv",
@@ -4993,7 +5016,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36299
+   "iv": 36311
   },
   {
    "t": "tv",
@@ -5025,7 +5048,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15624
+   "iv": 15627
   },
   {
    "t": "movie",
@@ -5053,7 +5076,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53193
+   "iv": 53196
   },
   {
    "t": "movie",
@@ -5086,7 +5109,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50979
+   "iv": 50981
   },
   {
    "t": "tv",
@@ -5120,7 +5143,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 10132
+   "iv": 10133
   },
   {
    "t": "movie",
@@ -5157,7 +5180,7 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14566
+   "iv": 14569
   },
   {
    "t": "movie",
@@ -5193,7 +5216,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23617
+   "iv": 23626
   },
   {
    "t": "tv",
@@ -5224,7 +5247,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342171
+   "iv": 342200
   },
   {
    "t": "tv",
@@ -5254,7 +5277,37 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134929
+   "iv": 134941
+  },
+  {
+   "t": "tv",
+   "id": 2171,
+   "title": "Cold Case",
+   "orig": "Cold Case",
+   "year": 2003,
+   "poster": "/5dmiNE8UdAqIyjjwZZWsjMhhV0b.jpg",
+   "vote": 7.7,
+   "overview": "De enige vrouwelijke rechercheur van de moordbrigade van Philadelphia vindt haar roeping wanneer ze onopgeloste zaken toegewezen krijgt. Rechercheur Lilly Rush combineert haar natuurlijke instincten met de nieuwste technologie die vandaag de dag beschikbaar is om gerechtigheid te brengen voor alle slachtoffers die ze kan.",
+   "score": 2.66,
+   "why": [
+    {
+     "title": "Mare of Easttown",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt0368479",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/2171-cold-case/watch?locale=NL",
+    "flatrate": [
+     119
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.7,
+   "iv": 35778
   },
   {
    "t": "tv",
@@ -5288,7 +5341,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 8536
+   "iv": 8537
   },
   {
    "t": "tv",
@@ -5320,7 +5373,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 9085
+   "iv": 9086
   },
   {
    "t": "tv",
@@ -5354,7 +5407,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55478
+   "iv": 55492
   },
   {
    "t": "tv",
@@ -5422,7 +5475,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 23027
+   "iv": 23028
   },
   {
    "t": "tv",
@@ -5454,7 +5507,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69084
+   "iv": 69088
   },
   {
    "t": "movie",
@@ -5492,7 +5545,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 167977
+   "iv": 168022
   },
   {
    "t": "movie",
@@ -5526,7 +5579,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55276
+   "iv": 55280
   },
   {
    "t": "movie",
@@ -5592,7 +5645,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464245
+   "iv": 464298
   },
   {
    "t": "movie",
@@ -5630,7 +5683,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18031
+   "iv": 18032
   },
   {
    "t": "movie",
@@ -5696,7 +5749,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192473
+   "iv": 192482
   },
   {
    "t": "movie",
@@ -5724,7 +5777,7 @@
     "buy": []
    },
    "ir": 6.9,
-   "iv": 12378
+   "iv": 12380
   },
   {
    "t": "movie",
@@ -5764,7 +5817,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99322
+   "iv": 99350
   },
   {
    "t": "tv",
@@ -5794,7 +5847,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80327
+   "iv": 80349
   },
   {
    "t": "movie",
@@ -5822,7 +5875,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22687
+   "iv": 22688
   },
   {
    "t": "tv",
@@ -5853,39 +5906,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58128
-  },
-  {
-   "t": "movie",
-   "id": 21925,
-   "title": "Naqoyqatsi",
-   "orig": "Naqoyqatsi",
-   "year": 2002,
-   "poster": "/buDo6FcSlOVEQJomKB0IviNV0Do.jpg",
-   "vote": 6.2,
-   "overview": "Naqoyqatsi toont de alomtegenwoordigheid van technologie in onze wereld. De film verkent hoe alles in ons leven, van de media, politiek, religie en oorlog tot voedsel, het weer, sport en de geneeskunde gesitueerd zijn in deze 'nieuwe natuur'.",
-   "score": 2.39,
-   "why": [
-    {
-     "title": "Fantastic Fungi",
-     "rating": 9
-    },
-    {
-     "title": "The Librarians",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt0145937",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.4,
-   "iv": 6603
+   "iv": 58132
   },
   {
    "t": "tv",
@@ -5915,37 +5936,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102654
-  },
-  {
-   "t": "tv",
-   "id": 2171,
-   "title": "Cold Case",
-   "orig": "Cold Case",
-   "year": 2003,
-   "poster": "/5dmiNE8UdAqIyjjwZZWsjMhhV0b.jpg",
-   "vote": 7.7,
-   "overview": "De enige vrouwelijke rechercheur van de moordbrigade van Philadelphia vindt haar roeping wanneer ze onopgeloste zaken toegewezen krijgt. Rechercheur Lilly Rush combineert haar natuurlijke instincten met de nieuwste technologie die vandaag de dag beschikbaar is om gerechtigheid te brengen voor alle slachtoffers die ze kan.",
-   "score": 2.36,
-   "why": [
-    {
-     "title": "Mare of Easttown",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt0368479",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/2171-cold-case/watch?locale=NL",
-    "flatrate": [
-     119
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.7,
-   "iv": 35777
+   "iv": 102672
   },
   {
    "t": "movie",
@@ -5983,7 +5974,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175193
+   "iv": 175212
   },
   {
    "t": "movie",
@@ -6011,7 +6002,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28160
+   "iv": 28162
   },
   {
    "t": "tv",
@@ -6041,7 +6032,39 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42728
+   "iv": 42734
+  },
+  {
+   "t": "movie",
+   "id": 21925,
+   "title": "Naqoyqatsi",
+   "orig": "Naqoyqatsi",
+   "year": 2002,
+   "poster": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+   "vote": 6.2,
+   "overview": "Naqoyqatsi toont de alomtegenwoordigheid van technologie in onze wereld. De film verkent hoe alles in ons leven, van de media, politiek, religie en oorlog tot voedsel, het weer, sport en de geneeskunde gesitueerd zijn in deze 'nieuwe natuur'.",
+   "score": 2.31,
+   "why": [
+    {
+     "title": "Fantastic Fungi",
+     "rating": 9
+    },
+    {
+     "title": "The Librarians",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0145937",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.4,
+   "iv": 6604
   },
   {
    "t": "movie",
@@ -6069,7 +6092,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15278
+   "iv": 15279
   },
   {
    "t": "movie",
@@ -6109,7 +6132,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16737
+   "iv": 16749
   },
   {
    "t": "movie",
@@ -6151,7 +6174,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 7127
+   "iv": 7129
   },
   {
    "t": "movie",
@@ -6187,7 +6210,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70261
+   "iv": 70267
   },
   {
    "t": "tv",
@@ -6218,7 +6241,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172496
+   "iv": 172527
   },
   {
    "t": "movie",
@@ -6252,7 +6275,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 115263
+   "iv": 115266
   },
   {
    "t": "movie",
@@ -6293,7 +6316,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132934
+   "iv": 132936
   },
   {
    "t": "movie",
@@ -6331,7 +6354,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 22154
+   "iv": 22155
   },
   {
    "t": "movie",
@@ -6387,7 +6410,7 @@
     "buy": []
    },
    "ir": 6,
-   "iv": 7559
+   "iv": 7560
   },
   {
    "t": "movie",
@@ -6419,7 +6442,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 25183
+   "iv": 25187
   },
   {
    "t": "tv",
@@ -6449,7 +6472,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68898
+   "iv": 68920
   },
   {
    "t": "movie",
@@ -6484,7 +6507,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22823
+   "iv": 22826
   },
   {
    "t": "tv",
@@ -6519,7 +6542,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 36132
+   "iv": 36134
   },
   {
    "t": "tv",
@@ -6555,7 +6578,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 65564
+   "iv": 65571
   },
   {
    "t": "tv",
@@ -6585,7 +6608,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 155828
+   "iv": 155840
   },
   {
    "t": "tv",
@@ -6617,11 +6640,19 @@
      10
     ]
    },
-   "ir": 7.9,
-   "iv": 88135
+   "ir": 7.8,
+   "iv": 88151
   }
  ],
  "events": [
+  {
+   "at": "2026-12-15T10:02:00.553Z",
+   "imdb": "tt32525017",
+   "k": "in",
+   "p": [
+    472
+   ]
+  },
   {
    "at": "2026-12-11T09:12:40.954Z",
    "imdb": "tt0047478",
