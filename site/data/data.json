@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T12:56:25.936Z",
+ "generatedAt": "2026-12-17T22:00:05.269Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
-  "watchlist": 110,
+  "watchlist": 111,
   "ratings": 847,
   "skipped": 0
  },
@@ -1123,10 +1123,12 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      35,
      697
     ],
     "buy": [
+     71,
      35,
      697
     ]
@@ -3160,7 +3162,6 @@
     "link": "https://www.themoviedb.org/movie/2493-the-princess-bride/watch?locale=NL",
     "flatrate": [
      119,
-     337,
      2358
     ],
     "free": [],
@@ -4652,6 +4653,44 @@
    },
    "ir": 7.8,
    "iv": 1748
+  },
+  {
+   "imdb": "tt32916628",
+   "pos": 110,
+   "title": "The Heart of Amsterdam",
+   "orig": "Het hart van Amsterdam",
+   "year": 2026,
+   "seen": 0,
+   "found": true,
+   "t": "movie",
+   "id": 1611341,
+   "runtime": 99,
+   "seasons": 0,
+   "genres": [
+    "Documentaire"
+   ],
+   "vote": 0,
+   "poster": "/7OyM8Ej3JSB9A0C97d9yS0Lg6Eo.jpg",
+   "overview": "Begin jaren 80 begonnen filmmakers Arnold-Jan Scheer en Roy Dames aan een avontuur zonder te weten wanneer het zou eindigen. Op de Amsterdamse Wallen raakten ze bevriend met sleutelfiguren van de ‘penoze’, die ze volgden met hun camera. Het leverde vele tientallen uren aan uniek beeldmateriaal op over hoe het ‘Red Light District’, door de opkomst van hard drugs en de bijbehorende zware criminaliteit, veranderde van een dorp waar iedereen elkaar hielp in een verziekte buurt.",
+   "directors": [
+    "Roy Dames",
+    "Arnold-Jan Scheer"
+   ],
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/1611341-het-hart-van-amsterdam/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     71,
+     451
+    ],
+    "buy": [
+     71
+    ]
+   },
+   "ir": 7.3,
+   "iv": 44
   }
  ],
  "tips": [
