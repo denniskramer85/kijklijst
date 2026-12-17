@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T05:45:49.511Z",
+ "generatedAt": "2026-12-17T12:56:25.936Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -468,7 +468,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039465
+   "iv": 1039533
   },
   {
    "imdb": "tt1191111",
@@ -501,7 +501,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96354
+   "iv": 96359
   },
   {
    "imdb": "tt11214590",
@@ -547,7 +547,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178646
+   "iv": 178657
   },
   {
    "imdb": "tt2948372",
@@ -589,7 +589,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462804
+   "iv": 462839
   },
   {
    "imdb": "tt0066206",
@@ -635,7 +635,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114838
+   "iv": 114843
   },
   {
    "imdb": "tt1832382",
@@ -680,7 +680,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 282277
+   "iv": 282296
   },
   {
    "imdb": "tt14208870",
@@ -726,7 +726,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138503
+   "iv": 138523
   },
   {
    "imdb": "tt5461944",
@@ -767,7 +767,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81256
+   "iv": 81265
   },
   {
    "imdb": "tt9620292",
@@ -809,7 +809,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262729
+   "iv": 262748
   },
   {
    "imdb": "tt13845660",
@@ -844,7 +844,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 3177
+   "iv": 3178
   },
   {
    "imdb": "tt17009710",
@@ -894,7 +894,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241587
+   "iv": 241627
   },
   {
    "imdb": "tt7160372",
@@ -945,7 +945,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195509
+   "iv": 195527
   },
   {
    "imdb": "tt3612616",
@@ -987,7 +987,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66578
+   "iv": 66585
   },
   {
    "imdb": "tt0208629",
@@ -1018,7 +1018,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7941
+   "iv": 7942
   },
   {
    "imdb": "tt16277242",
@@ -1053,7 +1053,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180780
+   "iv": 180816
   },
   {
    "imdb": "tt10370644",
@@ -1135,7 +1135,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 265142
+   "iv": 265198
   },
   {
    "imdb": "tt20561198",
@@ -1154,7 +1154,7 @@
     "Drama",
     "Historisch"
    ],
-   "vote": 7.7,
+   "vote": 7.6,
    "poster": "/mPsLSqO2tJhR9DtpzUvpM3Llc3N.jpg",
    "overview": "In 1755 gaat de verarmde kapitein Ludvig Kahlen op pad om in naam van de koning de onbewoonbare Deense heide te veroveren. Maar de enige heerser van het gebied, de meedogenloze Frederik de Schinkel, die gelooft dat het land van hem is, zweert wraak als het dienstmeisje Ann Barbara en haar lijfeigene echtgenoot vluchten en bij Kahlen hun toevlucht zoeken.",
    "directors": [
@@ -1184,7 +1184,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44173
+   "iv": 44185
   },
   {
    "imdb": "tt24082438",
@@ -1221,7 +1221,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66325
+   "iv": 66329
   },
   {
    "imdb": "tt1305619",
@@ -1370,7 +1370,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77584
+   "iv": 77590
   },
   {
    "imdb": "tt22022452",
@@ -1419,7 +1419,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 265068
+   "iv": 265097
   },
   {
    "imdb": "tt31392609",
@@ -1460,7 +1460,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24122
+   "iv": 24128
   },
   {
    "imdb": "tt11563598",
@@ -1505,7 +1505,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124901
+   "iv": 124925
   },
   {
    "imdb": "tt13097932",
@@ -1549,7 +1549,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42454
+   "iv": 42462
   },
   {
    "imdb": "tt15783698",
@@ -1660,7 +1660,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285910
+   "iv": 285991
   },
   {
    "imdb": "tt26743414",
@@ -1823,7 +1823,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480305
+   "iv": 480324
   },
   {
    "imdb": "tt23782584",
@@ -1859,7 +1859,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21519
+   "iv": 21522
   },
   {
    "imdb": "tt6787076",
@@ -1901,7 +1901,7 @@
     ]
    },
    "ir": 7,
-   "iv": 1907
+   "iv": 1908
   },
   {
    "imdb": "tt0092005",
@@ -1931,14 +1931,16 @@
     "free": [],
     "ads": [],
     "rent": [
+     2,
      10
     ],
     "buy": [
+     2,
      10
     ]
    },
    "ir": 8.1,
-   "iv": 499949
+   "iv": 499992
   },
   {
    "imdb": "tt11790780",
@@ -1982,7 +1984,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17754
+   "iv": 17757
   },
   {
    "imdb": "tt14452174",
@@ -2088,7 +2090,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77425
+   "iv": 77427
   },
   {
    "imdb": "tt26629652",
@@ -2129,7 +2131,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5480
+   "iv": 5481
   },
   {
    "imdb": "tt31193180",
@@ -2173,7 +2175,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 549863
+   "iv": 549990
   },
   {
    "imdb": "tt36704220",
@@ -2222,11 +2224,11 @@
    "runtime": 141,
    "seasons": 0,
    "genres": [
-    "Komedie",
-    "Drama",
-    "Thriller"
+    "Thriller",
+    "Misdaad",
+    "Komedie"
    ],
-   "vote": 0,
+   "vote": 7.7,
    "poster": "/38i9n8VHaNbNYUMpjQFocObvQeP.jpg",
    "overview": "Acht jaar na de gebeurtenissen van Once Upon a Time in... Hollywood keert Cliff Booth terug naar een veranderend Los Angeles. Nu werkzaam als fixer in de schaduw van het Hollywood-studiostelsel, raakt Cliff verstrikt in een gevaarlijk web van geheimen, misdaden en verraad dat alles op de proef zal stellen wat hij weet over loyaliteit en overleven.",
    "directors": [
@@ -2241,7 +2243,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8414
+   "iv": 8504
   },
   {
    "imdb": "tt0083987",
@@ -2284,7 +2286,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247931
+   "iv": 247938
   },
   {
    "imdb": "tt0072684",
@@ -2325,7 +2327,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211260
+   "iv": 211291
   },
   {
    "imdb": "tt28613536",
@@ -2370,7 +2372,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 8996
+   "iv": 9000
   },
   {
    "imdb": "tt31688586",
@@ -2410,7 +2412,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12989
+   "iv": 12994
   },
   {
    "imdb": "tt27847051",
@@ -2444,19 +2446,17 @@
     "free": [],
     "ads": [],
     "rent": [
-     71,
      2,
      451,
      10
     ],
     "buy": [
-     71,
      2,
      10
     ]
    },
    "ir": 7.1,
-   "iv": 66598
+   "iv": 66618
   },
   {
    "imdb": "tt0113540",
@@ -2489,7 +2489,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93325
+   "iv": 93330
   },
   {
    "imdb": "tt0074084",
@@ -2522,7 +2522,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28260
+   "iv": 28262
   },
   {
    "imdb": "tt0203119",
@@ -2556,7 +2556,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 77949
+   "iv": 77955
   },
   {
    "imdb": "tt0375063",
@@ -2600,7 +2600,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219962
+   "iv": 219968
   },
   {
    "imdb": "tt0181875",
@@ -2644,7 +2644,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319954
+   "iv": 319969
   },
   {
    "imdb": "tt0112697",
@@ -2687,7 +2687,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285169
+   "iv": 285186
   },
   {
    "imdb": "tt0044741",
@@ -2721,7 +2721,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105128
+   "iv": 105130
   },
   {
    "imdb": "tt0042876",
@@ -2757,7 +2757,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200212
+   "iv": 200223
   },
   {
    "imdb": "tt0300140",
@@ -2792,7 +2792,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57173
+   "iv": 57179
   },
   {
    "imdb": "tt0047478",
@@ -2837,7 +2837,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408773
+   "iv": 408779
   },
   {
    "imdb": "tt1772925",
@@ -2869,7 +2869,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40295
+   "iv": 40296
   },
   {
    "imdb": "tt0120669",
@@ -2903,7 +2903,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323438
+   "iv": 323456
   },
   {
    "imdb": "tt29567915",
@@ -2950,7 +2950,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127818
+   "iv": 127879
   },
   {
    "imdb": "tt4484722",
@@ -2984,7 +2984,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 2831
+   "iv": 2832
   },
   {
    "imdb": "tt0095765",
@@ -3017,7 +3017,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323879
+   "iv": 323904
   },
   {
    "imdb": "tt27817389",
@@ -3064,7 +3064,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19088
+   "iv": 19096
   },
   {
    "imdb": "tt29768334",
@@ -3098,7 +3098,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120907
+   "iv": 120944
   },
   {
    "imdb": "tt27351074",
@@ -3174,7 +3174,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494798
+   "iv": 494807
   },
   {
    "imdb": "tt14905854",
@@ -3207,12 +3207,10 @@
     "free": [],
     "ads": [],
     "rent": [
-     71,
      10,
      697
     ],
     "buy": [
-     71,
      2,
      35,
      10,
@@ -3220,7 +3218,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 145100
+   "iv": 145173
   },
   {
    "imdb": "tt0091251",
@@ -3255,7 +3253,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 128980
+   "iv": 129002
   },
   {
    "imdb": "tt0095327",
@@ -3291,7 +3289,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403534
+   "iv": 403599
   },
   {
    "imdb": "tt34966650",
@@ -3334,7 +3332,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3665
+   "iv": 3666
   },
   {
    "imdb": "tt0118694",
@@ -3381,7 +3379,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193749
+   "iv": 193766
   },
   {
    "imdb": "tt31937069",
@@ -3460,7 +3458,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40370
+   "iv": 40376
   },
   {
    "imdb": "tt32525017",
@@ -3506,7 +3504,7 @@
     "472": "2026-12-15T10:02:00.553Z"
    },
    "ir": 7.1,
-   "iv": 650
+   "iv": 661
   },
   {
    "imdb": "tt33412851",
@@ -3598,7 +3596,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 7.7,
-   "iv": 30565
+   "iv": 30572
   },
   {
    "imdb": "tt27549797",
@@ -3672,7 +3670,7 @@
     "Drama",
     "Historisch"
    ],
-   "vote": 7.3,
+   "vote": 7,
    "poster": "/vfyg3vnsh2fWsrcRbOmBXLDNHEE.jpg",
    "overview": "In 1949 beginnen de Duitse schrijver Thomas Mann en zijn dochter Erika aan een roadtrip door een Duitsland in puin, van het door de VS gedomineerde Frankfurt naar het door de Sovjet-Unie gecontroleerde Weimar.",
    "directors": [
@@ -3687,7 +3685,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7272
+   "iv": 7346
   },
   {
    "imdb": "tt4995790",
@@ -3727,7 +3725,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84123
+   "iv": 84127
   },
   {
    "imdb": "tt26931594",
@@ -3762,7 +3760,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 4002
+   "iv": 4007
   },
   {
    "imdb": "tt42605728",
@@ -3827,7 +3825,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3459
+   "iv": 3461
   },
   {
    "imdb": "tt26933824",
@@ -3862,7 +3860,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89962
+   "iv": 89980
   },
   {
    "imdb": "tt34966678",
@@ -3925,7 +3923,9 @@
     "ads": [],
     "rent": [],
     "buy": []
-   }
+   },
+   "ir": 8,
+   "iv": 12164
   },
   {
    "imdb": "tt4136056",
@@ -3957,7 +3957,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 6792
+   "iv": 6793
   },
   {
    "imdb": "tt28479262",
@@ -3997,7 +3997,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31469
+   "iv": 31473
   },
   {
    "imdb": "tt32499466",
@@ -4040,7 +4040,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8570
+   "iv": 8576
   },
   {
    "imdb": "tt37510326",
@@ -4085,7 +4085,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 19015
+   "iv": 19152
   },
   {
    "imdb": "tt34385689",
@@ -4119,7 +4119,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 6064
+   "iv": 6637
   },
   {
    "imdb": "tt35410859",
@@ -4151,7 +4151,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 14695
+   "iv": 14877
   },
   {
    "imdb": "tt19850008",
@@ -4217,7 +4217,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 4795
+   "iv": 4796
   },
   {
    "imdb": "tt11317142",
@@ -4259,7 +4259,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43632
+   "iv": 43643
   },
   {
    "imdb": "tt38063160",
@@ -4294,7 +4294,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 702
+   "iv": 703
   },
   {
    "imdb": "tt36834996",
@@ -4326,7 +4326,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3234
+   "iv": 3270
   },
   {
    "imdb": "tt34206385",
@@ -4360,7 +4360,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 59580
+   "iv": 59807
   },
   {
    "imdb": "tt38058097",
@@ -4393,7 +4393,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7676
+   "iv": 7782
   },
   {
    "imdb": "tt36482679",
@@ -4426,8 +4426,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.3,
-   "iv": 4103
+   "ir": 7.2,
+   "iv": 4698
   },
   {
    "imdb": "tt28553375",
@@ -4448,7 +4448,7 @@
    ],
    "vote": 7.8,
    "poster": "/gWul6R3of23ygdwHkJIv5ZChMqj.jpg",
-   "overview": "Juni 1940. Frankrijk geeft zich over aan het Duitse leger en tekent de wapenstilstand. Te midden van de chaos weigert één man zich neer te leggen bij de situatie: generaal Charles de Gaulle. Als kersverse staatsvijand vlucht hij - zonder militaire steun noch hoop - naar Londen om de scherven van zijn gevallen vaderland op te rapen. De Gaulle heeft één rotsvast geloof: een nieuw vrij Frankrijk en een Europa dat zijn wapens niet neerlegt tegen Nazi-Duitsland.",
+   "overview": "Juni 1940. Frankrijk geeft zich over aan het Duitse leger en tekent de wapenstilstand. Te midden van de chaos weigert één man zich neer te leggen bij de situatie: generaal Charles de Gaulle. Als kersverse staatsvijand vlucht hij, zonder militaire steun noch hoop, naar Londen om de scherven van zijn gevallen vaderland op te rapen. De Gaulle heeft één rotsvast geloof: een nieuw vrij Frankrijk en een Europa dat zijn wapens niet neerlegt tegen Nazi-Duitsland.",
    "directors": [
     "Antonin Baudry"
    ],
@@ -4474,7 +4474,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6156
+   "iv": 6171
   },
   {
    "imdb": "tt35856133",
@@ -4514,7 +4514,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3823
+   "iv": 3841
   },
   {
    "imdb": "tt38504111",
@@ -4549,7 +4549,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11937
+   "iv": 11985
   },
   {
    "imdb": "tt45368240",
@@ -4582,7 +4582,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 91606
+   "iv": 92765
   },
   {
    "imdb": "tt9113406",
@@ -4617,7 +4617,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13553
+   "iv": 13552
   },
   {
    "imdb": "tt34718200",
@@ -4651,7 +4651,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1664
+   "iv": 1748
   }
  ],
  "tips": [
@@ -4688,7 +4688,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53299
+   "iv": 53311
   },
   {
    "t": "tv",
@@ -4699,7 +4699,7 @@
    "poster": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
    "vote": 7.5,
    "overview": "Marius (Giovanni Ribisi) is een net vrijgelaten gevangene, die de identiteit van zijn celgenoot Pete Murphy overneemt om te ontsnappen aan zijn verleden. De mensen om hem heen lijken hem te geloven - of toch niet? Het lijkt erop dat Marius een minstens net zo gevaarlijke wereld binnentreedt als de wereld die hij zo wanhopig probeert te ontvluchten.",
-   "score": 4.77,
+   "score": 4.71,
    "why": [
     {
      "title": "Ripley",
@@ -4724,7 +4724,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50135
+   "iv": 50142
   },
   {
    "t": "tv",
@@ -4756,7 +4756,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38490
+   "iv": 38492
   },
   {
    "t": "movie",
@@ -4788,7 +4788,7 @@
     "buy": []
    },
    "ir": 6.1,
-   "iv": 51106
+   "iv": 51110
   },
   {
    "t": "tv",
@@ -4822,7 +4822,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29838
+   "iv": 29854
   },
   {
    "t": "tv",
@@ -4856,7 +4856,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61364
+   "iv": 61379
   },
   {
    "t": "tv",
@@ -4865,9 +4865,9 @@
    "orig": "World War II in Colour",
    "year": 2009,
    "poster": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
-   "vote": 7.6,
+   "vote": 7.7,
    "overview": "2e Wereld Oorlog In HD Kleur is een televisiedocumentaire met 13 afleveringen waarin de gebeurtenissen van de Tweede Wereldoorlog worden verteld door Robert Powell. De show beslaat het westfront, het oostfront en de Pacific War. Het gaat over syndicatie in Amerika op het militaire kanaal. Deze serie is in kleur en combineert zowel originele als gekleurde beelden.",
-   "score": 3.75,
+   "score": 3.77,
    "why": [
     {
      "title": "The Roosevelts: An Intimate History",
@@ -4899,7 +4899,7 @@
    "poster": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
    "vote": 8.3,
    "overview": "Ray is uitsmijter bij een stripclub, maar buiten kantooruren klust hij ook nog een beetje bij als deurwaarder. Hij is alles behalve het vriendelijke, meedenkende type. Je zou zeggen dat Ray een harteloze vent is, maar dat valt dus eigenlijk reuze mee. Sterker nog hij is iemand die weke knieën krijgt bij het zien van zijn dochtertje of de schuld op zich neemt als één van zijn vrienden in de problem",
-   "score": 3.62,
+   "score": 3.75,
    "why": [
     {
      "title": "Breaking Bad",
@@ -4922,7 +4922,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57165
+   "iv": 57188
   },
   {
    "t": "movie",
@@ -4960,7 +4960,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439259
+   "iv": 439280
   },
   {
    "t": "tv",
@@ -4996,42 +4996,6 @@
   },
   {
    "t": "tv",
-   "id": 128904,
-   "title": "Dark Winds",
-   "orig": "Dark Winds",
-   "year": 2022,
-   "poster": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
-   "vote": 7.5,
-   "overview": "Deze psychologische thriller volgt twee Navajo-politieagenten, Leaphorn en Chee, in het zuidwesten van de jaren zeventig, terwijl hun zoektocht naar aanwijzingen in een gruwelijke dubbele moordzaak hen dwingt hun eigen spirituele overtuigingen ter discussie te stellen en in het reine te komen met het trauma uit hun verleden.",
-   "score": 3.32,
-   "why": [
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    },
-    {
-     "title": "Better Call Saul",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt15017118",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/128904-dark-winds/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": [
-     10
-    ]
-   },
-   "ir": 7.7,
-   "iv": 36310
-  },
-  {
-   "t": "tv",
    "id": 107365,
    "title": "Bel-Air",
    "orig": "Bel-Air",
@@ -5060,7 +5024,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15627
+   "iv": 15628
   },
   {
    "t": "movie",
@@ -5088,7 +5052,43 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53196
+   "iv": 53199
+  },
+  {
+   "t": "tv",
+   "id": 128904,
+   "title": "Dark Winds",
+   "orig": "Dark Winds",
+   "year": 2022,
+   "poster": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+   "vote": 7.5,
+   "overview": "Deze psychologische thriller volgt twee Navajo-politieagenten, Leaphorn en Chee, in het zuidwesten van de jaren zeventig, terwijl hun zoektocht naar aanwijzingen in een gruwelijke dubbele moordzaak hen dwingt hun eigen spirituele overtuigingen ter discussie te stellen en in het reine te komen met het trauma uit hun verleden.",
+   "score": 3.17,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    },
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt15017118",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/128904-dark-winds/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": [
+     10
+    ]
+   },
+   "ir": 7.7,
+   "iv": 36326
   },
   {
    "t": "movie",
@@ -5122,6 +5122,40 @@
    },
    "ir": 8,
    "iv": 50985
+  },
+  {
+   "t": "tv",
+   "id": 86942,
+   "title": "Undercover",
+   "orig": "Undercover",
+   "year": 2019,
+   "poster": "/ziOJNiNUbomrs81behksd0z9Qoz.jpg",
+   "vote": 7.5,
+   "overview": "Als één van de grootste xtc-producenten in de wereld heeft Ferry Bouman een comfortabel leven in zijn villa op de Belgisch-Nederlandse grens. Dit verandert echter drastisch, wanneer twee undercoveragenten Boumans territorium betreden om zijn netwerk op te rollen.",
+   "score": 3.02,
+   "why": [
+    {
+     "title": "Dopesick",
+     "rating": 9
+    },
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt7263154",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/86942-undercover/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.8,
+   "iv": 23028
   },
   {
    "t": "movie",
@@ -5161,7 +5195,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 41741
+   "iv": 41747
   },
   {
    "t": "tv",
@@ -5232,41 +5266,7 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14571
-  },
-  {
-   "t": "tv",
-   "id": 86942,
-   "title": "Undercover",
-   "orig": "Undercover",
-   "year": 2019,
-   "poster": "/ziOJNiNUbomrs81behksd0z9Qoz.jpg",
-   "vote": 7.5,
-   "overview": "Als één van de grootste xtc-producenten in de wereld heeft Ferry Bouman een comfortabel leven in zijn villa op de Belgisch-Nederlandse grens. Dit verandert echter drastisch, wanneer twee undercoveragenten Boumans territorium betreden om zijn netwerk op te rollen.",
-   "score": 2.89,
-   "why": [
-    {
-     "title": "Dopesick",
-     "rating": 9
-    },
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt7263154",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/86942-undercover/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.8,
-   "iv": 23028
+   "iv": 14572
   },
   {
    "t": "movie",
@@ -5302,7 +5302,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23626
+   "iv": 23631
   },
   {
    "t": "tv",
@@ -5333,7 +5333,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342216
+   "iv": 342229
   },
   {
    "t": "tv",
@@ -5363,7 +5363,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134945
+   "iv": 134956
   },
   {
    "t": "tv",
@@ -5393,7 +5393,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35780
+   "iv": 35784
   },
   {
    "t": "tv",
@@ -5427,7 +5427,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 8537
+   "iv": 8538
   },
   {
    "t": "tv",
@@ -5493,7 +5493,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55496
+   "iv": 55503
   },
   {
    "t": "tv",
@@ -5528,38 +5528,6 @@
    },
    "ir": 6.5,
    "iv": 5707
-  },
-  {
-   "t": "tv",
-   "id": 71715,
-   "title": "Good Girls",
-   "orig": "Good Girls",
-   "year": 2018,
-   "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
-   "vote": 7.8,
-   "overview": "Drie voorstedelijke moeders orkestreren een overval op een plaatselijke supermarkt om financieel uit het slop te komen en onafhankelijk te worden. En dat doen ze samen.",
-   "score": 2.55,
-   "why": [
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    },
-    {
-     "title": "Ripley",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt6474378",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.7,
-   "iv": 69091
   },
   {
    "t": "movie",
@@ -5597,7 +5565,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 168039
+   "iv": 168074
   },
   {
    "t": "movie",
@@ -5631,7 +5599,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55280
+   "iv": 55284
   },
   {
    "t": "movie",
@@ -5659,7 +5627,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9318
+   "iv": 9321
   },
   {
    "t": "movie",
@@ -5697,7 +5665,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464313
+   "iv": 464338
   },
   {
    "t": "movie",
@@ -5735,7 +5703,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18032
+   "iv": 18033
   },
   {
    "t": "movie",
@@ -5801,7 +5769,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192485
+   "iv": 192494
   },
   {
    "t": "movie",
@@ -5869,7 +5837,79 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99357
+   "iv": 99365
+  },
+  {
+   "t": "movie",
+   "id": 412924,
+   "title": "Supersonic",
+   "orig": "Supersonic",
+   "year": 2016,
+   "poster": "/gMHLEKTB22J212To1gSnundcIhH.jpg",
+   "vote": 7.4,
+   "overview": "'Supersonic' volgt de reis van Oasis vanaf het begin in 1991 tot hun monsterconcerten te Knebworth in 1996 op de piek van hun populariteit. Het verhaal van een eerst kleine Manchester-band die één van de grootste Britse bands ooit wordt.",
+   "score": 2.48,
+   "why": [
+    {
+     "title": "Queen: Days of Our Lives",
+     "rating": 9
+    },
+    {
+     "title": "Man on the Run",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt5213534",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/412924-supersonic/watch?locale=NL",
+    "flatrate": [
+     639
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 7.8,
+   "iv": 14225
+  },
+  {
+   "t": "tv",
+   "id": 71715,
+   "title": "Good Girls",
+   "orig": "Good Girls",
+   "year": 2018,
+   "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+   "vote": 7.8,
+   "overview": "Drie voorstedelijke moeders orkestreren een overval op een plaatselijke supermarkt om financieel uit het slop te komen en onafhankelijk te worden. En dat doen ze samen.",
+   "score": 2.47,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    },
+    {
+     "title": "Ripley",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt6474378",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.7,
+   "iv": 69092
   },
   {
    "t": "tv",
@@ -5899,7 +5939,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80359
+   "iv": 80386
   },
   {
    "t": "movie",
@@ -5927,7 +5967,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22689
+   "iv": 22691
   },
   {
    "t": "tv",
@@ -5958,7 +5998,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58138
+   "iv": 58144
   },
   {
    "t": "tv",
@@ -5988,7 +6028,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102680
+   "iv": 102682
   },
   {
    "t": "movie",
@@ -6026,7 +6066,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175225
+   "iv": 175245
   },
   {
    "t": "movie",
@@ -6054,7 +6094,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28162
+   "iv": 28165
   },
   {
    "t": "tv",
@@ -6116,7 +6156,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 6604
+   "iv": 6605
   },
   {
    "t": "tv",
@@ -6151,7 +6191,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 27221
+   "iv": 27247
   },
   {
    "t": "movie",
@@ -6219,7 +6259,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16757
+   "iv": 16767
   },
   {
    "t": "movie",
@@ -6264,6 +6304,34 @@
    "iv": 7130
   },
   {
+   "t": "tv",
+   "id": 66676,
+   "title": "Queen of the South",
+   "orig": "Queen of the South",
+   "year": 2016,
+   "poster": "/rzdC5EHkkKJE6OPVdh6gT1pR1c9.jpg",
+   "vote": 7.6,
+   "overview": "Teresa vlucht uit Mexico als haar vriend, een drug-runner, wordt vermoord. Ze gaat wonen in Spanje en daar wil ze de grootste drugsmokkelaar worden en zo de moord op haar geliefde wreken.",
+   "score": 2.17,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt1064899",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8,
+   "iv": 38821
+  },
+  {
    "t": "movie",
    "id": 524369,
    "title": "The Many Saints of Newark",
@@ -6297,7 +6365,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70272
+   "iv": 70277
   },
   {
    "t": "tv",
@@ -6328,7 +6396,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172539
+   "iv": 172552
   },
   {
    "t": "movie",
@@ -6362,7 +6430,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 115266
+   "iv": 115270
   },
   {
    "t": "movie",
@@ -6403,7 +6471,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132940
+   "iv": 132946
   },
   {
    "t": "movie",
@@ -6441,7 +6509,7 @@
     ]
    },
    "ir": 6.1,
-   "iv": 22157
+   "iv": 22158
   },
   {
    "t": "movie",
@@ -6497,7 +6565,7 @@
     "buy": []
    },
    "ir": 6,
-   "iv": 7560
+   "iv": 7561
   },
   {
    "t": "movie",
@@ -6559,7 +6627,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68928
+   "iv": 68940
   },
   {
    "t": "movie",
@@ -6594,73 +6662,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22829
-  },
-  {
-   "t": "tv",
-   "id": 67384,
-   "title": "Reus",
-   "orig": "Goliath",
-   "year": 2016,
-   "poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
-   "vote": 7.6,
-   "overview": "Billy McBride was ooit een machtige advocaat, maar is nu opgebrand en uitgeblust. Hij is vaker in een café dan in de rechtszaal. Als hij met tegenzin een zaak wegens dood door schuld aanneemt tegen de grootste cliënt van het advocatenkantoor dat hij heeft opgezet, ontdekken Billy en zijn team een groots en dodelijk complot, dat hen tegenover de ultieme reus stelt in een proces op leven en dood.",
-   "score": 2.11,
-   "why": [
-    {
-     "title": "Better Call Saul",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt4687880",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/67384-goliath/watch?locale=NL",
-    "flatrate": [
-     119,
-     472,
-     1986
-    ],
-    "free": [
-     119
-    ],
-    "ads": [
-     360
-    ],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8.1,
-   "iv": 65578
-  },
-  {
-   "t": "tv",
-   "id": 39852,
-   "title": "The Sinner",
-   "orig": "The Sinner",
-   "year": 2017,
-   "poster": "/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
-   "vote": 7.5,
-   "overview": "The Sinner is een anthologieserie waarin rechercheur Harry Ambrose elk seizoen op zoek gaat naar de waarheid achter een moord. De vraag is hierbij niet wie het heeft gedaan of wat er gebeurd is, maar waarom de dader tot zijn of haar acties gekomen is.",
-   "score": 2.1,
-   "why": [
-    {
-     "title": "Dopesick",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt6048596",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/39852-the-sinner/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.8,
-   "iv": 155846
+   "iv": 22831
   }
  ],
  "events": [
