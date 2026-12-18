@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T05:14:27.058Z",
+ "generatedAt": "2026-12-18T12:37:41.404Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -468,7 +468,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039533
+   "iv": 1039691
   },
   {
    "imdb": "tt1191111",
@@ -487,7 +487,7 @@
     "Drama"
    ],
    "vote": 7.3,
-   "poster": "/krKnsfvSJM1PL40tLicRhVQ6kuG.jpg",
+   "poster": "/skICGEadyeI3qiXbA1Pjx6sOoWU.jpg",
    "overview": "Oscar en zijn zus Linda wonen sinds kort in Tokio. Oscar leeft van de inkomsten van kleine drugsdeals en Linda werkt als stripper in een nachtclub.",
    "directors": [
     "Gaspar Noé"
@@ -501,7 +501,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96359
+   "iv": 96375
   },
   {
    "imdb": "tt11214590",
@@ -547,7 +547,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178657
+   "iv": 178671
   },
   {
    "imdb": "tt2948372",
@@ -589,7 +589,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462839
+   "iv": 462904
   },
   {
    "imdb": "tt0066206",
@@ -635,7 +635,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114843
+   "iv": 114854
   },
   {
    "imdb": "tt1832382",
@@ -680,7 +680,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 282296
+   "iv": 282332
   },
   {
    "imdb": "tt14208870",
@@ -726,7 +726,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138523
+   "iv": 138556
   },
   {
    "imdb": "tt5461944",
@@ -767,7 +767,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81265
+   "iv": 81273
   },
   {
    "imdb": "tt9620292",
@@ -809,7 +809,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262748
+   "iv": 262786
   },
   {
    "imdb": "tt13845660",
@@ -894,7 +894,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241627
+   "iv": 241662
   },
   {
    "imdb": "tt7160372",
@@ -934,18 +934,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      10,
      697
     ]
    },
    "ir": 7.3,
-   "iv": 195527
+   "iv": 195552
   },
   {
    "imdb": "tt3612616",
@@ -976,11 +978,13 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
@@ -1018,7 +1022,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7942
+   "iv": 7943
   },
   {
    "imdb": "tt16277242",
@@ -1053,7 +1057,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180816
+   "iv": 180838
   },
   {
    "imdb": "tt10370644",
@@ -1137,7 +1141,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 265198
+   "iv": 265281
   },
   {
    "imdb": "tt20561198",
@@ -1186,7 +1190,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44185
+   "iv": 44201
   },
   {
    "imdb": "tt24082438",
@@ -1223,7 +1227,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66329
+   "iv": 66332
   },
   {
    "imdb": "tt1305619",
@@ -1323,7 +1327,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 6682
+   "iv": 6683
   },
   {
    "imdb": "tt8368368",
@@ -1372,7 +1376,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77590
+   "iv": 77612
   },
   {
    "imdb": "tt22022452",
@@ -1421,7 +1425,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 265097
+   "iv": 265160
   },
   {
    "imdb": "tt31392609",
@@ -1462,7 +1466,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24128
+   "iv": 24135
   },
   {
    "imdb": "tt11563598",
@@ -1507,7 +1511,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124925
+   "iv": 124965
   },
   {
    "imdb": "tt13097932",
@@ -1551,7 +1555,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42462
+   "iv": 42466
   },
   {
    "imdb": "tt15783698",
@@ -1585,7 +1589,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 7056
+   "iv": 7059
   },
   {
    "imdb": "tt21198156",
@@ -1619,7 +1623,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 4804
+   "iv": 4806
   },
   {
    "imdb": "tt5040012",
@@ -1662,7 +1666,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 285991
+   "iv": 286087
   },
   {
    "imdb": "tt26743414",
@@ -1701,18 +1705,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      10,
      697
     ]
    },
    "ir": 7.2,
-   "iv": 5025
+   "iv": 5027
   },
   {
    "imdb": "tt30953834",
@@ -1814,18 +1820,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
     ]
    },
    "ir": 7.8,
-   "iv": 480324
+   "iv": 480361
   },
   {
    "imdb": "tt23782584",
@@ -1861,7 +1869,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21522
+   "iv": 21523
   },
   {
    "imdb": "tt6787076",
@@ -1942,7 +1950,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 499992
+   "iv": 500030
   },
   {
    "imdb": "tt11790780",
@@ -1964,8 +1972,8 @@
    "poster": "/tYbSGAVbyACEExptLu63CxCGm4O.jpg",
    "overview": "The life of Canadian mountain climber Marc-André Leclerc as he pushes the boundaries of climbing while on an expedition to Patagonia.",
    "directors": [
-    "Peter Mortimer",
-    "Nick Rosen"
+    "Nick Rosen",
+    "Peter Mortimer"
    ],
    "offers": {
     "link": "https://www.themoviedb.org/movie/682587-the-alpinist/watch?locale=NL",
@@ -1973,12 +1981,14 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      35,
      10,
@@ -1986,7 +1996,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17757
+   "iv": 17762
   },
   {
    "imdb": "tt14452174",
@@ -2020,14 +2030,16 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2
     ],
     "buy": [
+     71,
      2
     ]
    },
    "ir": 7.8,
-   "iv": 4332
+   "iv": 4335
   },
   {
    "imdb": "tt12789212",
@@ -2092,7 +2104,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77427
+   "iv": 77435
   },
   {
    "imdb": "tt26629652",
@@ -2126,14 +2138,16 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      697
     ],
     "buy": [
+     71,
      697
     ]
    },
    "ir": 7.5,
-   "iv": 5481
+   "iv": 5482
   },
   {
    "imdb": "tt31193180",
@@ -2177,7 +2191,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 549990
+   "iv": 550255
   },
   {
    "imdb": "tt36704220",
@@ -2245,7 +2259,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8504
+   "iv": 8575
   },
   {
    "imdb": "tt0083987",
@@ -2288,7 +2302,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247938
+   "iv": 247948
   },
   {
    "imdb": "tt0072684",
@@ -2318,18 +2332,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
     ]
    },
    "ir": 8.1,
-   "iv": 211291
+   "iv": 211331
   },
   {
    "imdb": "tt28613536",
@@ -2362,19 +2378,21 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      451,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      10,
      697
     ]
    },
    "ir": 7.4,
-   "iv": 9000
+   "iv": 9003
   },
   {
    "imdb": "tt31688586",
@@ -2414,7 +2432,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 12994
+   "iv": 13005
   },
   {
    "imdb": "tt27847051",
@@ -2458,7 +2476,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66618
+   "iv": 66641
   },
   {
    "imdb": "tt0113540",
@@ -2491,7 +2509,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93330
+   "iv": 93342
   },
   {
    "imdb": "tt0074084",
@@ -2524,7 +2542,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28262
+   "iv": 28263
   },
   {
    "imdb": "tt0203119",
@@ -2550,15 +2568,19 @@
     "Jonathan Glazer"
    ],
    "offers": {
-    "link": null,
+    "link": "https://www.themoviedb.org/movie/11826-sexy-beast/watch?locale=NL",
     "flatrate": [],
     "free": [],
     "ads": [],
-    "rent": [],
-    "buy": []
+    "rent": [
+     71
+    ],
+    "buy": [
+     71
+    ]
    },
    "ir": 7.3,
-   "iv": 77955
+   "iv": 77967
   },
   {
    "imdb": "tt0375063",
@@ -2591,18 +2613,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
     ]
    },
    "ir": 7.5,
-   "iv": 219968
+   "iv": 219988
   },
   {
    "imdb": "tt0181875",
@@ -2646,7 +2670,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319969
+   "iv": 319993
   },
   {
    "imdb": "tt0112697",
@@ -2689,7 +2713,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285186
+   "iv": 285225
   },
   {
    "imdb": "tt0044741",
@@ -2723,7 +2747,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105130
+   "iv": 105150
   },
   {
    "imdb": "tt0042876",
@@ -2759,7 +2783,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200223
+   "iv": 200243
   },
   {
    "imdb": "tt0300140",
@@ -2794,7 +2818,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57179
+   "iv": 57186
   },
   {
    "imdb": "tt0047478",
@@ -2839,7 +2863,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408779
+   "iv": 408821
   },
   {
    "imdb": "tt1772925",
@@ -2871,7 +2895,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 40296
+   "iv": 40300
   },
   {
    "imdb": "tt0120669",
@@ -2905,7 +2929,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323456
+   "iv": 323478
   },
   {
    "imdb": "tt29567915",
@@ -2952,7 +2976,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127879
+   "iv": 127942
   },
   {
    "imdb": "tt4484722",
@@ -3019,7 +3043,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323904
+   "iv": 323950
   },
   {
    "imdb": "tt27817389",
@@ -3066,7 +3090,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19096
+   "iv": 19112
   },
   {
    "imdb": "tt29768334",
@@ -3100,7 +3124,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120944
+   "iv": 120984
   },
   {
    "imdb": "tt27351074",
@@ -3175,7 +3199,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494807
+   "iv": 494858
   },
   {
    "imdb": "tt14905854",
@@ -3219,7 +3243,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 145173
+   "iv": 145244
   },
   {
    "imdb": "tt0091251",
@@ -3254,7 +3278,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 129002
+   "iv": 129035
   },
   {
    "imdb": "tt0095327",
@@ -3273,7 +3297,7 @@
     "Drama",
     "Oorlog"
    ],
-   "vote": 8.4,
+   "vote": 8.5,
    "poster": "/288PlM8vHpzYF35fLtO8rcJuDQ4.jpg",
    "overview": "Seita en Setsuko zijn broer en zus tijdens de Tweede Wereldoorlog in Japan. Nadat hun vader is gestorven tijdens een overzees gevecht en hun moeder is gedood door een luchtaanval, moeten ze naar andere familieleden toe om gesteund te worden. Als die steun op een gegeven moment ook bij hen weggenomen wordt zijn ze alleen nog afhankelijk van elkaar om te zorgen voor onderdak en eten.",
    "directors": [
@@ -3290,7 +3314,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403599
+   "iv": 403668
   },
   {
    "imdb": "tt34966650",
@@ -3333,7 +3357,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3666
+   "iv": 3667
   },
   {
    "imdb": "tt0118694",
@@ -3380,7 +3404,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193766
+   "iv": 193790
   },
   {
    "imdb": "tt31937069",
@@ -3412,7 +3436,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 289
+   "iv": 290
   },
   {
    "imdb": "tt32298285",
@@ -3459,7 +3483,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40376
+   "iv": 40390
   },
   {
    "imdb": "tt32525017",
@@ -3505,7 +3529,7 @@
     "472": "2026-12-15T10:02:00.553Z"
    },
    "ir": 7.1,
-   "iv": 661
+   "iv": 667
   },
   {
    "imdb": "tt33412851",
@@ -3545,7 +3569,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 275
+   "iv": 276
   },
   {
    "imdb": "tt15109082",
@@ -3597,7 +3621,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 7.7,
-   "iv": 30572
+   "iv": 30580
   },
   {
    "imdb": "tt27549797",
@@ -3686,7 +3710,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7346
+   "iv": 7452
   },
   {
    "imdb": "tt4995790",
@@ -3717,16 +3741,18 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      10
     ],
     "buy": [
+     71,
      2,
      10
     ]
    },
    "ir": 7.1,
-   "iv": 84127
+   "iv": 84138
   },
   {
    "imdb": "tt26931594",
@@ -3761,7 +3787,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 4007
+   "iv": 4013
   },
   {
    "imdb": "tt42605728",
@@ -3793,7 +3819,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 1103
+   "iv": 1108
   },
   {
    "imdb": "tt35328184",
@@ -3826,7 +3852,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3461
+   "iv": 3466
   },
   {
    "imdb": "tt26933824",
@@ -3861,7 +3887,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 89980
+   "iv": 90002
   },
   {
    "imdb": "tt34966678",
@@ -3925,8 +3951,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 8,
-   "iv": 12164
+   "ir": 7.9,
+   "iv": 21144
   },
   {
    "imdb": "tt4136056",
@@ -3958,7 +3984,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 6793
+   "iv": 6795
   },
   {
    "imdb": "tt28479262",
@@ -3989,16 +4015,17 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      10
     ],
     "buy": [
-     2,
-     10
+     71,
+     2
     ]
    },
    "ir": 7.6,
-   "iv": 31473
+   "iv": 31479
   },
   {
    "imdb": "tt32499466",
@@ -4028,20 +4055,21 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      35,
-     10,
      697
     ]
    },
    "ir": 6.8,
-   "iv": 8576
+   "iv": 8599
   },
   {
    "imdb": "tt37510326",
@@ -4086,7 +4114,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 19152
+   "iv": 19285
   },
   {
    "imdb": "tt34385689",
@@ -4119,8 +4147,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7,
-   "iv": 6637
+   "ir": 6.9,
+   "iv": 7520
   },
   {
    "imdb": "tt35410859",
@@ -4152,7 +4180,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 14877
+   "iv": 15090
   },
   {
    "imdb": "tt19850008",
@@ -4260,7 +4288,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43643
+   "iv": 43649
   },
   {
    "imdb": "tt38063160",
@@ -4295,7 +4323,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 703
+   "iv": 707
   },
   {
    "imdb": "tt36834996",
@@ -4327,7 +4355,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3270
+   "iv": 3349
   },
   {
    "imdb": "tt34206385",
@@ -4361,7 +4389,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 59807
+   "iv": 60126
   },
   {
    "imdb": "tt38058097",
@@ -4394,7 +4422,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7782
+   "iv": 7918
   },
   {
    "imdb": "tt36482679",
@@ -4427,8 +4455,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.2,
-   "iv": 4698
+   "ir": 7.1,
+   "iv": 5733
   },
   {
    "imdb": "tt28553375",
@@ -4475,7 +4503,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6171
+   "iv": 6189
   },
   {
    "imdb": "tt35856133",
@@ -4515,7 +4543,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3841
+   "iv": 3862
   },
   {
    "imdb": "tt38504111",
@@ -4550,7 +4578,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 11985
+   "iv": 12030
   },
   {
    "imdb": "tt45368240",
@@ -4583,7 +4611,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 92765
+   "iv": 93766
   },
   {
    "imdb": "tt9113406",
@@ -4618,7 +4646,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13552
+   "iv": 13554
   },
   {
    "imdb": "tt34718200",
@@ -4652,7 +4680,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1748
+   "iv": 1828
   },
   {
    "imdb": "tt32916628",
@@ -4727,7 +4755,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53311
+   "iv": 53330
   },
   {
    "t": "tv",
@@ -4763,7 +4791,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50142
+   "iv": 50150
   },
   {
    "t": "tv",
@@ -4795,39 +4823,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38492
-  },
-  {
-   "t": "movie",
-   "id": 49010,
-   "title": "Hobo with a Shotgun",
-   "orig": "Hobo with a Shotgun",
-   "year": 2011,
-   "poster": "/xxMaO7VoN2BnZit79PedVHnTjcO.jpg",
-   "vote": 5.9,
-   "overview": "Een dakloze burgerwacht (Rutger Hauer) trekt naar een nieuwe stad en vindt zichzelf opgesloten in de stedelijke chaos. Het is een stad waar de criminaliteit regeert en de misdaadbazen het voor het zeggen hebben. Bij het zien van dit stadslandschap gevuld met gewapende overvallers, corrupte agenten, misbruikte prostituees en zelfs een pedofiele kerstman besluit de dakloze gerechtigheid te brengen i",
-   "score": 3.98,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    },
-    {
-     "title": "Irreversible",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt1640459",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.1,
-   "iv": 51110
+   "iv": 38497
   },
   {
    "t": "tv",
@@ -4861,7 +4857,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29854
+   "iv": 29860
   },
   {
    "t": "tv",
@@ -4895,7 +4891,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61379
+   "iv": 61400
   },
   {
    "t": "tv",
@@ -4927,7 +4923,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 8156
+   "iv": 8159
   },
   {
    "t": "tv",
@@ -4961,7 +4957,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57188
+   "iv": 57224
   },
   {
    "t": "movie",
@@ -4986,12 +4982,14 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10,
      697
     ],
     "buy": [
+     71,
      2,
      35,
      10,
@@ -4999,7 +4997,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439280
+   "iv": 439317
   },
   {
    "t": "tv",
@@ -5034,6 +5032,70 @@
    }
   },
   {
+   "t": "movie",
+   "id": 49010,
+   "title": "Hobo with a Shotgun",
+   "orig": "Hobo with a Shotgun",
+   "year": 2011,
+   "poster": "/xxMaO7VoN2BnZit79PedVHnTjcO.jpg",
+   "vote": 5.9,
+   "overview": "Een dakloze burgerwacht (Rutger Hauer) trekt naar een nieuwe stad en vindt zichzelf opgesloten in de stedelijke chaos. Het is een stad waar de criminaliteit regeert en de misdaadbazen het voor het zeggen hebben. Bij het zien van dit stadslandschap gevuld met gewapende overvallers, corrupte agenten, misbruikte prostituees en zelfs een pedofiele kerstman besluit de dakloze gerechtigheid te brengen i",
+   "score": 3.32,
+   "why": [
+    {
+     "title": "Sin City",
+     "rating": 9
+    },
+    {
+     "title": "Irreversible",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt1640459",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.1,
+   "iv": 51112
+  },
+  {
+   "t": "movie",
+   "id": 253849,
+   "title": "John Doe: Vigilante",
+   "orig": "John Doe: Vigilante",
+   "year": 2014,
+   "poster": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+   "vote": 6.4,
+   "overview": "Het hele rechtssysteem ligt op zijn gat. Daders hebben meer rechten dan hun slachtoffers en recidivisten komen overal mee weg. Alles lijkt volledig uit de hand te lopen, en dus is het tijd voor verandering. Eén man besluit op te staan, en deze wereld te transformeren in iets beters. Hij pleit voor een hechte gemeenschap waarbij we elkaar beschermen tegen het agressieve geweld. Hoe hij dit alles de",
+   "score": 3.31,
+   "why": [
+    {
+     "title": "Sin City",
+     "rating": 9
+    },
+    {
+     "title": "Pulp Fiction",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt1418754",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.5,
+   "iv": 8916
+  },
+  {
    "t": "tv",
    "id": 107365,
    "title": "Bel-Air",
@@ -5063,7 +5125,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15628
+   "iv": 15631
   },
   {
    "t": "movie",
@@ -5127,7 +5189,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36326
+   "iv": 36335
   },
   {
    "t": "movie",
@@ -5160,7 +5222,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50985
+   "iv": 50994
   },
   {
    "t": "tv",
@@ -5194,7 +5256,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 23028
+   "iv": 23032
   },
   {
    "t": "movie",
@@ -5234,7 +5296,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 41747
+   "iv": 41751
   },
   {
    "t": "tv",
@@ -5268,7 +5330,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 10133
+   "iv": 10134
   },
   {
    "t": "movie",
@@ -5305,7 +5367,7 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14572
+   "iv": 14573
   },
   {
    "t": "movie",
@@ -5330,18 +5392,20 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
      2,
      35,
      10
     ],
     "buy": [
+     71,
      2,
      35,
      10
     ]
    },
    "ir": 5.9,
-   "iv": 23631
+   "iv": 23639
   },
   {
    "t": "tv",
@@ -5372,7 +5436,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342229
+   "iv": 342265
   },
   {
    "t": "tv",
@@ -5402,7 +5466,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134956
+   "iv": 134966
   },
   {
    "t": "tv",
@@ -5432,41 +5496,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35784
-  },
-  {
-   "t": "tv",
-   "id": 105288,
-   "title": "Down to Earth with Zac Efron",
-   "orig": "Down to Earth with Zac Efron",
-   "year": 2020,
-   "poster": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
-   "vote": 7.7,
-   "overview": "In deze reisserie trekt acteur Zac Efron met wellnessexpert Darin Olien de wereld rond, op zoek naar gezonde, duurzame manieren van leven.",
-   "score": 2.66,
-   "why": [
-    {
-     "title": "Once Upon a Time in Iraq",
-     "rating": 9
-    },
-    {
-     "title": "The American Experiment",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt12585152",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/105288-down-to-earth-with-zac-efron/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8,
-   "iv": 8538
+   "iv": 35790
   },
   {
    "t": "tv",
@@ -5498,7 +5528,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 9086
+   "iv": 9089
   },
   {
    "t": "tv",
@@ -5532,41 +5562,41 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55503
+   "iv": 55514
   },
   {
    "t": "tv",
-   "id": 114695,
-   "title": "Marvel Studios: Legends",
-   "orig": "Marvel Studios Legends",
-   "year": 2021,
-   "poster": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
-   "vote": 7.4,
-   "overview": "Bezoek de epische helden, schurken en momenten uit de hele MCU opnieuw ter voorbereiding op de verhalen die nog moeten komen. Elk dynamisch segment wordt rechtstreeks toegevoegd aan de komende serie en vormt het toneel voor toekomstige evenementen. Deze serie verweeft de vele draden die samen het ongeëvenaarde Marvel Cinematic Universe vormen.",
-   "score": 2.6,
+   "id": 105288,
+   "title": "Down to Earth with Zac Efron",
+   "orig": "Down to Earth with Zac Efron",
+   "year": 2020,
+   "poster": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+   "vote": 7.7,
+   "overview": "In deze reisserie trekt acteur Zac Efron met wellnessexpert Darin Olien de wereld rond, op zoek naar gezonde, duurzame manieren van leven.",
+   "score": 2.59,
    "why": [
-    {
-     "title": "The American Experiment",
-     "rating": 0
-    },
     {
      "title": "Once Upon a Time in Iraq",
      "rating": 9
+    },
+    {
+     "title": "The American Experiment",
+     "rating": 0
     }
    ],
-   "imdb": "tt13650480",
+   "imdb": "tt12585152",
    "offers": {
-    "link": "https://www.themoviedb.org/tv/114695-marvel-studios-legends/watch?locale=NL",
+    "link": "https://www.themoviedb.org/tv/105288-down-to-earth-with-zac-efron/watch?locale=NL",
     "flatrate": [
-     337
+     8
     ],
     "free": [],
     "ads": [],
     "rent": [],
     "buy": []
    },
-   "ir": 6.5,
-   "iv": 5707
+   "ir": 8,
+   "iv": 8541
   },
   {
    "t": "movie",
@@ -5604,7 +5634,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 168074
+   "iv": 168115
   },
   {
    "t": "movie",
@@ -5638,7 +5668,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55284
+   "iv": 55288
   },
   {
    "t": "movie",
@@ -5666,7 +5696,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9321
+   "iv": 9322
   },
   {
    "t": "movie",
@@ -5704,7 +5734,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464338
+   "iv": 464392
   },
   {
    "t": "movie",
@@ -5742,7 +5772,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18033
+   "iv": 18034
   },
   {
    "t": "movie",
@@ -5771,6 +5801,40 @@
    },
    "ir": 7,
    "iv": 8691
+  },
+  {
+   "t": "tv",
+   "id": 114695,
+   "title": "Marvel Studios: Legends",
+   "orig": "Marvel Studios Legends",
+   "year": 2021,
+   "poster": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+   "vote": 7.4,
+   "overview": "Bezoek de epische helden, schurken en momenten uit de hele MCU opnieuw ter voorbereiding op de verhalen die nog moeten komen. Elk dynamisch segment wordt rechtstreeks toegevoegd aan de komende serie en vormt het toneel voor toekomstige evenementen. Deze serie verweeft de vele draden die samen het ongeëvenaarde Marvel Cinematic Universe vormen.",
+   "score": 2.51,
+   "why": [
+    {
+     "title": "The American Experiment",
+     "rating": 0
+    },
+    {
+     "title": "Once Upon a Time in Iraq",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt13650480",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/114695-marvel-studios-legends/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.5,
+   "iv": 5706
   },
   {
    "t": "movie",
@@ -5808,35 +5872,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 192494
-  },
-  {
-   "t": "movie",
-   "id": 11532,
-   "title": "The Emerald Forest",
-   "orig": "The Emerald Forest",
-   "year": 1985,
-   "poster": "/yljdXaSK18SAg7rSzdwwutF2Lk2.jpg",
-   "vote": 6.6,
-   "overview": "De Amerikaanse ingenieur Bill Markham verhuist met zijn gezin naar de rand van het Amazonewoud in Brazilië, waar hij meewerkt aan de bouw van een gigantische waterdam. Tijdens deze werken wordt zijn vijfjarig zoontje Tommy ontvoerd door een volksstam uit het regenwoud. De komende tien jaar spendeert Bill elk vrij moment aan de zoektocht naar zijn zoon en hij spaart hier kosten noch moeite voor. Zi",
-   "score": 2.49,
-   "why": [
-    {
-     "title": "I'm Still Here",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt0089087",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.9,
-   "iv": 12380
+   "iv": 192499
   },
   {
    "t": "movie",
@@ -5876,7 +5912,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99365
+   "iv": 99383
   },
   {
    "t": "movie",
@@ -5916,7 +5952,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 14225
+   "iv": 14227
   },
   {
    "t": "tv",
@@ -5948,7 +5984,38 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69092
+   "iv": 69100
+  },
+  {
+   "t": "movie",
+   "id": 666,
+   "title": "Central Station",
+   "orig": "Central do Brasil",
+   "year": 1998,
+   "poster": "/zJvp7XjQ2LhPbDVYhFXyucs40vR.jpg",
+   "vote": 8.1,
+   "overview": "In de buurt van het centraal station van Rio de Janeiro, verdient Dora, een voormalige lerares van bijna zestig, haar boterham met het schrijven van brieven voor analfabete migranten. Tot haar arme klanten behoren Ana en haar jonge zoon.",
+   "score": 2.41,
+   "why": [
+    {
+     "title": "I'm Still Here",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt0140888",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/666-central-do-brasil/watch?locale=NL",
+    "flatrate": [
+     639,
+     1986
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8,
+   "iv": 52250
   },
   {
    "t": "tv",
@@ -5978,7 +6045,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80386
+   "iv": 80411
   },
   {
    "t": "movie",
@@ -6006,7 +6073,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22691
+   "iv": 22693
   },
   {
    "t": "tv",
@@ -6037,7 +6104,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58144
+   "iv": 58147
   },
   {
    "t": "tv",
@@ -6067,7 +6134,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102682
+   "iv": 102714
   },
   {
    "t": "movie",
@@ -6105,7 +6172,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175245
+   "iv": 175270
   },
   {
    "t": "movie",
@@ -6133,7 +6200,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28165
+   "iv": 28166
   },
   {
    "t": "tv",
@@ -6163,7 +6230,35 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42735
+   "iv": 42740
+  },
+  {
+   "t": "movie",
+   "id": 899294,
+   "title": "Frank and Penelope",
+   "orig": "Frank and Penelope",
+   "year": 2022,
+   "poster": "/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
+   "vote": 7.3,
+   "overview": "Frank loopt op zijn laatste benen als hij een vervallen stripclub binnenstrompelt. Daar ontmoet hij zijn redder en zielsverwante Penelope, een paaldanseres. Ze vallen voor elkaar, besluiten hun gebroken leven achter zich te laten en trekken naar het westen met geen andere bestemming in gedachten dan elkaar. Tijdens hun reis komen ze oog in oog te staan met een verleidelijke, charismatische sektele",
+   "score": 2.31,
+   "why": [
+    {
+     "title": "Sin City",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt4459134",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 5.4,
+   "iv": 1360
   },
   {
    "t": "movie",
@@ -6195,7 +6290,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 6605
+   "iv": 6606
   },
   {
    "t": "tv",
@@ -6230,7 +6325,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 27247
+   "iv": 27275
   },
   {
    "t": "movie",
@@ -6258,7 +6353,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15279
+   "iv": 15283
   },
   {
    "t": "movie",
@@ -6298,49 +6393,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16767
-  },
-  {
-   "t": "movie",
-   "id": 879444,
-   "title": "Accident Man: Hitman's Holiday",
-   "orig": "Accident Man: Hitman's Holiday",
-   "year": 2022,
-   "poster": "/8XF5EIDUOZv1p9orukdyERvv2Qn.jpg",
-   "vote": 6.8,
-   "overview": "Mike Fallon, de huurmoordenaar die zijn opdrachten met succes op een ongeluk laat lijken, is terug. Deze keer moet hij het tegen de beste huurmoordenaars ter wereld opnemen om de ondankbare zoon van een maffiabaas te beschermen. Daarnaast moet Mike het leven van zijn enige vriend zien te redden en de relatie met zijn maniakale vaderfiguur nieuw leven inblazen.",
-   "score": 2.18,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    },
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt9669176",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/879444-accident-man-hitman-s-holiday/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     35,
-     10,
-     697
-    ],
-    "buy": [
-     2,
-     35,
-     10,
-     697
-    ]
-   },
-   "ir": 5.9,
-   "iv": 7130
+   "iv": 16778
   },
   {
    "t": "tv",
@@ -6368,7 +6421,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 38821
+   "iv": 38828
   },
   {
    "t": "movie",
@@ -6404,7 +6457,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70277
+   "iv": 70288
   },
   {
    "t": "tv",
@@ -6435,41 +6488,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172552
-  },
-  {
-   "t": "movie",
-   "id": 31867,
-   "title": "Repo Men",
-   "orig": "Repo Men",
-   "year": 2010,
-   "poster": "/1ZA5kEKuA6HgbyzZXXlyU4piNI.jpg",
-   "vote": 6.3,
-   "overview": "In de toekomst is het mogelijk om kunstmatige organen in te laten zetten. Remy heeft een nieuw hart maar kan de schuld daarvoor niet afbetalen. Hij slaat op de vlucht omdat er twee meedogenloze oorlogsveteranen op hem afgestuurd zijn.",
-   "score": 2.17,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt1053424",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/31867-repo-men/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 6.3,
-   "iv": 115270
+   "iv": 172567
   },
   {
    "t": "movie",
@@ -6510,7 +6529,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132946
+   "iv": 132950
   },
   {
    "t": "movie",
@@ -6576,7 +6595,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 18099
+   "iv": 18100
   },
   {
    "t": "movie",
@@ -6604,7 +6623,7 @@
     "buy": []
    },
    "ir": 6,
-   "iv": 7561
+   "iv": 7562
   },
   {
    "t": "movie",
@@ -6666,7 +6685,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68940
+   "iv": 68957
   },
   {
    "t": "movie",
@@ -6701,10 +6720,18 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22831
+   "iv": 22835
   }
  ],
  "events": [
+  {
+   "at": "2026-12-18T12:37:41.404Z",
+   "imdb": "tt0093779",
+   "k": "out",
+   "p": [
+    337
+   ]
+  },
   {
    "at": "2026-12-16T05:54:45.756Z",
    "imdb": "tt1832382",
