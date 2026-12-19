@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T05:03:38.653Z",
+ "generatedAt": "2026-12-19T11:57:29.841Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -469,7 +469,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039691
+   "iv": 1039735
   },
   {
    "imdb": "tt1191111",
@@ -502,7 +502,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96375
+   "iv": 96379
   },
   {
    "imdb": "tt11214590",
@@ -554,7 +554,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178671
+   "iv": 178678
   },
   {
    "imdb": "tt2948372",
@@ -597,7 +597,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462904
+   "iv": 462923
   },
   {
    "imdb": "tt0066206",
@@ -643,7 +643,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114854
+   "iv": 114855
   },
   {
    "imdb": "tt1832382",
@@ -690,7 +690,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 282332
+   "iv": 282342
   },
   {
    "imdb": "tt14208870",
@@ -737,7 +737,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138556
+   "iv": 138567
   },
   {
    "imdb": "tt5461944",
@@ -780,7 +780,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81273
+   "iv": 81276
   },
   {
    "imdb": "tt9620292",
@@ -824,7 +824,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262786
+   "iv": 262793
   },
   {
    "imdb": "tt13845660",
@@ -911,7 +911,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241662
+   "iv": 241684
   },
   {
    "imdb": "tt7160372",
@@ -964,7 +964,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195552
+   "iv": 195563
   },
   {
    "imdb": "tt3612616",
@@ -1008,7 +1008,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66585
+   "iv": 66584
   },
   {
    "imdb": "tt0208629",
@@ -1074,7 +1074,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180838
+   "iv": 180860
   },
   {
    "imdb": "tt10370644",
@@ -1132,8 +1132,8 @@
     "Mysterie"
    ],
    "vote": 8.1,
-   "poster": "/i5GsLIII66LubmOai65cWiB4kZq.jpg",
-   "overview": "Na de dood van hun moeder ontdekken Simon en Jeanne dat ze nog een broer hebben en dat hun vader nog in leven is.",
+   "poster": "/pRqQnT0JzzujV1mfuNmzlVi0JXy.jpg",
+   "overview": "De tweeling Jeanne en Simon Marwan is verbijsterd wanneer zij bij de notaris twee brieven ontvangen van hun overleden moeder Nawal. Eén brief is gericht aan hun vader, van wie ze dachten dat hij overleden was en één is voor hun broer, van wiens bestaan ze niets afwisten. Ze vertrekken naar het Midden-Oosten om meer te weten te komen over hun familiegeschiedenis. Hier ontdekken ze het tragische lot van hun moeder, dat zowel getekend was door oorlog en haat, als door de moed van een uitzonderlijke vrouw.",
    "directors": [
     "Denis Villeneuve"
    ],
@@ -1161,7 +1161,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 265281
+   "iv": 265342
   },
   {
    "imdb": "tt20561198",
@@ -1212,7 +1212,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44201
+   "iv": 44207
   },
   {
    "imdb": "tt24082438",
@@ -1249,7 +1249,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66332
+   "iv": 66334
   },
   {
    "imdb": "tt1305619",
@@ -1400,7 +1400,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77612
+   "iv": 77616
   },
   {
    "imdb": "tt22022452",
@@ -1449,7 +1449,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 265160
+   "iv": 265168
   },
   {
    "imdb": "tt31392609",
@@ -1492,7 +1492,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24135
+   "iv": 24138
   },
   {
    "imdb": "tt11563598",
@@ -1537,7 +1537,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124965
+   "iv": 124979
   },
   {
    "imdb": "tt13097932",
@@ -1583,7 +1583,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42466
+   "iv": 42469
   },
   {
    "imdb": "tt15783698",
@@ -1617,7 +1617,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 7059
+   "iv": 7061
   },
   {
    "imdb": "tt21198156",
@@ -1651,7 +1651,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 4806
+   "iv": 4807
   },
   {
    "imdb": "tt5040012",
@@ -1696,7 +1696,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 286087
+   "iv": 286135
   },
   {
    "imdb": "tt26743414",
@@ -1789,7 +1789,7 @@
     ]
    },
    "ir": 7,
-   "iv": 333
+   "iv": 334
   },
   {
    "imdb": "tt32149731",
@@ -1865,7 +1865,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480361
+   "iv": 480371
   },
   {
    "imdb": "tt23782584",
@@ -1901,7 +1901,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21523
+   "iv": 21524
   },
   {
    "imdb": "tt6787076",
@@ -1943,7 +1943,7 @@
     ]
    },
    "ir": 7,
-   "iv": 1908
+   "iv": 1909
   },
   {
    "imdb": "tt0092005",
@@ -1982,7 +1982,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 500030
+   "iv": 500044
   },
   {
    "imdb": "tt11790780",
@@ -2028,7 +2028,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17762
+   "iv": 17763
   },
   {
    "imdb": "tt14452174",
@@ -2136,7 +2136,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77435
+   "iv": 77436
   },
   {
    "imdb": "tt26629652",
@@ -2179,7 +2179,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 5482
+   "iv": 5484
   },
   {
    "imdb": "tt31193180",
@@ -2224,7 +2224,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 550255
+   "iv": 550351
   },
   {
    "imdb": "tt36704220",
@@ -2292,7 +2292,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8575
+   "iv": 8614
   },
   {
    "imdb": "tt0083987",
@@ -2335,7 +2335,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247948
+   "iv": 247949
   },
   {
    "imdb": "tt0072684",
@@ -2378,7 +2378,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211331
+   "iv": 211339
   },
   {
    "imdb": "tt28613536",
@@ -2425,7 +2425,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 9003
+   "iv": 9006
   },
   {
    "imdb": "tt31688586",
@@ -2467,7 +2467,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 13005
+   "iv": 13014
   },
   {
    "imdb": "tt27847051",
@@ -2513,7 +2513,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66641
+   "iv": 66659
   },
   {
    "imdb": "tt0113540",
@@ -2546,7 +2546,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93342
+   "iv": 93345
   },
   {
    "imdb": "tt0074084",
@@ -2579,7 +2579,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28263
+   "iv": 28265
   },
   {
    "imdb": "tt0203119",
@@ -2617,7 +2617,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 77967
+   "iv": 77969
   },
   {
    "imdb": "tt0375063",
@@ -2663,7 +2663,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 219988
+   "iv": 219991
   },
   {
    "imdb": "tt0181875",
@@ -2707,7 +2707,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 319993
+   "iv": 320000
   },
   {
    "imdb": "tt0112697",
@@ -2752,7 +2752,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285225
+   "iv": 285231
   },
   {
    "imdb": "tt0044741",
@@ -2786,7 +2786,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105150
+   "iv": 105157
   },
   {
    "imdb": "tt0042876",
@@ -2806,7 +2806,7 @@
     "Mysterie"
    ],
    "vote": 8,
-   "poster": "/cEg6qpVbKA8cZQE2SDsCjSVqbze.jpg",
+   "poster": "/gpYADlpkoFTChBLjIrZU7hxDKz1.jpg",
    "overview": "In Kurosawa's Rashômon worden vier deels tegenstrijdige versies van de gewelddadige dood van een samoerai verteld door getuigen, onder wie de geest van het slachtoffer.",
    "directors": [
     "Akira Kurosawa"
@@ -2822,7 +2822,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200243
+   "iv": 200244
   },
   {
    "imdb": "tt0300140",
@@ -2857,7 +2857,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57186
+   "iv": 57191
   },
   {
    "imdb": "tt0047478",
@@ -2904,7 +2904,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408821
+   "iv": 408830
   },
   {
    "imdb": "tt1772925",
@@ -2940,7 +2940,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 40300
+   "iv": 40302
   },
   {
    "imdb": "tt0120669",
@@ -2974,7 +2974,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323478
+   "iv": 323480
   },
   {
    "imdb": "tt29567915",
@@ -3021,7 +3021,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 127942
+   "iv": 127984
   },
   {
    "imdb": "tt4484722",
@@ -3088,7 +3088,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323950
+   "iv": 323957
   },
   {
    "imdb": "tt27817389",
@@ -3137,7 +3137,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19112
+   "iv": 19121
   },
   {
    "imdb": "tt29768334",
@@ -3171,7 +3171,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 120984
+   "iv": 121004
   },
   {
    "imdb": "tt27351074",
@@ -3249,7 +3249,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494858
+   "iv": 494875
   },
   {
    "imdb": "tt14905854",
@@ -3295,7 +3295,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 145244
+   "iv": 145283
   },
   {
    "imdb": "tt0091251",
@@ -3330,7 +3330,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 129035
+   "iv": 129042
   },
   {
    "imdb": "tt0095327",
@@ -3366,7 +3366,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403668
+   "iv": 403693
   },
   {
    "imdb": "tt34966650",
@@ -3410,7 +3410,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 3667
+   "iv": 3668
   },
   {
    "imdb": "tt0118694",
@@ -3459,7 +3459,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193790
+   "iv": 193804
   },
   {
    "imdb": "tt31937069",
@@ -3538,7 +3538,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40390
+   "iv": 40401
   },
   {
    "imdb": "tt32525017",
@@ -3583,8 +3583,8 @@
    "since": {
     "472": "2026-12-15T10:02:00.553Z"
    },
-   "ir": 7.1,
-   "iv": 667
+   "ir": 7,
+   "iv": 674
   },
   {
    "imdb": "tt33412851",
@@ -3680,7 +3680,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 7.7,
-   "iv": 30580
+   "iv": 30587
   },
   {
    "imdb": "tt27549797",
@@ -3769,7 +3769,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7452
+   "iv": 7477
   },
   {
    "imdb": "tt4995790",
@@ -3811,7 +3811,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84138
+   "iv": 84140
   },
   {
    "imdb": "tt26931594",
@@ -3846,7 +3846,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 4013
+   "iv": 4014
   },
   {
    "imdb": "tt42605728",
@@ -3911,7 +3911,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 3466
+   "iv": 3467
   },
   {
    "imdb": "tt26933824",
@@ -3946,7 +3946,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 90002
+   "iv": 90024
   },
   {
    "imdb": "tt34966678",
@@ -3996,8 +3996,8 @@
     "Sciencefiction",
     "Avontuur"
    ],
-   "vote": 0,
-   "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "vote": 7.3,
+   "poster": "/grg52RywkcHKmxx2a8N1xWvnNyL.jpg",
    "overview": "Bijna twee decennia nadat hij de macht over het Imperium greep, is Paul Atreides inmiddels een meedogenloze Keizer. Hij moet de gevolgen van zijn heerschappij onder ogen zien wanneer oude bondgenoten terugkeren, angstaanjagende nieuwe dreigingen opdoemen en verraad in elke schaduw loert. Achtervolgd door visioenen van de ondergang van het Imperium en de terugkeer van zijn lang verloren liefde, raakt Paul verstrikt in een allesomvattende samenzwering, met Chani in het hart van het zich ontvouwende mysterie. Terwijl vijanden naderen, moet Paul de ware prijs van macht onder ogen zien en het lot van degenen die hij het meest liefheeft.",
    "directors": [
     "Denis Villeneuve"
@@ -4011,7 +4011,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 21144
+   "iv": 26944
   },
   {
    "imdb": "tt4136056",
@@ -4080,11 +4080,12 @@
     ],
     "buy": [
      71,
-     2
+     2,
+     10
     ]
    },
    "ir": 7.6,
-   "iv": 31479
+   "iv": 31480
   },
   {
    "imdb": "tt32499466",
@@ -4128,7 +4129,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8599
+   "iv": 8612
   },
   {
    "imdb": "tt37510326",
@@ -4173,7 +4174,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 19285
+   "iv": 19353
   },
   {
    "imdb": "tt34385689",
@@ -4207,7 +4208,7 @@
     "buy": []
    },
    "ir": 6.9,
-   "iv": 7520
+   "iv": 7902
   },
   {
    "imdb": "tt35410859",
@@ -4238,8 +4239,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.5,
-   "iv": 15090
+   "ir": 7.4,
+   "iv": 15200
   },
   {
    "imdb": "tt19850008",
@@ -4293,8 +4294,8 @@
    "poster": "/prfxsyG4SnlnqqulavCJ4RksFUA.jpg",
    "overview": "Een documentaire achter de schermen over de Clinton for President-campagne, waarin de avonturen van spin doctors James Carville en George Stephanopoulos centraal staan.",
    "directors": [
-    "Chris Hegedus",
-    "D. A. Pennebaker"
+    "D. A. Pennebaker",
+    "Chris Hegedus"
    ],
    "offers": {
     "link": null,
@@ -4347,7 +4348,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 43649
+   "iv": 43651
   },
   {
    "imdb": "tt38063160",
@@ -4377,9 +4378,14 @@
     "free": [],
     "ads": [],
     "rent": [
+     71,
+     2,
      451
     ],
-    "buy": []
+    "buy": [
+     71,
+     2
+    ]
    },
    "ir": 7.8,
    "iv": 707
@@ -4414,7 +4420,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3349
+   "iv": 3369
   },
   {
    "imdb": "tt34206385",
@@ -4448,7 +4454,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 60126
+   "iv": 60256
   },
   {
    "imdb": "tt38058097",
@@ -4481,7 +4487,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7918
+   "iv": 7967
   },
   {
    "imdb": "tt36482679",
@@ -4515,7 +4521,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 5733
+   "iv": 6263
   },
   {
    "imdb": "tt28553375",
@@ -4562,7 +4568,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6189
+   "iv": 6201
   },
   {
    "imdb": "tt35856133",
@@ -4602,7 +4608,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3862
+   "iv": 3872
   },
   {
    "imdb": "tt38504111",
@@ -4637,7 +4643,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 12030
+   "iv": 12049
   },
   {
    "imdb": "tt45368240",
@@ -4670,7 +4676,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 93766
+   "iv": 94357
   },
   {
    "imdb": "tt9113406",
@@ -4705,7 +4711,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13554
+   "iv": 13556
   },
   {
    "imdb": "tt34718200",
@@ -4739,7 +4745,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 1828
+   "iv": 1851
   },
   {
    "imdb": "tt32916628",
@@ -4814,7 +4820,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53330
+   "iv": 53333
   },
   {
    "t": "tv",
@@ -4850,7 +4856,39 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50150
+   "iv": 50153
+  },
+  {
+   "t": "tv",
+   "id": 42154,
+   "title": "2e Wereld Oorlog In Kleur - HD",
+   "orig": "World War II in Colour",
+   "year": 2009,
+   "poster": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
+   "vote": 7.7,
+   "overview": "2e Wereld Oorlog In HD Kleur is een televisiedocumentaire met 13 afleveringen waarin de gebeurtenissen van de Tweede Wereldoorlog worden verteld door Robert Powell. De show beslaat het westfront, het oostfront en de Pacific War. Het gaat over syndicatie in Amerika op het militaire kanaal. Deze serie is in kleur en combineert zowel originele als gekleurde beelden.",
+   "score": 4.04,
+   "why": [
+    {
+     "title": "The Roosevelts: An Intimate History",
+     "rating": 9
+    },
+    {
+     "title": "Once Upon a Time in Iraq",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt2069688",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.7,
+   "iv": 8160
   },
   {
    "t": "tv",
@@ -4861,7 +4899,7 @@
    "poster": "/bWdwEYQQEsz9HuXy5m95z95BYQM.jpg",
    "vote": 8.3,
    "overview": "The World at War is een Britse televisiedocumentaire van 26 afleveringen waarin de gebeurtenissen uit de Tweede Wereldoorlog worden vastgelegd. Op het moment van voltooïng in 1973 was het de duurste serie ooit gemaakt en kostte £ 900.000. Het werd geproduceerd door Jeremy Isaacs, verteld door Laurence Olivier en bevat een score gecomponeerd door Carl Davis. Een boek, The World at War, werd geschre",
-   "score": 4.13,
+   "score": 3.93,
    "why": [
     {
      "title": "The Roosevelts: An Intimate History",
@@ -4882,7 +4920,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38497
+   "iv": 38498
   },
   {
    "t": "tv",
@@ -4916,7 +4954,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29860
+   "iv": 29865
   },
   {
    "t": "tv",
@@ -4950,39 +4988,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61400
-  },
-  {
-   "t": "tv",
-   "id": 42154,
-   "title": "2e Wereld Oorlog In Kleur - HD",
-   "orig": "World War II in Colour",
-   "year": 2009,
-   "poster": "/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
-   "vote": 7.7,
-   "overview": "2e Wereld Oorlog In HD Kleur is een televisiedocumentaire met 13 afleveringen waarin de gebeurtenissen van de Tweede Wereldoorlog worden verteld door Robert Powell. De show beslaat het westfront, het oostfront en de Pacific War. Het gaat over syndicatie in Amerika op het militaire kanaal. Deze serie is in kleur en combineert zowel originele als gekleurde beelden.",
-   "score": 3.77,
-   "why": [
-    {
-     "title": "The Roosevelts: An Intimate History",
-     "rating": 9
-    },
-    {
-     "title": "Once Upon a Time in Iraq",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt2069688",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8.7,
-   "iv": 8159
+   "iv": 61402
   },
   {
    "t": "tv",
@@ -5016,7 +5022,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 57224
+   "iv": 57241
   },
   {
    "t": "movie",
@@ -5056,39 +5062,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439317
-  },
-  {
-   "t": "tv",
-   "id": 225634,
-   "title": "Monsters: The Lyle and Erik Menendez Story",
-   "orig": "Monsters: The Lyle and Erik Menendez Story",
-   "year": 2024,
-   "poster": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
-   "vote": 7.6,
-   "overview": "Dit meeslepende, waargebeurde misdaadverhaal gaat in op het leven van de broers Menendez, die zijn veroordeeld voor de brute moord op hun ouders in Beverly Hills in 1989.",
-   "score": 3.33,
-   "why": [
-    {
-     "title": "The Bear",
-     "rating": 9
-    },
-    {
-     "title": "Ripley",
-     "rating": 9
-    }
-   ],
-   "imdb": null,
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/225634-monsters-the-lyle-and-erik-menendez-story/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   }
+   "iv": 439330
   },
   {
    "t": "movie",
@@ -5216,6 +5190,38 @@
   },
   {
    "t": "tv",
+   "id": 225634,
+   "title": "Monsters: The Lyle and Erik Menendez Story",
+   "orig": "Monsters: The Lyle and Erik Menendez Story",
+   "year": 2024,
+   "poster": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
+   "vote": 7.6,
+   "overview": "Dit meeslepende, waargebeurde misdaadverhaal gaat in op het leven van de broers Menendez, die zijn veroordeeld voor de brute moord op hun ouders in Beverly Hills in 1989.",
+   "score": 3.21,
+   "why": [
+    {
+     "title": "The Bear",
+     "rating": 9
+    },
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    }
+   ],
+   "imdb": null,
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/225634-monsters-the-lyle-and-erik-menendez-story/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   }
+  },
+  {
+   "t": "tv",
    "id": 128904,
    "title": "Dark Winds",
    "orig": "Dark Winds",
@@ -5248,7 +5254,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 36335
+   "iv": 36338
   },
   {
    "t": "movie",
@@ -5281,7 +5287,7 @@
     ]
    },
    "ir": 8,
-   "iv": 50994
+   "iv": 50998
   },
   {
    "t": "tv",
@@ -5355,7 +5361,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 41751
+   "iv": 41754
   },
   {
    "t": "tv",
@@ -5464,7 +5470,7 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23639
+   "iv": 23643
   },
   {
    "t": "tv",
@@ -5495,7 +5501,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342265
+   "iv": 342272
   },
   {
    "t": "tv",
@@ -5525,7 +5531,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134966
+   "iv": 134968
   },
   {
    "t": "tv",
@@ -5621,81 +5627,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55514
-  },
-  {
-   "t": "tv",
-   "id": 105288,
-   "title": "Down to Earth with Zac Efron",
-   "orig": "Down to Earth with Zac Efron",
-   "year": 2020,
-   "poster": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
-   "vote": 7.7,
-   "overview": "In deze reisserie trekt acteur Zac Efron met wellnessexpert Darin Olien de wereld rond, op zoek naar gezonde, duurzame manieren van leven.",
-   "score": 2.59,
-   "why": [
-    {
-     "title": "Once Upon a Time in Iraq",
-     "rating": 9
-    },
-    {
-     "title": "The American Experiment",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt12585152",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/105288-down-to-earth-with-zac-efron/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 8,
-   "iv": 8541
-  },
-  {
-   "t": "movie",
-   "id": 549509,
-   "title": "The Brutalist",
-   "orig": "The Brutalist",
-   "year": 2024,
-   "poster": "/c5CFjvz669Spt82xBpfH3YBdeoU.jpg",
-   "vote": 6.9,
-   "overview": "Een visionaire architect en zijn vrouw vluchten in 1947 uit het naoorlogse Europa en vestigen zich in Pennsylvania, waar een rijke en mysterieuze klant hun leven voor altijd verandert.",
-   "score": 2.54,
-   "why": [
-    {
-     "title": "Marty Supreme",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt8999762",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/549509-the-brutalist/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [
-     71,
-     10,
-     697
-    ],
-    "buy": [
-     71,
-     2,
-     35,
-     10,
-     697
-    ]
-   },
-   "ir": 7.2,
-   "iv": 168115
+   "iv": 55522
   },
   {
    "t": "movie",
@@ -5731,7 +5663,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55288
+   "iv": 55291
   },
   {
    "t": "movie",
@@ -5759,7 +5691,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9322
+   "iv": 9323
   },
   {
    "t": "movie",
@@ -5797,45 +5729,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464392
-  },
-  {
-   "t": "movie",
-   "id": 361931,
-   "title": "Ronaldo",
-   "orig": "Ronaldo",
-   "year": 2015,
-   "poster": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
-   "vote": 7,
-   "overview": "Voor de allereerste keer gaat de wereld mee achter gesloten deuren en krijgt zo op een levendige en openhartige manier toegang tot de man Cristiano Ronaldo, zoals hij echt is; voetballer, vader, familiemens en vriend. Aan de hand van diepgaande gesprekken, veel voetbalfragmenten en nooit eerder vertoonde archiefbeelden, biedt deze documentaire een inkijk op het sportieve en persoonlijke leven van ",
-   "score": 2.53,
-   "why": [
-    {
-     "title": "Valley Uprising",
-     "rating": 9
-    },
-    {
-     "title": "The War Room",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt5065822",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/361931-ronaldo/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 6.3,
-   "iv": 18034
+   "iv": 464405
   },
   {
    "t": "movie",
@@ -5864,78 +5758,6 @@
    },
    "ir": 7,
    "iv": 8691
-  },
-  {
-   "t": "tv",
-   "id": 114695,
-   "title": "Marvel Studios: Legends",
-   "orig": "Marvel Studios Legends",
-   "year": 2021,
-   "poster": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
-   "vote": 7.4,
-   "overview": "Bezoek de epische helden, schurken en momenten uit de hele MCU opnieuw ter voorbereiding op de verhalen die nog moeten komen. Elk dynamisch segment wordt rechtstreeks toegevoegd aan de komende serie en vormt het toneel voor toekomstige evenementen. Deze serie verweeft de vele draden die samen het ongeëvenaarde Marvel Cinematic Universe vormen.",
-   "score": 2.51,
-   "why": [
-    {
-     "title": "The American Experiment",
-     "rating": 0
-    },
-    {
-     "title": "Once Upon a Time in Iraq",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt13650480",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/114695-marvel-studios-legends/watch?locale=NL",
-    "flatrate": [
-     337
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.5,
-   "iv": 5706
-  },
-  {
-   "t": "movie",
-   "id": 1429,
-   "title": "25th Hour",
-   "orig": "25th Hour",
-   "year": 2002,
-   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
-   "vote": 7.3,
-   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
-   "score": 2.5,
-   "why": [
-    {
-     "title": "Marty Supreme",
-     "rating": 9
-    },
-    {
-     "title": "The Godfather Part II",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt0307901",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 7.6,
-   "iv": 192499
   },
   {
    "t": "movie",
@@ -5977,7 +5799,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99383
+   "iv": 99391
   },
   {
    "t": "movie",
@@ -6017,7 +5839,75 @@
     ]
    },
    "ir": 7.8,
-   "iv": 14227
+   "iv": 14228
+  },
+  {
+   "t": "tv",
+   "id": 105288,
+   "title": "Down to Earth with Zac Efron",
+   "orig": "Down to Earth with Zac Efron",
+   "year": 2020,
+   "poster": "/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
+   "vote": 7.7,
+   "overview": "In deze reisserie trekt acteur Zac Efron met wellnessexpert Darin Olien de wereld rond, op zoek naar gezonde, duurzame manieren van leven.",
+   "score": 2.45,
+   "why": [
+    {
+     "title": "Once Upon a Time in Iraq",
+     "rating": 9
+    },
+    {
+     "title": "The American Experiment",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt12585152",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/105288-down-to-earth-with-zac-efron/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8,
+   "iv": 8541
+  },
+  {
+   "t": "tv",
+   "id": 114695,
+   "title": "Marvel Studios: Legends",
+   "orig": "Marvel Studios Legends",
+   "year": 2021,
+   "poster": "/EpDuYIK81YtCUT3gH2JDpyj8Qk.jpg",
+   "vote": 7.4,
+   "overview": "Bezoek de epische helden, schurken en momenten uit de hele MCU opnieuw ter voorbereiding op de verhalen die nog moeten komen. Elk dynamisch segment wordt rechtstreeks toegevoegd aan de komende serie en vormt het toneel voor toekomstige evenementen. Deze serie verweeft de vele draden die samen het ongeëvenaarde Marvel Cinematic Universe vormen.",
+   "score": 2.44,
+   "why": [
+    {
+     "title": "The American Experiment",
+     "rating": 0
+    },
+    {
+     "title": "Once Upon a Time in Iraq",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt13650480",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/114695-marvel-studios-legends/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.5,
+   "iv": 5706
   },
   {
    "t": "tv",
@@ -6028,7 +5918,7 @@
    "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
    "vote": 7.8,
    "overview": "Drie voorstedelijke moeders orkestreren een overval op een plaatselijke supermarkt om financieel uit het slop te komen en onafhankelijk te worden. En dat doen ze samen.",
-   "score": 2.47,
+   "score": 2.43,
    "why": [
     {
      "title": "Breaking Bad",
@@ -6049,7 +5939,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69100
+   "iv": 69102
   },
   {
    "t": "movie",
@@ -6080,7 +5970,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 52250
+   "iv": 52251
   },
   {
    "t": "tv",
@@ -6110,7 +6000,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80411
+   "iv": 80422
   },
   {
    "t": "movie",
@@ -6138,7 +6028,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 22693
+   "iv": 22694
   },
   {
    "t": "tv",
@@ -6169,7 +6059,39 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58147
+   "iv": 58149
+  },
+  {
+   "t": "movie",
+   "id": 21925,
+   "title": "Naqoyqatsi",
+   "orig": "Naqoyqatsi",
+   "year": 2002,
+   "poster": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
+   "vote": 6.2,
+   "overview": "Naqoyqatsi toont de alomtegenwoordigheid van technologie in onze wereld. De film verkent hoe alles in ons leven, van de media, politiek, religie en oorlog tot voedsel, het weer, sport en de geneeskunde gesitueerd zijn in deze 'nieuwe natuur'.",
+   "score": 2.37,
+   "why": [
+    {
+     "title": "Fantastic Fungi",
+     "rating": 9
+    },
+    {
+     "title": "The Librarians",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0145937",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.4,
+   "iv": 6606
   },
   {
    "t": "tv",
@@ -6199,7 +6121,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102714
+   "iv": 102721
   },
   {
    "t": "movie",
@@ -6239,7 +6161,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175270
+   "iv": 175280
   },
   {
    "t": "movie",
@@ -6267,37 +6189,45 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28166
+   "iv": 28167
   },
   {
-   "t": "tv",
-   "id": 61345,
-   "title": "Z Nation",
-   "orig": "Z Nation",
-   "year": 2014,
-   "poster": "/gXfeDMkEcHoYBvtkbU11g3F81b.jpg",
-   "vote": 7.3,
-   "overview": "Drie jaar nadat een zombievirus de Verenigde Staten verwoeste, moet een groep de enige bekende overlevende van New York naar Californië verhuizen waar het laatste functionerende virale lab wacht op zijn bloed. Zijn antilichamen zijn 's werelds laatste hoop op een vaccin. Echter bergt hij een donker geheim dat hen allemaal bedreigd.",
-   "score": 2.31,
+   "t": "movie",
+   "id": 361931,
+   "title": "Ronaldo",
+   "orig": "Ronaldo",
+   "year": 2015,
+   "poster": "/qdr6Jx39KErvSeQFVREjxeEK4lk.jpg",
+   "vote": 7,
+   "overview": "Voor de allereerste keer gaat de wereld mee achter gesloten deuren en krijgt zo op een levendige en openhartige manier toegang tot de man Cristiano Ronaldo, zoals hij echt is; voetballer, vader, familiemens en vriend. Aan de hand van diepgaande gesprekken, veel voetbalfragmenten en nooit eerder vertoonde archiefbeelden, biedt deze documentaire een inkijk op het sportieve en persoonlijke leven van ",
+   "score": 2.32,
    "why": [
     {
-     "title": "The Last of Us",
+     "title": "Valley Uprising",
      "rating": 9
+    },
+    {
+     "title": "The War Room",
+     "rating": 0
     }
    ],
-   "imdb": "tt3843168",
+   "imdb": "tt5065822",
    "offers": {
-    "link": "https://www.themoviedb.org/tv/61345-z-nation/watch?locale=NL",
+    "link": "https://www.themoviedb.org/movie/361931-ronaldo/watch?locale=NL",
     "flatrate": [],
     "free": [],
-    "ads": [
-     538
+    "ads": [],
+    "rent": [
+     2,
+     10
     ],
-    "rent": [],
-    "buy": []
+    "buy": [
+     2,
+     10
+    ]
    },
-   "ir": 6.7,
-   "iv": 42740
+   "ir": 6.3,
+   "iv": 18034
   },
   {
    "t": "movie",
@@ -6328,36 +6258,34 @@
    "iv": 1360
   },
   {
-   "t": "movie",
-   "id": 21925,
-   "title": "Naqoyqatsi",
-   "orig": "Naqoyqatsi",
-   "year": 2002,
-   "poster": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
-   "vote": 6.2,
-   "overview": "Naqoyqatsi toont de alomtegenwoordigheid van technologie in onze wereld. De film verkent hoe alles in ons leven, van de media, politiek, religie en oorlog tot voedsel, het weer, sport en de geneeskunde gesitueerd zijn in deze 'nieuwe natuur'.",
-   "score": 2.31,
+   "t": "tv",
+   "id": 61345,
+   "title": "Z Nation",
+   "orig": "Z Nation",
+   "year": 2014,
+   "poster": "/gXfeDMkEcHoYBvtkbU11g3F81b.jpg",
+   "vote": 7.2,
+   "overview": "Drie jaar nadat een zombievirus de Verenigde Staten verwoeste, moet een groep de enige bekende overlevende van New York naar Californië verhuizen waar het laatste functionerende virale lab wacht op zijn bloed. Zijn antilichamen zijn 's werelds laatste hoop op een vaccin. Echter bergt hij een donker geheim dat hen allemaal bedreigd.",
+   "score": 2.29,
    "why": [
     {
-     "title": "Fantastic Fungi",
+     "title": "The Last of Us",
      "rating": 9
-    },
-    {
-     "title": "The Librarians",
-     "rating": 0
     }
    ],
-   "imdb": "tt0145937",
+   "imdb": "tt3843168",
    "offers": {
-    "link": null,
+    "link": "https://www.themoviedb.org/tv/61345-z-nation/watch?locale=NL",
     "flatrate": [],
     "free": [],
-    "ads": [],
+    "ads": [
+     538
+    ],
     "rent": [],
     "buy": []
    },
-   "ir": 6.4,
-   "iv": 6606
+   "ir": 6.7,
+   "iv": 42741
   },
   {
    "t": "tv",
@@ -6392,7 +6320,85 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 27275
+   "iv": 27287
+  },
+  {
+   "t": "movie",
+   "id": 549509,
+   "title": "The Brutalist",
+   "orig": "The Brutalist",
+   "year": 2024,
+   "poster": "/c5CFjvz669Spt82xBpfH3YBdeoU.jpg",
+   "vote": 6.9,
+   "overview": "Een visionaire architect en zijn vrouw vluchten in 1947 uit het naoorlogse Europa en vestigen zich in Pennsylvania, waar een rijke en mysterieuze klant hun leven voor altijd verandert.",
+   "score": 2.25,
+   "why": [
+    {
+     "title": "Marty Supreme",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt8999762",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/549509-the-brutalist/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [
+     71,
+     10,
+     697
+    ],
+    "buy": [
+     71,
+     2,
+     35,
+     10,
+     697
+    ]
+   },
+   "ir": 7.2,
+   "iv": 168139
+  },
+  {
+   "t": "movie",
+   "id": 1429,
+   "title": "25th Hour",
+   "orig": "25th Hour",
+   "year": 2002,
+   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
+   "vote": 7.3,
+   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
+   "score": 2.24,
+   "why": [
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    },
+    {
+     "title": "Marty Supreme",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt0307901",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 7.6,
+   "iv": 192502
   },
   {
    "t": "movie",
@@ -6420,7 +6426,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 15283
+   "iv": 15285
   },
   {
    "t": "movie",
@@ -6462,7 +6468,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16778
+   "iv": 16784
   },
   {
    "t": "tv",
@@ -6528,7 +6534,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70288
+   "iv": 70289
   },
   {
    "t": "tv",
@@ -6559,7 +6565,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172567
+   "iv": 172577
   },
   {
    "t": "movie",
@@ -6602,7 +6608,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132950
+   "iv": 132952
   },
   {
    "t": "movie",
@@ -6696,7 +6702,7 @@
     "buy": []
    },
    "ir": 6,
-   "iv": 7562
+   "iv": 7563
   },
   {
    "t": "movie",
@@ -6758,7 +6764,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68957
+   "iv": 68962
   },
   {
    "t": "movie",
@@ -6793,7 +6799,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 22835
+   "iv": 22838
   }
  ],
  "events": [
