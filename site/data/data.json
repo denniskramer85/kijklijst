@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T04:53:45.952Z",
+ "generatedAt": "2026-12-20T12:05:51.306Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -470,7 +470,7 @@
     ]
    },
    "ir": 8,
-   "iv": 1039803
+   "iv": 1039932
   },
   {
    "imdb": "tt1191111",
@@ -503,7 +503,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 96384
+   "iv": 96385
   },
   {
    "imdb": "tt11214590",
@@ -555,7 +555,7 @@
     "2141": "2026-12-02T02:14:54.635Z"
    },
    "ir": 6.6,
-   "iv": 178685
+   "iv": 178694
   },
   {
    "imdb": "tt2948372",
@@ -598,7 +598,7 @@
     ]
    },
    "ir": 8,
-   "iv": 462952
+   "iv": 462996
   },
   {
    "imdb": "tt0066206",
@@ -644,7 +644,7 @@
     "72": "2026-12-05T20:25:34.994Z"
    },
    "ir": 7.9,
-   "iv": 114857
+   "iv": 114862
   },
   {
    "imdb": "tt1832382",
@@ -691,7 +691,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 282349
+   "iv": 282373
   },
   {
    "imdb": "tt14208870",
@@ -739,7 +739,7 @@
     "2358": "2026-12-02T02:14:54.635Z"
    },
    "ir": 7.5,
-   "iv": 138579
+   "iv": 138610
   },
   {
    "imdb": "tt5461944",
@@ -782,7 +782,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 81283
+   "iv": 81291
   },
   {
    "imdb": "tt9620292",
@@ -826,7 +826,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 262805
+   "iv": 262826
   },
   {
    "imdb": "tt13845660",
@@ -913,7 +913,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 241706
+   "iv": 241743
   },
   {
    "imdb": "tt7160372",
@@ -966,7 +966,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 195572
+   "iv": 195596
   },
   {
    "imdb": "tt3612616",
@@ -1010,7 +1010,7 @@
     ]
    },
    "ir": 8,
-   "iv": 66584
+   "iv": 66586
   },
   {
    "imdb": "tt0208629",
@@ -1041,7 +1041,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7945
+   "iv": 7947
   },
   {
    "imdb": "tt16277242",
@@ -1076,7 +1076,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 180881
+   "iv": 180926
   },
   {
    "imdb": "tt10370644",
@@ -1093,7 +1093,7 @@
    "genres": [
     "Documentaire"
    ],
-   "vote": 6.2,
+   "vote": 6.3,
    "poster": "/x84QK3FZ4zetIoxkAvXz67Anobl.jpg",
    "overview": "Women were clearly at the core of legendary photographer Helmut Newton's work. The stars of his iconic portraits and fashion editorials – from Catherine Deneuve to Grace Jones, Charlotte Rampling to Isabella Rossellini – finally give their own interpretation of the life and work of this controversial genius. A portrait by the portrayed. Provocative, unconventional, subversive, his depiction of women still sparks the question: were they subjects or objects?",
    "directors": [
@@ -1163,7 +1163,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 8.3,
-   "iv": 265378
+   "iv": 265485
   },
   {
    "imdb": "tt20561198",
@@ -1214,7 +1214,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 44211
+   "iv": 44225
   },
   {
    "imdb": "tt24082438",
@@ -1251,7 +1251,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 66334
+   "iv": 66344
   },
   {
    "imdb": "tt1305619",
@@ -1285,7 +1285,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1825
+   "iv": 1826
   },
   {
    "imdb": "tt20426466",
@@ -1402,7 +1402,7 @@
     "381": "2026-12-08T01:55:58.162Z"
    },
    "ir": 7.1,
-   "iv": 77624
+   "iv": 77636
   },
   {
    "imdb": "tt22022452",
@@ -1451,7 +1451,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 265201
+   "iv": 265247
   },
   {
    "imdb": "tt31392609",
@@ -1494,7 +1494,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 24141
+   "iv": 24150
   },
   {
    "imdb": "tt11563598",
@@ -1540,7 +1540,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 124998
+   "iv": 125033
   },
   {
    "imdb": "tt13097932",
@@ -1586,7 +1586,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 42476
+   "iv": 42485
   },
   {
    "imdb": "tt15783698",
@@ -1620,7 +1620,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 7061
+   "iv": 7063
   },
   {
    "imdb": "tt21198156",
@@ -1654,7 +1654,7 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 4807
+   "iv": 4810
   },
   {
    "imdb": "tt5040012",
@@ -1699,7 +1699,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 286180
+   "iv": 286279
   },
   {
    "imdb": "tt26743414",
@@ -1825,7 +1825,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 1934
+   "iv": 1935
   },
   {
    "imdb": "tt0088847",
@@ -1868,7 +1868,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 480386
+   "iv": 480417
   },
   {
    "imdb": "tt23782584",
@@ -1904,7 +1904,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 21525
+   "iv": 21526
   },
   {
    "imdb": "tt6787076",
@@ -1946,7 +1946,7 @@
     ]
    },
    "ir": 7,
-   "iv": 1909
+   "iv": 1910
   },
   {
    "imdb": "tt0092005",
@@ -1985,7 +1985,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 500069
+   "iv": 500115
   },
   {
    "imdb": "tt11790780",
@@ -2031,7 +2031,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 17764
+   "iv": 17766
   },
   {
    "imdb": "tt14452174",
@@ -2074,7 +2074,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 4334
+   "iv": 4335
   },
   {
    "imdb": "tt12789212",
@@ -2107,7 +2107,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 1967
+   "iv": 1971
   },
   {
    "imdb": "tt2545118",
@@ -2139,7 +2139,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 77438
+   "iv": 77440
   },
   {
    "imdb": "tt26629652",
@@ -2228,7 +2228,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 550471
+   "iv": 550725
   },
   {
    "imdb": "tt36704220",
@@ -2296,7 +2296,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 8648
+   "iv": 8710
   },
   {
    "imdb": "tt0083987",
@@ -2339,7 +2339,7 @@
     ]
    },
    "ir": 8,
-   "iv": 247955
+   "iv": 247959
   },
   {
    "imdb": "tt0072684",
@@ -2382,7 +2382,7 @@
     ]
    },
    "ir": 8.1,
-   "iv": 211355
+   "iv": 211395
   },
   {
    "imdb": "tt28613536",
@@ -2429,7 +2429,7 @@
     ]
    },
    "ir": 7.4,
-   "iv": 9006
+   "iv": 9009
   },
   {
    "imdb": "tt31688586",
@@ -2471,7 +2471,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 13015
+   "iv": 13022
   },
   {
    "imdb": "tt27847051",
@@ -2517,7 +2517,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 66677
+   "iv": 66718
   },
   {
    "imdb": "tt0113540",
@@ -2550,7 +2550,7 @@
     "buy": []
    },
    "ir": 7,
-   "iv": 93346
+   "iv": 93354
   },
   {
    "imdb": "tt0074084",
@@ -2583,7 +2583,7 @@
     "buy": []
    },
    "ir": 7.6,
-   "iv": 28268
+   "iv": 28271
   },
   {
    "imdb": "tt0203119",
@@ -2621,7 +2621,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 77975
+   "iv": 77981
   },
   {
    "imdb": "tt0375063",
@@ -2667,7 +2667,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 220000
+   "iv": 220016
   },
   {
    "imdb": "tt0181875",
@@ -2711,7 +2711,7 @@
     ]
    },
    "ir": 7.9,
-   "iv": 320012
+   "iv": 320042
   },
   {
    "imdb": "tt0112697",
@@ -2756,7 +2756,7 @@
     ]
    },
    "ir": 6.9,
-   "iv": 285245
+   "iv": 285281
   },
   {
    "imdb": "tt0044741",
@@ -2790,7 +2790,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 105165
+   "iv": 105174
   },
   {
    "imdb": "tt0042876",
@@ -2826,7 +2826,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 200255
+   "iv": 200266
   },
   {
    "imdb": "tt0300140",
@@ -2861,7 +2861,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 57194
+   "iv": 57203
   },
   {
    "imdb": "tt0047478",
@@ -2908,7 +2908,7 @@
     "201": "2026-12-09T20:48:51.914Z"
    },
    "ir": 8.6,
-   "iv": 408847
+   "iv": 408877
   },
   {
    "imdb": "tt1772925",
@@ -2944,7 +2944,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 40303
+   "iv": 40305
   },
   {
    "imdb": "tt0120669",
@@ -2978,7 +2978,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 323494
+   "iv": 323514
   },
   {
    "imdb": "tt29567915",
@@ -3025,7 +3025,7 @@
     ]
    },
    "ir": 7.3,
-   "iv": 128020
+   "iv": 128092
   },
   {
    "imdb": "tt4484722",
@@ -3092,7 +3092,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 323974
+   "iv": 324002
   },
   {
    "imdb": "tt27817389",
@@ -3141,7 +3141,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 19130
+   "iv": 19149
   },
   {
    "imdb": "tt29768334",
@@ -3175,7 +3175,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 121019
+   "iv": 121065
   },
   {
    "imdb": "tt27351074",
@@ -3253,7 +3253,7 @@
     "119": "2026-12-02T02:14:54.635Z"
    },
    "ir": 8,
-   "iv": 494898
+   "iv": 494939
   },
   {
    "imdb": "tt14905854",
@@ -3299,7 +3299,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 145329
+   "iv": 145426
   },
   {
    "imdb": "tt0091251",
@@ -3334,7 +3334,7 @@
     "buy": []
    },
    "ir": 8.3,
-   "iv": 129053
+   "iv": 129088
   },
   {
    "imdb": "tt0095327",
@@ -3370,7 +3370,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 403743
+   "iv": 403819
   },
   {
    "imdb": "tt34966650",
@@ -3464,7 +3464,7 @@
     ]
    },
    "ir": 8,
-   "iv": 193813
+   "iv": 193840
   },
   {
    "imdb": "tt31937069",
@@ -3543,7 +3543,7 @@
     ]
    },
    "ir": 7,
-   "iv": 40410
+   "iv": 40438
   },
   {
    "imdb": "tt32525017",
@@ -3589,7 +3589,7 @@
     "472": "2026-12-15T10:02:00.553Z"
    },
    "ir": 7,
-   "iv": 677
+   "iv": 691
   },
   {
    "imdb": "tt33412851",
@@ -3685,7 +3685,7 @@
     "2900": "2026-12-16T05:54:45.756Z"
    },
    "ir": 7.7,
-   "iv": 30592
+   "iv": 30597
   },
   {
    "imdb": "tt27549797",
@@ -3774,7 +3774,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 7501
+   "iv": 7607
   },
   {
    "imdb": "tt4995790",
@@ -3816,7 +3816,7 @@
     ]
    },
    "ir": 7.1,
-   "iv": 84142
+   "iv": 84148
   },
   {
    "imdb": "tt26931594",
@@ -3851,7 +3851,7 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 4016
+   "iv": 4018
   },
   {
    "imdb": "tt42605728",
@@ -3883,7 +3883,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 1109
+   "iv": 1112
   },
   {
    "imdb": "tt35328184",
@@ -3951,7 +3951,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 90032
+   "iv": 90061
   },
   {
    "imdb": "tt34966678",
@@ -3983,7 +3983,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 1074
+   "iv": 1076
   },
   {
    "imdb": "tt31378509",
@@ -4016,7 +4016,7 @@
     "buy": []
    },
    "ir": 7.9,
-   "iv": 32226
+   "iv": 46569
   },
   {
    "imdb": "tt4136056",
@@ -4090,7 +4090,7 @@
     ]
    },
    "ir": 7.6,
-   "iv": 31483
+   "iv": 31493
   },
   {
    "imdb": "tt32499466",
@@ -4135,7 +4135,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 8620
+   "iv": 8638
   },
   {
    "imdb": "tt37510326",
@@ -4180,7 +4180,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 19411
+   "iv": 19583
   },
   {
    "imdb": "tt34385689",
@@ -4213,8 +4213,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 6.9,
-   "iv": 8149
+   "ir": 6.8,
+   "iv": 8812
   },
   {
    "imdb": "tt35410859",
@@ -4231,7 +4231,7 @@
    "genres": [
     "Drama"
    ],
-   "vote": 7.2,
+   "vote": 7.3,
    "poster": "/io1OpTXvljJc08bu5yaNNFcZ7wO.jpg",
    "overview": "Na de dood van Mihai's ouders laten Mihai en Lisbeth Gheorghiu hun leven in Roemenië achter zich en verhuizen ze met hun kinderen naar een afgelegen dorp in Noorwegen, in de hoop hun leven weer op te bouwen in de buurt van Lisbeths familie. Daar groeien ze dichter naar hun buren, de Halbergs, toe, wier warmte hun hoop geeft op een nieuwe start. Maar de fragiele rust begint te wankelen wanneer de jonge dochter van de familie Gheorghiu, Elia, onder de blauwe plekken op school aankomt.",
    "directors": [
@@ -4246,7 +4246,7 @@
     "buy": []
    },
    "ir": 7.4,
-   "iv": 15286
+   "iv": 15491
   },
   {
    "imdb": "tt19850008",
@@ -4312,7 +4312,7 @@
     "buy": []
    },
    "ir": 7.3,
-   "iv": 4796
+   "iv": 4797
   },
   {
    "imdb": "tt11317142",
@@ -4393,8 +4393,8 @@
      2
     ]
    },
-   "ir": 7.8,
-   "iv": 709
+   "ir": 7.9,
+   "iv": 713
   },
   {
    "imdb": "tt36834996",
@@ -4426,7 +4426,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 3381
+   "iv": 3473
   },
   {
    "imdb": "tt34206385",
@@ -4460,7 +4460,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 60361
+   "iv": 60658
   },
   {
    "imdb": "tt38058097",
@@ -4493,7 +4493,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 7990
+   "iv": 8075
   },
   {
    "imdb": "tt36482679",
@@ -4508,11 +4508,11 @@
    "runtime": 88,
    "seasons": 0,
    "genres": [
-    "Misdaad",
     "Drama",
-    "Thriller"
+    "Thriller",
+    "Misdaad"
    ],
-   "vote": 7.4,
+   "vote": 7.1,
    "poster": "/hRUGmeK4LAIAPdOO8Umhi8GTwAq.jpg",
    "overview": "Harry Lehman is een ouderwetse zakkenroller in een tijd waarin zijn vak langzaam uitsterft. Toch blijft hij stelen, om de eindjes aan elkaar te knopen en voor zijn ernstig zieke vrouw Rosie te zorgen. Wanneer een ogenschijnlijk eenvoudige diefstal hem onverwacht iets van grote waarde oplevert, raakt Harry verstrikt in een gevaarlijk web van criminelen. Wat volgt is een zenuwslopende race door de straten van New York, waarin Harry zijn ouderwetse vakmanschap, zijn netwerk en zijn instincten moet aanspreken om zichzelf én zijn buit terug te krijgen.",
    "directors": [
@@ -4527,7 +4527,7 @@
     "buy": []
    },
    "ir": 7.1,
-   "iv": 6565
+   "iv": 7488
   },
   {
    "imdb": "tt28553375",
@@ -4574,7 +4574,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 6208
+   "iv": 6234
   },
   {
    "imdb": "tt35856133",
@@ -4614,7 +4614,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 3874
+   "iv": 3895
   },
   {
    "imdb": "tt38504111",
@@ -4649,7 +4649,7 @@
     "buy": []
    },
    "ir": 8.1,
-   "iv": 12057
+   "iv": 12090
   },
   {
    "imdb": "tt45368240",
@@ -4682,7 +4682,7 @@
     "buy": []
    },
    "ir": 8.6,
-   "iv": 94811
+   "iv": 95916
   },
   {
    "imdb": "tt9113406",
@@ -4717,7 +4717,7 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 13556
+   "iv": 13557
   },
   {
    "imdb": "tt34718200",
@@ -4750,8 +4750,8 @@
     "rent": [],
     "buy": []
    },
-   "ir": 7.8,
-   "iv": 1869
+   "ir": 7.7,
+   "iv": 1946
   },
   {
    "imdb": "tt32916628",
@@ -4826,7 +4826,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 53340
+   "iv": 53363
   },
   {
    "t": "tv",
@@ -4837,7 +4837,7 @@
    "poster": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
    "vote": 7.5,
    "overview": "Marius (Giovanni Ribisi) is een net vrijgelaten gevangene, die de identiteit van zijn celgenoot Pete Murphy overneemt om te ontsnappen aan zijn verleden. De mensen om hem heen lijken hem te geloven - of toch niet? Het lijkt erop dat Marius een minstens net zo gevaarlijke wereld binnentreedt als de wereld die hij zo wanhopig probeert te ontvluchten.",
-   "score": 4.71,
+   "score": 4.84,
    "why": [
     {
      "title": "Ripley",
@@ -4862,7 +4862,41 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 50158
+   "iv": 50166
+  },
+  {
+   "t": "tv",
+   "id": 81358,
+   "title": "Mr Inbetween",
+   "orig": "Mr Inbetween",
+   "year": 2018,
+   "poster": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+   "vote": 8.3,
+   "overview": "Ray is uitsmijter bij een stripclub, maar buiten kantooruren klust hij ook nog een beetje bij als deurwaarder. Hij is alles behalve het vriendelijke, meedenkende type. Je zou zeggen dat Ray een harteloze vent is, maar dat valt dus eigenlijk reuze mee. Sterker nog hij is iemand die weke knieën krijgt bij het zien van zijn dochtertje of de schuld op zich neemt als één van zijn vrienden in de problem",
+   "score": 4.05,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    },
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt7472896",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/81358-mr-inbetween/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.7,
+   "iv": 57275
   },
   {
    "t": "tv",
@@ -4894,7 +4928,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 8161
+   "iv": 8162
   },
   {
    "t": "tv",
@@ -4926,7 +4960,7 @@
     "buy": []
    },
    "ir": 9.2,
-   "iv": 38498
+   "iv": 38497
   },
   {
    "t": "tv",
@@ -4960,7 +4994,7 @@
     "buy": []
    },
    "ir": 6.8,
-   "iv": 29868
+   "iv": 29877
   },
   {
    "t": "tv",
@@ -4994,41 +5028,39 @@
     "buy": []
    },
    "ir": 8.2,
-   "iv": 61403
+   "iv": 61412
   },
   {
-   "t": "tv",
-   "id": 81358,
-   "title": "Mr Inbetween",
-   "orig": "Mr Inbetween",
-   "year": 2018,
-   "poster": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
-   "vote": 8.3,
-   "overview": "Ray is uitsmijter bij een stripclub, maar buiten kantooruren klust hij ook nog een beetje bij als deurwaarder. Hij is alles behalve het vriendelijke, meedenkende type. Je zou zeggen dat Ray een harteloze vent is, maar dat valt dus eigenlijk reuze mee. Sterker nog hij is iemand die weke knieën krijgt bij het zien van zijn dochtertje of de schuld op zich neemt als één van zijn vrienden in de problem",
-   "score": 3.75,
+   "t": "movie",
+   "id": 253849,
+   "title": "John Doe: Vigilante",
+   "orig": "John Doe: Vigilante",
+   "year": 2014,
+   "poster": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
+   "vote": 6.4,
+   "overview": "Het hele rechtssysteem ligt op zijn gat. Daders hebben meer rechten dan hun slachtoffers en recidivisten komen overal mee weg. Alles lijkt volledig uit de hand te lopen, en dus is het tijd voor verandering. Eén man besluit op te staan, en deze wereld te transformeren in iets beters. Hij pleit voor een hechte gemeenschap waarbij we elkaar beschermen tegen het agressieve geweld. Hoe hij dit alles de",
+   "score": 3.55,
    "why": [
     {
-     "title": "Breaking Bad",
-     "rating": 10
+     "title": "Sin City",
+     "rating": 9
     },
     {
-     "title": "Better Call Saul",
+     "title": "Irreversible",
      "rating": 9
     }
    ],
-   "imdb": "tt7472896",
+   "imdb": "tt1418754",
    "offers": {
-    "link": "https://www.themoviedb.org/tv/81358-mr-inbetween/watch?locale=NL",
-    "flatrate": [
-     337
-    ],
+    "link": null,
+    "flatrate": [],
     "free": [],
     "ads": [],
     "rent": [],
     "buy": []
    },
-   "ir": 8.7,
-   "iv": 57254
+   "ir": 6.5,
+   "iv": 8918
   },
   {
    "t": "movie",
@@ -5068,71 +5100,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 439349
-  },
-  {
-   "t": "movie",
-   "id": 49010,
-   "title": "Hobo with a Shotgun",
-   "orig": "Hobo with a Shotgun",
-   "year": 2011,
-   "poster": "/xxMaO7VoN2BnZit79PedVHnTjcO.jpg",
-   "vote": 5.9,
-   "overview": "Een dakloze burgerwacht (Rutger Hauer) trekt naar een nieuwe stad en vindt zichzelf opgesloten in de stedelijke chaos. Het is een stad waar de criminaliteit regeert en de misdaadbazen het voor het zeggen hebben. Bij het zien van dit stadslandschap gevuld met gewapende overvallers, corrupte agenten, misbruikte prostituees en zelfs een pedofiele kerstman besluit de dakloze gerechtigheid te brengen i",
-   "score": 3.32,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    },
-    {
-     "title": "Irreversible",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt1640459",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.1,
-   "iv": 51113
-  },
-  {
-   "t": "movie",
-   "id": 253849,
-   "title": "John Doe: Vigilante",
-   "orig": "John Doe: Vigilante",
-   "year": 2014,
-   "poster": "/6bsz5CNrgw84xsx0FTnrDt8Yuub.jpg",
-   "vote": 6.4,
-   "overview": "Het hele rechtssysteem ligt op zijn gat. Daders hebben meer rechten dan hun slachtoffers en recidivisten komen overal mee weg. Alles lijkt volledig uit de hand te lopen, en dus is het tijd voor verandering. Eén man besluit op te staan, en deze wereld te transformeren in iets beters. Hij pleit voor een hechte gemeenschap waarbij we elkaar beschermen tegen het agressieve geweld. Hoe hij dit alles de",
-   "score": 3.31,
-   "why": [
-    {
-     "title": "Sin City",
-     "rating": 9
-    },
-    {
-     "title": "Pulp Fiction",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt1418754",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.5,
-   "iv": 8917
+   "iv": 439397
   },
   {
    "t": "tv",
@@ -5164,7 +5132,7 @@
     "buy": []
    },
    "ir": 6.4,
-   "iv": 15631
+   "iv": 15632
   },
   {
    "t": "movie",
@@ -5192,7 +5160,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 53202
+   "iv": 53204
   },
   {
    "t": "tv",
@@ -5227,40 +5195,36 @@
    }
   },
   {
-   "t": "tv",
-   "id": 128904,
-   "title": "Dark Winds",
-   "orig": "Dark Winds",
-   "year": 2022,
-   "poster": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
-   "vote": 7.5,
-   "overview": "Deze psychologische thriller volgt twee Navajo-politieagenten, Leaphorn en Chee, in het zuidwesten van de jaren zeventig, terwijl hun zoektocht naar aanwijzingen in een gruwelijke dubbele moordzaak hen dwingt hun eigen spirituele overtuigingen ter discussie te stellen en in het reine te komen met het trauma uit hun verleden.",
-   "score": 3.17,
+   "t": "movie",
+   "id": 49010,
+   "title": "Hobo with a Shotgun",
+   "orig": "Hobo with a Shotgun",
+   "year": 2011,
+   "poster": "/xxMaO7VoN2BnZit79PedVHnTjcO.jpg",
+   "vote": 5.9,
+   "overview": "Een dakloze burgerwacht (Rutger Hauer) trekt naar een nieuwe stad en vindt zichzelf opgesloten in de stedelijke chaos. Het is een stad waar de criminaliteit regeert en de misdaadbazen het voor het zeggen hebben. Bij het zien van dit stadslandschap gevuld met gewapende overvallers, corrupte agenten, misbruikte prostituees en zelfs een pedofiele kerstman besluit de dakloze gerechtigheid te brengen i",
+   "score": 3.2,
    "why": [
     {
-     "title": "Breaking Bad",
-     "rating": 10
+     "title": "Sin City",
+     "rating": 9
     },
     {
-     "title": "Better Call Saul",
+     "title": "Irreversible",
      "rating": 9
     }
    ],
-   "imdb": "tt15017118",
+   "imdb": "tt1640459",
    "offers": {
-    "link": "https://www.themoviedb.org/tv/128904-dark-winds/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
+    "link": null,
+    "flatrate": [],
     "free": [],
     "ads": [],
     "rent": [],
-    "buy": [
-     10
-    ]
+    "buy": []
    },
-   "ir": 7.7,
-   "iv": 36341
+   "ir": 6.1,
+   "iv": 51115
   },
   {
    "t": "movie",
@@ -5293,7 +5257,7 @@
     ]
    },
    "ir": 8,
-   "iv": 51003
+   "iv": 51005
   },
   {
    "t": "tv",
@@ -5327,7 +5291,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 23035
+   "iv": 23036
   },
   {
    "t": "movie",
@@ -5367,7 +5331,78 @@
     ]
    },
    "ir": 7.3,
-   "iv": 41759
+   "iv": 41763
+  },
+  {
+   "t": "tv",
+   "id": 277439,
+   "title": "Cape Fear",
+   "orig": "Cape Fear",
+   "year": 2026,
+   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
+   "vote": 7.1,
+   "overview": "Er dreigt een storm voor een gelukkig getrouwd advocatenkoppel als een beruchte moordenaar uit hun verleden uit de gevangenis komt.",
+   "score": 3.02,
+   "why": [
+    {
+     "title": "Ripley",
+     "rating": 9
+    },
+    {
+     "title": "Dopesick",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt34675596",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/277439-cape-fear/watch?locale=NL",
+    "flatrate": [
+     350,
+     2243
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.7,
+   "iv": 27327
+  },
+  {
+   "t": "tv",
+   "id": 128904,
+   "title": "Dark Winds",
+   "orig": "Dark Winds",
+   "year": 2022,
+   "poster": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+   "vote": 7.5,
+   "overview": "Deze psychologische thriller volgt twee Navajo-politieagenten, Leaphorn en Chee, in het zuidwesten van de jaren zeventig, terwijl hun zoektocht naar aanwijzingen in een gruwelijke dubbele moordzaak hen dwingt hun eigen spirituele overtuigingen ter discussie te stellen en in het reine te komen met het trauma uit hun verleden.",
+   "score": 2.95,
+   "why": [
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    },
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt15017118",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/128904-dark-winds/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": [
+     10
+    ]
+   },
+   "ir": 7.7,
+   "iv": 36349
   },
   {
    "t": "tv",
@@ -5401,7 +5436,45 @@
     "buy": []
    },
    "ir": 7.5,
-   "iv": 10134
+   "iv": 10136
+  },
+  {
+   "t": "movie",
+   "id": 1429,
+   "title": "25th Hour",
+   "orig": "25th Hour",
+   "year": 2002,
+   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
+   "vote": 7.3,
+   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
+   "score": 2.93,
+   "why": [
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    },
+    {
+     "title": "Marty Supreme",
+     "rating": 9
+    }
+   ],
+   "imdb": "tt0307901",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 7.6,
+   "iv": 192522
   },
   {
    "t": "movie",
@@ -5438,7 +5511,7 @@
     ]
    },
    "ir": 6.4,
-   "iv": 14573
+   "iv": 14576
   },
   {
    "t": "movie",
@@ -5476,7 +5549,77 @@
     ]
    },
    "ir": 5.9,
-   "iv": 23647
+   "iv": 23657
+  },
+  {
+   "t": "movie",
+   "id": 9583,
+   "title": "Divine Secrets of the Ya-Ya Sisterhood",
+   "orig": "Divine Secrets of the Ya-Ya Sisterhood",
+   "year": 2002,
+   "poster": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
+   "vote": 6,
+   "overview": "De toneelschrijfster Sidda Lee Walker leeft in New York, ver van haar geboorteplaats in Louisiana. Nog veel groter echter, is de emotionele kloof die gaat tussen Sidda en haar extentrieke moeder Vivi. Zo moeder, zo dochter, helaas, want geen van beiden is geneigd om toenadering te zoeken.",
+   "score": 2.76,
+   "why": [
+    {
+     "title": "Shiva Baby",
+     "rating": 0
+    },
+    {
+     "title": "The Debut",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0279778",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/9583-divine-secrets-of-the-ya-ya-sisterhood/watch?locale=NL",
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [
+     2,
+     10
+    ],
+    "buy": [
+     2,
+     10
+    ]
+   },
+   "ir": 6.1,
+   "iv": 22160
+  },
+  {
+   "t": "tv",
+   "id": 85385,
+   "title": "L.A.'s Finest",
+   "orig": "L.A.'s Finest",
+   "year": 2019,
+   "poster": "/pecfFki7ADklKNuqMrcBD7U9lWc.jpg",
+   "vote": 6.9,
+   "overview": "De vrijgevochten voormalig DEA-agente Syd Burnett begint opnieuw als rechercheur bij de Los Angeles Police Department. Ze gaat samenwerken met Nancy McKenna, een werkende moeder – die zonder dat zij daar iets aan kan doen, vol afgunst kijkt naar de vrijheden van Syd. De twee hebben totaal andere levensstijlen en een heel andere kijk op het leven, maar als het op hun werk aankomt zijn ze de beste.",
+   "score": 2.74,
+   "why": [
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    },
+    {
+     "title": "Breaking Bad",
+     "rating": 10
+    }
+   ],
+   "imdb": "tt7555294",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.3,
+   "iv": 9090
   },
   {
    "t": "tv",
@@ -5507,7 +5650,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 342286
+   "iv": 342314
   },
   {
    "t": "tv",
@@ -5537,7 +5680,7 @@
     "buy": []
    },
    "ir": 8.5,
-   "iv": 134972
+   "iv": 134985
   },
   {
    "t": "tv",
@@ -5567,39 +5710,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 35790
-  },
-  {
-   "t": "tv",
-   "id": 85385,
-   "title": "L.A.'s Finest",
-   "orig": "L.A.'s Finest",
-   "year": 2019,
-   "poster": "/pecfFki7ADklKNuqMrcBD7U9lWc.jpg",
-   "vote": 6.9,
-   "overview": "De vrijgevochten voormalig DEA-agente Syd Burnett begint opnieuw als rechercheur bij de Los Angeles Police Department. Ze gaat samenwerken met Nancy McKenna, een werkende moeder – die zonder dat zij daar iets aan kan doen, vol afgunst kijkt naar de vrijheden van Syd. De twee hebben totaal andere levensstijlen en een heel andere kijk op het leven, maar als het op hun werk aankomt zijn ze de beste.",
-   "score": 2.62,
-   "why": [
-    {
-     "title": "Better Call Saul",
-     "rating": 9
-    },
-    {
-     "title": "Breaking Bad",
-     "rating": 10
-    }
-   ],
-   "imdb": "tt7555294",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.3,
-   "iv": 9090
+   "iv": 35794
   },
   {
    "t": "tv",
@@ -5633,7 +5744,7 @@
     ]
    },
    "ir": 7.7,
-   "iv": 55530
+   "iv": 55536
   },
   {
    "t": "movie",
@@ -5669,7 +5780,7 @@
     ]
    },
    "ir": 5.6,
-   "iv": 55292
+   "iv": 55299
   },
   {
    "t": "movie",
@@ -5697,7 +5808,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 9323
+   "iv": 9325
   },
   {
    "t": "movie",
@@ -5735,7 +5846,7 @@
     ]
    },
    "ir": 7.5,
-   "iv": 464423
+   "iv": 464475
   },
   {
    "t": "movie",
@@ -5805,7 +5916,7 @@
     ]
    },
    "ir": 6.8,
-   "iv": 99399
+   "iv": 99417
   },
   {
    "t": "movie",
@@ -5845,7 +5956,7 @@
     ]
    },
    "ir": 7.8,
-   "iv": 14230
+   "iv": 14232
   },
   {
    "t": "tv",
@@ -5913,7 +6024,7 @@
     "buy": []
    },
    "ir": 6.5,
-   "iv": 5710
+   "iv": 5712
   },
   {
    "t": "tv",
@@ -5945,7 +6056,7 @@
     "buy": []
    },
    "ir": 7.7,
-   "iv": 69103
+   "iv": 69110
   },
   {
    "t": "movie",
@@ -5976,7 +6087,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 52252
+   "iv": 52256
   },
   {
    "t": "tv",
@@ -6006,7 +6117,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 80432
+   "iv": 80447
   },
   {
    "t": "movie",
@@ -6065,39 +6176,7 @@
     "buy": []
    },
    "ir": 8.4,
-   "iv": 58152
-  },
-  {
-   "t": "movie",
-   "id": 21925,
-   "title": "Naqoyqatsi",
-   "orig": "Naqoyqatsi",
-   "year": 2002,
-   "poster": "/ljUamOgAyFoUcOAmVQdoYYwmqGh.jpg",
-   "vote": 6.2,
-   "overview": "Naqoyqatsi toont de alomtegenwoordigheid van technologie in onze wereld. De film verkent hoe alles in ons leven, van de media, politiek, religie en oorlog tot voedsel, het weer, sport en de geneeskunde gesitueerd zijn in deze 'nieuwe natuur'.",
-   "score": 2.37,
-   "why": [
-    {
-     "title": "Fantastic Fungi",
-     "rating": 9
-    },
-    {
-     "title": "The Librarians",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt0145937",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.4,
-   "iv": 6606
+   "iv": 58163
   },
   {
    "t": "tv",
@@ -6127,7 +6206,7 @@
     "buy": []
    },
    "ir": 7.8,
-   "iv": 102729
+   "iv": 102742
   },
   {
    "t": "movie",
@@ -6167,7 +6246,52 @@
     ]
    },
    "ir": 7.6,
-   "iv": 175289
+   "iv": 175309
+  },
+  {
+   "t": "movie",
+   "id": 6075,
+   "title": "Carlito's Way",
+   "orig": "Carlito's Way",
+   "year": 1993,
+   "poster": "/g6D7mjQtndu768cusGmoEQY9fTB.jpg",
+   "vote": 7.8,
+   "overview": "Dankzij het grote vakmanschap van zijn advocaat Kleinfeld, komt de harde crimineel Carlito Brigante na een aantal jaren in de gevangenis te hebben gezeten vrij. Deze keer is Carlito vastbesloten op het rechte pad te blijven.",
+   "score": 2.34,
+   "why": [
+    {
+     "title": "The Godfather Part II",
+     "rating": 10
+    },
+    {
+     "title": "The Only Living Pickpocket in New York",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0106519",
+   "offers": {
+    "link": "https://www.themoviedb.org/movie/6075-carlito-s-way/watch?locale=NL",
+    "flatrate": [
+     11,
+     201
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [
+     71,
+     2,
+     35,
+     10
+    ],
+    "buy": [
+     71,
+     2,
+     35,
+     10
+    ]
+   },
+   "ir": 7.9,
+   "iv": 253356
   },
   {
    "t": "movie",
@@ -6195,7 +6319,7 @@
     "buy": []
    },
    "ir": 7.2,
-   "iv": 28167
+   "iv": 28169
   },
   {
    "t": "movie",
@@ -6233,7 +6357,7 @@
     ]
    },
    "ir": 6.3,
-   "iv": 18034
+   "iv": 18035
   },
   {
    "t": "movie",
@@ -6291,42 +6415,41 @@
     "buy": []
    },
    "ir": 6.7,
-   "iv": 42741
+   "iv": 42748
   },
   {
-   "t": "tv",
-   "id": 277439,
-   "title": "Cape Fear",
-   "orig": "Cape Fear",
+   "t": "movie",
+   "id": 1662317,
+   "title": "The Crash",
+   "orig": "The Crash",
    "year": 2026,
-   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
-   "vote": 7.1,
-   "overview": "Er dreigt een storm voor een gelukkig getrouwd advocatenkoppel als een beruchte moordenaar uit hun verleden uit de gevangenis komt.",
-   "score": 2.26,
+   "poster": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+   "vote": 6.8,
+   "overview": "Een tiener rijdt met haar auto tegen een gebouw, waarbij haar vriendje en zijn vriend omkomen. Een schijnbaar tragisch ongeval wordt een moordzaak in deze documentaire.",
+   "score": 2.27,
    "why": [
     {
-     "title": "Ripley",
-     "rating": 9
+     "title": "The Seven Five",
+     "rating": 0
     },
     {
-     "title": "Dopesick",
-     "rating": 9
+     "title": "The Librarians",
+     "rating": 0
     }
    ],
-   "imdb": "tt34675596",
+   "imdb": "tt40792117",
    "offers": {
-    "link": "https://www.themoviedb.org/tv/277439-cape-fear/watch?locale=NL",
+    "link": "https://www.themoviedb.org/movie/1662317-the-crash/watch?locale=NL",
     "flatrate": [
-     350,
-     2243
+     8
     ],
     "free": [],
     "ads": [],
     "rent": [],
     "buy": []
    },
-   "ir": 6.7,
-   "iv": 27300
+   "ir": 6.5,
+   "iv": 14872
   },
   {
    "t": "movie",
@@ -6366,45 +6489,7 @@
     ]
    },
    "ir": 7.2,
-   "iv": 168156
-  },
-  {
-   "t": "movie",
-   "id": 1429,
-   "title": "25th Hour",
-   "orig": "25th Hour",
-   "year": 2002,
-   "poster": "/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
-   "vote": 7.3,
-   "overview": "De film vertelt over de laatste vrije dag van Monty Brogan, voor hij zeven jaar de gevangenis in moet wegens het dealen van drugs. Hij zwerft door de stad tot zonsopgang met twee goede vrienden en een vriendin.",
-   "score": 2.24,
-   "why": [
-    {
-     "title": "The Godfather Part II",
-     "rating": 10
-    },
-    {
-     "title": "Marty Supreme",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt0307901",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/1429-25th-hour/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 7.6,
-   "iv": 192508
+   "iv": 168210
   },
   {
    "t": "movie",
@@ -6433,6 +6518,38 @@
    },
    "ir": 6.8,
    "iv": 15285
+  },
+  {
+   "t": "movie",
+   "id": 11129,
+   "title": "Human Traffic",
+   "orig": "Human Traffic",
+   "year": 1999,
+   "poster": "/prfkqeuGBkQt9KP6pPk1qqxlJJc.jpg",
+   "vote": 6.8,
+   "overview": "De avonturen van Jip, Lulu, Koop, Nina en Moff. Ze houden wel van een pilletje slikken of een lijntje snuiven. Dagelijks sleuren ze zich door het leven en hun doorgaans ellendige job, maar iedere vrijdagavond gooien ze alle remmen los. Dan bestaat er geen portier die hun de toegang tot een club kan weigeren.",
+   "score": 2.19,
+   "why": [
+    {
+     "title": "Kneecap",
+     "rating": 9
+    },
+    {
+     "title": "Club Kid",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt0188674",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.1,
+   "iv": 30181
   },
   {
    "t": "movie",
@@ -6474,7 +6591,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 16785
+   "iv": 16796
   },
   {
    "t": "tv",
@@ -6502,7 +6619,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 38828
+   "iv": 38830
   },
   {
    "t": "movie",
@@ -6540,7 +6657,7 @@
     ]
    },
    "ir": 6.2,
-   "iv": 70294
+   "iv": 70297
   },
   {
    "t": "tv",
@@ -6571,7 +6688,7 @@
     "buy": []
    },
    "ir": 8.7,
-   "iv": 172585
+   "iv": 172601
   },
   {
    "t": "movie",
@@ -6614,45 +6731,7 @@
     ]
    },
    "ir": 6.5,
-   "iv": 132954
-  },
-  {
-   "t": "movie",
-   "id": 9583,
-   "title": "Divine Secrets of the Ya-Ya Sisterhood",
-   "orig": "Divine Secrets of the Ya-Ya Sisterhood",
-   "year": 2002,
-   "poster": "/hI05FJ8wgPROHQgLtfJ4ZuH3l4b.jpg",
-   "vote": 6,
-   "overview": "De toneelschrijfster Sidda Lee Walker leeft in New York, ver van haar geboorteplaats in Louisiana. Nog veel groter echter, is de emotionele kloof die gaat tussen Sidda en haar extentrieke moeder Vivi. Zo moeder, zo dochter, helaas, want geen van beiden is geneigd om toenadering te zoeken.",
-   "score": 2.16,
-   "why": [
-    {
-     "title": "Shiva Baby",
-     "rating": 0
-    },
-    {
-     "title": "The Debut",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt0279778",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/9583-divine-secrets-of-the-ya-ya-sisterhood/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2,
-     10
-    ]
-   },
-   "ir": 6.1,
-   "iv": 22158
+   "iv": 132955
   },
   {
    "t": "movie",
@@ -6680,7 +6759,7 @@
     "buy": []
    },
    "ir": 6.3,
-   "iv": 18100
+   "iv": 18101
   },
   {
    "t": "movie",
@@ -6711,38 +6790,6 @@
    "iv": 7563
   },
   {
-   "t": "movie",
-   "id": 43939,
-   "title": "I'm Still Here",
-   "orig": "I'm Still Here",
-   "year": 2010,
-   "poster": "/h8c53OPv2miF6vzpVXQZX8jw1pJ.jpg",
-   "vote": 5.9,
-   "overview": "We volgen Joaquin Phoenix vanaf het moment dat hij aankondigt te zullen stoppen met acteren om zichzelf opnieuw uit te vinden als hip hop muzikant. De film is een grappig, soms schokkend en fascinerend portret van een artiest die een nieuwe weg inslaat. We zien wat een creatieve moed er voor nodig is om deze keuze te maken, met de gevolgen die het leven in de schijnwerpers met zich meebrengt.",
-   "score": 2.12,
-   "why": [
-    {
-     "title": "Kneecap",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt1356864",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/43939-i-m-still-here/watch?locale=NL",
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [
-     35
-    ],
-    "buy": [
-     35
-    ]
-   },
-   "ir": 6.1,
-   "iv": 25188
-  },
-  {
    "t": "tv",
    "id": 240667,
    "title": "One Day",
@@ -6770,42 +6817,7 @@
     "buy": []
    },
    "ir": 8,
-   "iv": 68969
-  },
-  {
-   "t": "movie",
-   "id": 13963,
-   "title": "The Last Waltz",
-   "orig": "The Last Waltz",
-   "year": 1978,
-   "poster": "/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
-   "vote": 7.7,
-   "overview": "Registratie van het laatste concert van de legendarische groep 'The Band', met een behoorlijk aantal beroemde muziekvrienden en een heus orkest. Onder anderen Eric Clapton, Muddy Waters, Bob Dylan, Dr. John en Neil Diamond geven acte de presence. Het concertmateriaal wordt afgewisseld met beelden van repetities en interviews met de verschillende bandleden.",
-   "score": 2.12,
-   "why": [
-    {
-     "title": "Queen: Days of Our Lives",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt0077838",
-   "offers": {
-    "link": "https://www.themoviedb.org/movie/13963-the-last-waltz/watch?locale=NL",
-    "flatrate": [
-     119
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [
-     2,
-     10
-    ],
-    "buy": [
-     2
-    ]
-   },
-   "ir": 8.1,
-   "iv": 22838
+   "iv": 68991
   }
  ],
  "events": [
