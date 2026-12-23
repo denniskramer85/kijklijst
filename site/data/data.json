@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T13:40:33.335Z",
+ "generatedAt": "2026-12-23T22:52:45.269Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -1617,6 +1617,10 @@
     "rent": [],
     "buy": []
    },
+   "since": {
+    "1825": "2026-12-23T13:40:33.335Z",
+    "1899": "2026-12-23T13:40:33.335Z"
+   },
    "ir": 6.8,
    "iv": 7069
   },
@@ -1644,8 +1648,11 @@
     "Trey Parker"
    ],
    "offers": {
-    "link": null,
-    "flatrate": [],
+    "link": "https://www.themoviedb.org/movie/993729-south-park-the-streaming-wars-part-2/watch?locale=NL",
+    "flatrate": [
+     1899,
+     1825
+    ],
     "free": [],
     "ads": [],
     "rent": [],
@@ -2779,7 +2786,9 @@
    ],
    "offers": {
     "link": "https://www.themoviedb.org/movie/3782-sheng-kiru/watch?locale=NL",
-    "flatrate": [],
+    "flatrate": [
+     201
+    ],
     "free": [],
     "ads": [],
     "rent": [
@@ -4612,12 +4621,18 @@
     "ads": [],
     "rent": [
      71,
+     2,
+     35,
      451,
-     10
+     10,
+     697
     ],
     "buy": [
      71,
-     35
+     2,
+     35,
+     10,
+     697
     ]
    },
    "ir": 7.8,
@@ -6967,6 +6982,15 @@
   }
  ],
  "events": [
+  {
+   "at": "2026-12-23T13:40:33.335Z",
+   "imdb": "tt15783698",
+   "k": "in",
+   "p": [
+    1899,
+    1825
+   ]
+  },
   {
    "at": "2026-12-22T13:55:13.641Z",
    "imdb": "tt28479262",
