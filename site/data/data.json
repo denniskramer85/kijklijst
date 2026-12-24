@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T13:46:12.899Z",
+ "generatedAt": "2026-12-24T22:49:21.334Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -2306,6 +2306,9 @@
     "rent": [],
     "buy": []
    },
+   "since": {
+    "8": "2026-12-24T13:46:12.899Z"
+   },
    "ir": 7.7,
    "iv": 8954
   },
@@ -3630,7 +3633,9 @@
    ],
    "offers": {
     "link": "https://www.themoviedb.org/movie/1359694-a-family/watch?locale=NL",
-    "flatrate": [],
+    "flatrate": [
+     472
+    ],
     "free": [],
     "ads": [],
     "rent": [
@@ -6991,6 +6996,14 @@
   }
  ],
  "events": [
+  {
+   "at": "2026-12-24T13:46:12.899Z",
+   "imdb": "tt36408401",
+   "k": "in",
+   "p": [
+    8
+   ]
+  },
   {
    "at": "2026-12-23T22:52:45.269Z",
    "imdb": "tt21198156",
