@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T13:39:51.649Z",
+ "generatedAt": "2026-12-25T22:49:43.212Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -19,31 +19,47 @@
   223,
   297,
   72,
+  71,
+  2,
   1773,
   389,
   381,
   35,
   175,
+  396,
   360,
+  451,
   190,
   472,
   475,
   498,
   546,
+  548,
   551,
+  554,
+  559,
   563,
   444,
+  567,
+  569,
   315,
   10,
+  639,
+  677,
+  688,
   692,
+  697,
+  1771,
   309,
   283,
   1986,
   538,
   2141,
   1899,
+  2275,
   2063,
   1968,
+  2330,
   2478,
   464,
   11,
@@ -53,19 +69,28 @@
   1890,
   196,
   2243,
+  2555,
+  2565,
   2603,
   2620,
+  2623,
   603,
   1825,
   2685,
   2358,
   2709,
   2716,
+  2765,
   604,
+  2799,
   1710,
   2801,
+  2266,
   1738,
-  2898
+  2810,
+  2898,
+  2900,
+  2901
  ],
  "providers": {
   "2": {
@@ -200,13 +225,33 @@
    "name": "WOW Presents Plus",
    "logo": "/8pME6TzkiDzMnKZioeoqqvfaNya.png"
   },
+  "548": {
+   "name": "IFFR Unleashed",
+   "logo": "/o3FAO61ibSSVoYKxeSPnM730bYd.png"
+  },
   "551": {
    "name": "Magellan TV",
    "logo": "/hyo2pwkoGKt5Erpz9TfgNQbN8uq.png"
   },
+  "554": {
+   "name": "BroadwayHD",
+   "logo": "/aPhfGJf1ilFprLhUvpuBpkpHoO.png"
+  },
+  "559": {
+   "name": "Filmzie",
+   "logo": "/6tVbNdx7Yzvi6LThNW5Wo1yov6A.png"
+  },
   "563": {
    "name": "KPN",
    "logo": "/79nAQ85lpvo9OZQ0oHpbjYhMt15.png"
+  },
+  "567": {
+   "name": "True Story",
+   "logo": "/4lNWw9zxVHvoxbas6SAO8X6J03f.png"
+  },
+  "569": {
+   "name": "DocAlliance Films",
+   "logo": "/dAna3PsNLAzPDJkEKWYzMlj94jF.png"
   },
   "603": {
    "name": "CuriosityStream Amazon Channel",
@@ -224,6 +269,14 @@
    "name": "CineMember",
    "logo": "/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
   },
+  "677": {
+   "name": "Eventive",
+   "logo": "/3TLkIBBnZQ9KdjIjWU7NdqXincI.png"
+  },
+  "688": {
+   "name": "ShortsTV Amazon Channel",
+   "logo": "/gNQdc6Hdh5mr9AJkuyQEFEmphWW.png"
+  },
   "692": {
    "name": "Cultpix",
    "logo": "/hBR1NB5z52BHMqowq0TgZqMcDBv.png"
@@ -239,6 +292,10 @@
   "1738": {
    "name": "Benshi Amazon Channel",
    "logo": "/9CGo4lo9D6GgDOY2nmWDA8bWki1.png"
+  },
+  "1771": {
+   "name": "Takflix",
+   "logo": "/exmycQN7BOW3d2Br5SGAQ1BMqjq.png"
   },
   "1773": {
    "name": "SkyShowtime",
@@ -276,6 +333,18 @@
    "name": "Apple TV Amazon Channel",
    "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
   },
+  "2266": {
+   "name": "Qello Concerts by Stingray Amazon Channel",
+   "logo": "/4iLmGtD9ZFdZYFQ0ukrMFdZMrjm.png"
+  },
+  "2275": {
+   "name": "Stingray Karaoke Amazon Channel",
+   "logo": "/esBXsHrOOJ43hZfdPN9sm8vv3Z7.png"
+  },
+  "2330": {
+   "name": "Jolt Film",
+   "logo": "/br5xAl9fUmssOElX3ENWvymUtGx.png"
+  },
   "2358": {
    "name": "Lionsgate+ Amazon Channel",
    "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
@@ -283,6 +352,14 @@
   "2478": {
    "name": "FOUND TV",
    "logo": "/2hAu4MUecOOMTtrlJ3XEqB4dhZr.png"
+  },
+  "2555": {
+   "name": "Bloodstream",
+   "logo": "/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+  },
+  "2565": {
+   "name": "MovieMe",
+   "logo": "/pxmDUtLdaSCek4LUwme4h7wfsC9.png"
   },
   "2603": {
    "name": "KableOne",
@@ -308,6 +385,10 @@
    "name": "FEAR Amazon Channel",
    "logo": "/fxK1BOygqXrmmgZdcseRRTIoHLL.png"
   },
+  "2765": {
+   "name": "Pijama Films",
+   "logo": "/fy6GVs6ZtKluakv0Z5nuLesmTqx.png"
+  },
   "2791": {
    "name": "JustWatch TV Beta",
    "logo": "/4VxJTXhTeHGMLPxnXdzE6Dfem5u.png"
@@ -320,6 +401,10 @@
    "name": "Sky Showtime Amazon Channel",
    "logo": "/mMqTPUzGxa6vyi36qcwDH6LKslT.png"
   },
+  "2810": {
+   "name": "Mezzo Amazon Channel",
+   "logo": "/wNXaF1JikWbezntBddK6idQ88cM.png"
+  },
   "2898": {
    "name": "Manna Amazon Channel",
    "logo": "/3OsqFcVPGry96kgwYr1KHKhdJKW.png"
@@ -327,6 +412,10 @@
   "2900": {
    "name": "Cineart presents Amazon Channel",
    "logo": "/qhTDWMFmbhAtzb7L3WpduqiP8MB.png"
+  },
+  "2901": {
+   "name": "Comedy Station Amazon Channel",
+   "logo": "/2eklCD3JfU5nXocfKsPccR1WKmA.png"
   }
  },
  "watchlist": [
@@ -2707,6 +2796,7 @@
    "offers": {
     "link": "https://www.themoviedb.org/movie/3782-sheng-kiru/watch?locale=NL",
     "flatrate": [
+     11,
      201
     ],
     "free": [],
@@ -2752,7 +2842,9 @@
     "ads": [
      538
     ],
-    "rent": [],
+    "rent": [
+     2765
+    ],
     "buy": []
    },
    "ir": 8.1,
