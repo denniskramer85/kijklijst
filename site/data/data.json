@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T22:49:43.212Z",
+ "generatedAt": "2026-12-26T05:46:53.334Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -2807,6 +2807,7 @@
     "buy": []
    },
    "since": {
+    "11": "2026-12-25T22:49:43.212Z",
     "201": "2026-12-23T22:52:45.269Z"
    },
    "ir": 8.3,
@@ -5129,40 +5130,6 @@
   },
   {
    "t": "tv",
-   "id": 199001,
-   "title": "My Life with the Walter Boys",
-   "orig": "My Life with the Walter Boys",
-   "year": 2023,
-   "poster": "/dQOwpTpBQEqRUcev4423LrU32G6.jpg",
-   "vote": 7.8,
-   "overview": "Nadat ze haar familie heeft verloren bij een tragisch ongeval, wordt de 15-jarige Jackie Howard gedwongen haar bevoorrechte leven in Manhattan te verlaten. Ze trekt in bij de familie Walter, een groot, luidruchtig gezin met tien zonen op het platteland van Colorado. Hier raakt ze verstrikt in een driehoeksverhouding met twee van de broers.",
-   "score": 3.86,
-   "why": [
-    {
-     "title": "Normal People",
-     "rating": 9
-    },
-    {
-     "title": "Wu-Tang: An American Saga",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt8323628",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/199001-my-life-with-the-walter-boys/watch?locale=NL",
-    "flatrate": [
-     8
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.8,
-   "iv": 29928
-  },
-  {
-   "t": "tv",
    "id": 66025,
    "title": "Animal Kingdom",
    "orig": "Animal Kingdom",
@@ -5194,6 +5161,40 @@
    },
    "ir": 8.2,
    "iv": 61473
+  },
+  {
+   "t": "tv",
+   "id": 199001,
+   "title": "My Life with the Walter Boys",
+   "orig": "My Life with the Walter Boys",
+   "year": 2023,
+   "poster": "/dQOwpTpBQEqRUcev4423LrU32G6.jpg",
+   "vote": 7.8,
+   "overview": "Nadat ze haar familie heeft verloren bij een tragisch ongeval, wordt de 15-jarige Jackie Howard gedwongen haar bevoorrechte leven in Manhattan te verlaten. Ze trekt in bij de familie Walter, een groot, luidruchtig gezin met tien zonen op het platteland van Colorado. Hier raakt ze verstrikt in een driehoeksverhouding met twee van de broers.",
+   "score": 3.74,
+   "why": [
+    {
+     "title": "Normal People",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt8323628",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/199001-my-life-with-the-walter-boys/watch?locale=NL",
+    "flatrate": [
+     8
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.8,
+   "iv": 29928
   },
   {
    "t": "movie",
@@ -5266,38 +5267,6 @@
    },
    "ir": 7.5,
    "iv": 439558
-  },
-  {
-   "t": "tv",
-   "id": 107365,
-   "title": "Bel-Air",
-   "orig": "Bel-Air",
-   "year": 2022,
-   "poster": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
-   "vote": 7.6,
-   "overview": "De reis van een slimme straattiener wiens leven voor altijd verandert wanneer hij van de straten van West-Philadelphia verhuist om bij zijn familie te gaan wonen in een van de rijkste buitenwijken van LA.",
-   "score": 3.24,
-   "why": [
-    {
-     "title": "Normal People",
-     "rating": 9
-    },
-    {
-     "title": "Wu-Tang: An American Saga",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt12878838",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.4,
-   "iv": 15636
   },
   {
    "t": "movie",
@@ -5390,6 +5359,38 @@
    },
    "ir": 6.1,
    "iv": 51119
+  },
+  {
+   "t": "tv",
+   "id": 107365,
+   "title": "Bel-Air",
+   "orig": "Bel-Air",
+   "year": 2022,
+   "poster": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
+   "vote": 7.6,
+   "overview": "De reis van een slimme straattiener wiens leven voor altijd verandert wanneer hij van de straten van West-Philadelphia verhuist om bij zijn familie te gaan wonen in een van de rijkste buitenwijken van LA.",
+   "score": 3.09,
+   "why": [
+    {
+     "title": "Normal People",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt12878838",
+   "offers": {
+    "link": null,
+    "flatrate": [],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 6.4,
+   "iv": 15636
   },
   {
    "t": "movie",
@@ -5535,6 +5536,40 @@
   },
   {
    "t": "tv",
+   "id": 72071,
+   "title": "The Chi",
+   "orig": "The Chi",
+   "year": 2018,
+   "poster": "/niD8X5pEXpmRUDhSPdDOgI3Gw5Q.jpg",
+   "vote": 7.9,
+   "overview": "Een relevant, actueel en onderscheidend coming-of-age-verhaal dat een zestal onderling verbonden personages volgt in de South Side van Chicago. Het verhaal draait om Brandon, een ambitieuze en zelfverzekerde jongeman die ervan droomt ooit een eigen restaurant te openen, maar in conflict verkeert tussen de belofte van een nieuw leven en zijn verantwoordelijkheid tegenover zijn moeder en tienerbroer",
+   "score": 2.98,
+   "why": [
+    {
+     "title": "The Bear",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt6294706",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/72071-the-chi/watch?locale=NL",
+    "flatrate": [
+     337
+    ],
+    "free": [],
+    "ads": [],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 7.5,
+   "iv": 10140
+  },
+  {
+   "t": "tv",
    "id": 128904,
    "title": "Dark Winds",
    "orig": "Dark Winds",
@@ -5568,40 +5603,6 @@
    },
    "ir": 7.7,
    "iv": 36388
-  },
-  {
-   "t": "tv",
-   "id": 72071,
-   "title": "The Chi",
-   "orig": "The Chi",
-   "year": 2018,
-   "poster": "/niD8X5pEXpmRUDhSPdDOgI3Gw5Q.jpg",
-   "vote": 7.9,
-   "overview": "Een relevant, actueel en onderscheidend coming-of-age-verhaal dat een zestal onderling verbonden personages volgt in de South Side van Chicago. Het verhaal draait om Brandon, een ambitieuze en zelfverzekerde jongeman die ervan droomt ooit een eigen restaurant te openen, maar in conflict verkeert tussen de belofte van een nieuw leven en zijn verantwoordelijkheid tegenover zijn moeder en tienerbroer",
-   "score": 2.95,
-   "why": [
-    {
-     "title": "The Bear",
-     "rating": 9
-    },
-    {
-     "title": "Wu-Tang: An American Saga",
-     "rating": 0
-    }
-   ],
-   "imdb": "tt6294706",
-   "offers": {
-    "link": "https://www.themoviedb.org/tv/72071-the-chi/watch?locale=NL",
-    "flatrate": [
-     337
-    ],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 7.5,
-   "iv": 10140
   },
   {
    "t": "movie",
@@ -5910,6 +5911,46 @@
    },
    "ir": 7.7,
    "iv": 55576
+  },
+  {
+   "t": "tv",
+   "id": 67384,
+   "title": "Reus",
+   "orig": "Goliath",
+   "year": 2016,
+   "poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+   "vote": 7.6,
+   "overview": "Billy McBride was ooit een machtige advocaat, maar is nu opgebrand en uitgeblust. Hij is vaker in een café dan in de rechtszaal. Als hij met tegenzin een zaak wegens dood door schuld aanneemt tegen de grootste cliënt van het advocatenkantoor dat hij heeft opgezet, ontdekken Billy en zijn team een groots en dodelijk complot, dat hen tegenover de ultieme reus stelt in een proces op leven en dood.",
+   "score": 2.59,
+   "why": [
+    {
+     "title": "Better Call Saul",
+     "rating": 9
+    },
+    {
+     "title": "Wu-Tang: An American Saga",
+     "rating": 0
+    }
+   ],
+   "imdb": "tt4687880",
+   "offers": {
+    "link": "https://www.themoviedb.org/tv/67384-goliath/watch?locale=NL",
+    "flatrate": [
+     119,
+     472,
+     1986
+    ],
+    "free": [
+     119
+    ],
+    "ads": [
+     360
+    ],
+    "rent": [],
+    "buy": []
+   },
+   "ir": 8.1,
+   "iv": 65819
   },
   {
    "t": "movie",
@@ -6971,37 +7012,17 @@
    },
    "ir": 6.5,
    "iv": 132978
-  },
-  {
-   "t": "movie",
-   "id": 127867,
-   "title": "The Brass Teapot",
-   "orig": "The Brass Teapot",
-   "year": 2012,
-   "poster": "/6txTmb8OIimrQezgD8ERMmrrbnT.jpg",
-   "vote": 6.1,
-   "overview": "John en Alice zijn beiden in hun twintig, getrouwd, erg verliefd, en blut. Alice werd een gouden toekomst voorspeld in de middelbare school, maar nu kan ze amper de eindjes aan elkaar knopen. Haar neurotische man John wil enkel dat de rekeningen betaald worden.",
-   "score": 2.15,
-   "why": [
-    {
-     "title": "Beau Is Afraid",
-     "rating": 9
-    }
-   ],
-   "imdb": "tt1935902",
-   "offers": {
-    "link": null,
-    "flatrate": [],
-    "free": [],
-    "ads": [],
-    "rent": [],
-    "buy": []
-   },
-   "ir": 6.3,
-   "iv": 18106
   }
  ],
  "events": [
+  {
+   "at": "2026-12-25T22:49:43.212Z",
+   "imdb": "tt0044741",
+   "k": "in",
+   "p": [
+    11
+   ]
+  },
   {
    "at": "2026-12-24T22:49:21.334Z",
    "imdb": "tt33412851",
