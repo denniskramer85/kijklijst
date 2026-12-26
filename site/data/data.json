@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T12:55:48.365Z",
+ "generatedAt": "2026-12-26T21:45:11.038Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -4148,7 +4148,10 @@
    ],
    "offers": {
     "link": "https://www.themoviedb.org/movie/1339588-finding-emily/watch?locale=NL",
-    "flatrate": [],
+    "flatrate": [
+     1773,
+     2801
+    ],
     "free": [],
     "ads": [],
     "rent": [
