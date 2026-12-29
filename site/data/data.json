@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T14:56:50.404Z",
+ "generatedAt": "2026-12-29T23:31:39.785Z",
  "region": "NL",
  "nick": "denniskramer-490-543377",
  "stats": {
@@ -4115,7 +4115,8 @@
    "offers": {
     "link": "https://www.themoviedb.org/movie/1155828-sing-sing/watch?locale=NL",
     "flatrate": [
-     119
+     119,
+     472
     ],
     "free": [],
     "ads": [],
